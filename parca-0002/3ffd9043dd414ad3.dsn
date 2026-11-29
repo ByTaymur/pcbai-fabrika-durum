@@ -1,0 +1,197 @@
+(pcb "3ffd9043dd414ad3.dsn"
+  (parser
+    (string_quote ")
+    (space_in_quoted_tokens on)
+    (host_cad "KiCad's Pcbnew")
+    (host_version "10.0.7+dfsg-1")
+  )
+  (resolution um 10)
+  (unit um)
+  (structure
+    (layer F.Cu
+      (type signal)
+      (property
+        (index 0)
+      )
+    )
+    (layer B.Cu
+      (type signal)
+      (property
+        (index 1)
+      )
+    )
+    (boundary
+      (path pcb 0  77000 -108500  78500 -108500  78500 -110000  75000 -110000
+            75000 -112800  73500 -112800  73500 -110000  44800 -110000  44800 -112800
+            43300 -112800  43300 -110000  39800 -110000  39800 -108500  40900 -108500
+            40900 -107700  77000 -107700  77000 -108500)
+    )
+    (via "Via[0-1]_800:400_um")
+    (rule
+      (width 250)
+      (clearance 200)
+      (clearance 50 (type smd_smd))
+    )
+  )
+  (placement
+    (component ""
+      (place REF** 44058.7 -111412.788 front 0)
+      (place REF**_3 74248.582 -111316.414 front 0)
+      (place REF**_8 74245.352 -111316.414 back 0)
+      (place REF**_9 44059.312 -111432.527 back 0)
+      (place REF**_10 41134.311 -109250.936 back 270)
+    )
+    (component LED_SMD:LED_SK6812_EC15_1.5x1.5mm
+      (place REF**_1 70400 -108800 front -90)
+    )
+    (component Capacitor_SMD:C_0402_1005Metric
+      (place REF**_2 75800 -108800 front 90)
+    )
+    (component LED_SMD:LED_SK6812_EC15_1.5x1.5mm::1
+      (place REF**_4 47700 -108800 front -90)
+    )
+    (component LED_SMD:LED_SK6812_EC15_1.5x1.5mm::2
+      (place REF**_5 59100 -108800 front -90)
+    )
+    (component Capacitor_SMD:C_0402_1005Metric::1
+      (place REF**_6 63100 -108800 back 270)
+    )
+    (component Capacitor_SMD:C_0402_1005Metric::2
+      (place REF**_7 56300 -108800 back 270)
+    )
+  )
+  (library
+    (image ""
+      (pin Rect[T]Pad_1400.000000x2600.000000_um @1 0 0)
+    )
+    (image LED_SMD:LED_SK6812_EC15_1.5x1.5mm
+      (outline (polygon signal 0  995 995  995 -995  -995 -995  -995 995))
+      (outline (path signal 100  850 850  200 850))
+      (outline (path signal 100  850 200  850 850))
+      (outline (path signal 100  375 750  750 375))
+      (outline (path signal 100  750 -750  -750 -750))
+      (outline (path signal 100  750 375  750 -750))
+      (outline (path signal 100  -750 750  375 750))
+      (outline (path signal 100  -750 -750  -750 750))
+      (pin Rect[T]Pad_500.000000x500.000000_um 1 -450 450)
+      (pin Rect[T]Pad_500.000000x500.000000_um 2 -450 -450)
+      (pin Rect[T]Pad_500.000000x500.000000_um 3 450 -450)
+      (pin Rect[T]Pad_500.000000x500.000000_um 4 450 450)
+    )
+    (image Capacitor_SMD:C_0402_1005Metric
+      (outline (polygon signal 0  -905 -455  -905 455  905 455  905 -455))
+      (outline (path signal 120  -107.836 -360  107.836 -360))
+      (outline (path signal 120  -107.836 360  107.836 360))
+      (outline (path signal 100  -500 -250  -500 250))
+      (outline (path signal 100  500 250  500 -250))
+      (outline (path signal 100  -500 250  500 250))
+      (outline (path signal 100  500 -250  -500 -250))
+      (pin RoundRect[T]Pad_560.000000x620.000000_140.533000_um_0.000000_0 1 -480 0)
+      (pin RoundRect[T]Pad_560.000000x620.000000_140.533000_um_0.000000_0 2 480 0)
+    )
+    (image LED_SMD:LED_SK6812_EC15_1.5x1.5mm::1
+      (outline (polygon signal 0  995 995  995 -995  -995 -995  -995 995))
+      (outline (path signal 100  850 200  850 850))
+      (outline (path signal 100  850 850  200 850))
+      (outline (path signal 100  750 -750  -750 -750))
+      (outline (path signal 100  -750 -750  -750 750))
+      (outline (path signal 100  750 375  750 -750))
+      (outline (path signal 100  375 750  750 375))
+      (outline (path signal 100  -750 750  375 750))
+      (pin Rect[T]Pad_500.000000x500.000000_um 1 -450 450)
+      (pin Rect[T]Pad_500.000000x500.000000_um 2 -450 -450)
+      (pin Rect[T]Pad_500.000000x500.000000_um 3 450 -450)
+      (pin Rect[T]Pad_500.000000x500.000000_um 4 450 450)
+    )
+    (image LED_SMD:LED_SK6812_EC15_1.5x1.5mm::2
+      (outline (polygon signal 0  995 995  995 -995  -995 -995  -995 995))
+      (outline (path signal 100  850 200  850 850))
+      (outline (path signal 100  850 850  200 850))
+      (outline (path signal 100  -750 -750  -750 750))
+      (outline (path signal 100  -750 750  375 750))
+      (outline (path signal 100  750 -750  -750 -750))
+      (outline (path signal 100  375 750  750 375))
+      (outline (path signal 100  750 375  750 -750))
+      (pin Rect[T]Pad_500.000000x500.000000_um 1 -450 450)
+      (pin Rect[T]Pad_500.000000x500.000000_um 2 -450 -450)
+      (pin Rect[T]Pad_500.000000x500.000000_um 3 450 -450)
+      (pin Rect[T]Pad_500.000000x500.000000_um 4 450 450)
+    )
+    (image Capacitor_SMD:C_0402_1005Metric::1
+      (outline (polygon signal 0  905 455  905 -455  -905 -455  -905 455))
+      (outline (path signal 120  -107.836 -360  107.836 -360))
+      (outline (path signal 120  -107.836 360  107.836 360))
+      (outline (path signal 100  -500 250  500 250))
+      (outline (path signal 100  500 250  500 -250))
+      (outline (path signal 100  500 -250  -500 -250))
+      (outline (path signal 100  -500 -250  -500 250))
+      (pin RoundRect[T]Pad_560.000000x620.000000_140.533000_um_0.000000_0 1 -480 0)
+      (pin RoundRect[T]Pad_560.000000x620.000000_140.533000_um_0.000000_0 2 480 0)
+    )
+    (image Capacitor_SMD:C_0402_1005Metric::2
+      (outline (polygon signal 0  905 455  905 -455  -905 -455  -905 455))
+      (outline (path signal 120  -107.836 -360  107.836 -360))
+      (outline (path signal 120  -107.836 360  107.836 360))
+      (outline (path signal 100  -500 -250  -500 250))
+      (outline (path signal 100  500 250  500 -250))
+      (outline (path signal 100  -500 250  500 250))
+      (outline (path signal 100  500 -250  -500 -250))
+      (pin RoundRect[T]Pad_560.000000x620.000000_140.533000_um_0.000000_0 1 -480 0)
+      (pin RoundRect[T]Pad_560.000000x620.000000_140.533000_um_0.000000_0 2 480 0)
+    )
+    (padstack RoundRect[T]Pad_560.000000x620.000000_140.533000_um_0.000000_0
+      (shape (polygon F.Cu 0  -280.533 170  -269.836 223.78  -239.372 269.372  -193.78 299.836
+            -139.999 310.532  140 310.533  193.78 299.836  239.372 269.372
+            269.836 223.78  280.532 169.999  280.533 -170  269.836 -223.78
+            239.372 -269.372  193.78 -299.836  139.999 -310.532  -140 -310.533
+            -193.78 -299.836  -239.372 -269.372  -269.836 -223.78  -280.532 -169.999
+            -280.533 170))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_500.000000x500.000000_um
+      (shape (rect F.Cu -250 -250 250 250))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_1400.000000x2600.000000_um
+      (shape (rect F.Cu -700 -1300 700 1300))
+      (attach off)
+    )
+    (padstack "Via[0-1]_800:400_um"
+      (shape (circle F.Cu 800))
+      (shape (circle B.Cu 800))
+      (attach off)
+    )
+  )
+  (network
+    (net +5V
+      (pins REF**_1-4 REF**_2-1 REF**_4-4 REF**_5-4)
+    )
+    (net GND
+      (pins REF**_1-2 REF**_2-2 REF**_4-2 REF**_5-2)
+    )
+    (net "Net-(D1-Pad1)"
+      (pins REF**_4-1 REF**_5-3)
+    )
+    (net "Net-(D1-Pad3)"
+      (pins REF**_4-3)
+    )
+    (net "Net-(D2-Pad1)"
+      (pins REF**_1-3 REF**_5-1)
+    )
+    (net "unconnected-(D3-Pad1)"
+      (pins REF**_1-1)
+    )
+    (class kicad_default +5V GND "Net-(D1-Pad1)" "Net-(D1-Pad3)" "Net-(D2-Pad1)"
+      "unconnected-(D3-Pad1)"
+      (circuit
+        (use_via "Via[0-1]_800:400_um")
+      )
+      (rule
+        (width 250)
+        (clearance 200)
+      )
+    )
+  )
+  (wiring
+  )
+)

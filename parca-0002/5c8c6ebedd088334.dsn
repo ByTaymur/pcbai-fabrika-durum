@@ -1,0 +1,208 @@
+(pcb "5c8c6ebedd088334.dsn"
+  (parser
+    (string_quote ")
+    (space_in_quoted_tokens on)
+    (host_cad "KiCad's Pcbnew")
+    (host_version "10.0.7+dfsg-1")
+  )
+  (resolution um 10)
+  (unit um)
+  (structure
+    (layer F.Cu
+      (type signal)
+      (property
+        (index 0)
+      )
+    )
+    (layer B.Cu
+      (type signal)
+      (property
+        (index 1)
+      )
+    )
+    (boundary
+      (path pcb 0  154864 -65406.4  144602 -65406.4  144602 -55584.3  154864 -55584.3
+            154864 -65406.4)
+    )
+    (plane GND (polygon F.Cu 0  154847 -65406.4  144579 -65406.4  144579 -55584.3  154847 -55584.3
+            154847 -65406.4))
+    (plane GND (polygon B.Cu 0  154847 -65406.4  144579 -65406.4  144579 -55584.3  154847 -55584.3
+            154847 -65406.4))
+    (via "Via[0-1]_800:400_um")
+    (rule
+      (width 250)
+      (clearance 200)
+      (clearance 50 (type smd_smd))
+    )
+  )
+  (placement
+    (component TestPoint:TestPoint_Pad_1.0x1.0mm
+      (place V 152704.8 -64587.88 front 0 (PN TestPoint))
+      (place G 146761.2 -64587.88 front 0 (PN TestPoint))
+      (place + 148742.4 -64587.88 front 0 (PN TestPoint))
+      (place - 150723.6 -64587.88 front 0 (PN TestPoint))
+    )
+    (component Resistor_SMD:R_0402_1005Metric
+      (place R1 151333.2 -63500 front 180 (PN 5.1k))
+      (place R2 147421.6 -63500 front 180 (PN 5.1k))
+    )
+    (component "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
+      (place USB1 149733 -57886.6 front 180 (PN "C-31-M-12"))
+    )
+    (component "CC_Logos:CC Logo 5.2mm"
+      (place G*** 149707.6 -62331.6 back 0 (PN LOGO))
+    )
+    (component TestPoint:TestPoint_Pad_1.0x1.0mm::1
+      (place B2 152704.8 -58263.03 back 0 (PN TestPoint))
+      (place C1 150723.6 -58263.03 back 0 (PN TestPoint))
+      (place C2 146761.2 -58263.03 back 0 (PN TestPoint))
+      (place B1 148742.4 -58263.03 back 0 (PN TestPoint))
+    )
+  )
+  (library
+    (image TestPoint:TestPoint_Pad_1.0x1.0mm
+      (outline (path signal 120  -700 700  700 700))
+      (outline (path signal 120  -700 -700  -700 700))
+      (outline (path signal 120  700 700  700 -700))
+      (outline (path signal 120  700 -700  -700 -700))
+      (pin Rect[T]Pad_1000.000000x1000.000000_um 1 0 0)
+    )
+    (image Resistor_SMD:R_0402_1005Metric
+      (outline (polygon signal 0  -925 465  925 465  925 -465  -925 -465))
+      (outline (path signal 120  -153.641 380  153.641 380))
+      (outline (path signal 120  -153.641 -380  153.641 -380))
+      (outline (path signal 100  -525 270  525 270))
+      (outline (path signal 100  -525 -270  -525 270))
+      (outline (path signal 100  525 270  525 -270))
+      (outline (path signal 100  525 -270  -525 -270))
+      (pin RoundRect[T]Pad_540.000000x640.000000_135.514000_um_0.000000_0 1 -510 0)
+      (pin RoundRect[T]Pad_540.000000x640.000000_135.514000_um_0.000000_0 2 510 0)
+    )
+    (image "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12"
+      (outline (polygon signal 0  -5315 5265  5315 5265  5315 -4145  -5315 -4145))
+      (outline (path signal 120  -4700 1900  -4700 -100))
+      (outline (path signal 120  4700 1900  4700 -100))
+      (outline (path signal 100  -4470 3650  -4470 -3650))
+      (outline (path signal 100  -4470 3650  4470 3650))
+      (outline (path signal 100  -4470 -3650  4470 -3650))
+      (outline (path signal 100  4470 3650  4470 -3650))
+      (pin Rect[T]Pad_600.000000x1450.000000_um A1 -3250 4045)
+      (pin Rect[T]Pad_600.000000x1450.000000_um A4 -2450 4045)
+      (pin Rect[T]Pad_300.000000x1450.000000_um A5 -1250 4045)
+      (pin Rect[T]Pad_300.000000x1450.000000_um A6 -250 4045)
+      (pin Rect[T]Pad_300.000000x1450.000000_um A7 250 4045)
+      (pin Rect[T]Pad_300.000000x1450.000000_um A8 1250 4045)
+      (pin Rect[T]Pad_600.000000x1450.000000_um A9 2450 4045)
+      (pin Rect[T]Pad_600.000000x1450.000000_um A12 3250 4045)
+      (pin Rect[T]Pad_600.000000x1450.000000_um B1 3250 4045)
+      (pin Rect[T]Pad_600.000000x1450.000000_um B4 2450 4045)
+      (pin Rect[T]Pad_300.000000x1450.000000_um B5 1750 4045)
+      (pin Rect[T]Pad_300.000000x1450.000000_um B6 750 4045)
+      (pin Rect[T]Pad_300.000000x1450.000000_um B7 -750 4045)
+      (pin Rect[T]Pad_300.000000x1450.000000_um B8 -1750 4045)
+      (pin Rect[T]Pad_600.000000x1450.000000_um B9 -2450 4045)
+      (pin Rect[T]Pad_600.000000x1450.000000_um B12 -3250 4045)
+      (pin Oval[A]Pad_1000.000000x2100.000000_um S1 -4320 3130)
+      (pin Oval[A]Pad_1000.000000x1600.000000_um S1@1 -4320 -1050)
+      (pin Oval[A]Pad_1000.000000x2100.000000_um S1@2 4320 3130)
+      (pin Oval[A]Pad_1000.000000x1600.000000_um S1@3 4320 -1050)
+      (keepout "" (circle F.Cu 1150 -2890 2600))
+      (keepout "" (circle B.Cu 1150 -2890 2600))
+      (keepout "" (circle F.Cu 1150 2890 2600))
+      (keepout "" (circle B.Cu 1150 2890 2600))
+    )
+    (image "CC_Logos:CC Logo 5.2mm"
+    )
+    (image TestPoint:TestPoint_Pad_1.0x1.0mm::1
+      (outline (path signal 120  -700 -700  -700 700))
+      (outline (path signal 120  -700 700  700 700))
+      (outline (path signal 120  700 -700  -700 -700))
+      (outline (path signal 120  700 700  700 -700))
+      (pin Rect[T]Pad_1000.000000x1000.000000_um 1 0 0)
+    )
+    (padstack Oval[A]Pad_1000.000000x1600.000000_um
+      (shape (path F.Cu 1000  0 -300  0 300))
+      (shape (path B.Cu 1000  0 -300  0 300))
+      (attach off)
+    )
+    (padstack Oval[A]Pad_1000.000000x2100.000000_um
+      (shape (path F.Cu 1000  0 -550  0 550))
+      (shape (path B.Cu 1000  0 -550  0 550))
+      (attach off)
+    )
+    (padstack RoundRect[T]Pad_540.000000x640.000000_135.514000_um_0.000000_0
+      (shape (polygon F.Cu 0  -270.514 185  -260.199 236.859  -230.823 280.823  -186.859 310.199
+            -135 320.514  135 320.514  186.859 310.199  230.823 280.823
+            260.199 236.859  270.514 185  270.514 -185  260.199 -236.859
+            230.823 -280.823  186.859 -310.199  135 -320.514  -135 -320.514
+            -186.859 -310.199  -230.823 -280.823  -260.199 -236.859  -270.514 -185
+            -270.514 185))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_300.000000x1450.000000_um
+      (shape (rect F.Cu -150 -725 150 725))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_600.000000x1450.000000_um
+      (shape (rect F.Cu -300 -725 300 725))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_1000.000000x1000.000000_um
+      (shape (rect F.Cu -500 -500 500 500))
+      (attach off)
+    )
+    (padstack "Via[0-1]_800:400_um"
+      (shape (circle F.Cu 800))
+      (shape (circle B.Cu 800))
+      (attach off)
+    )
+  )
+  (network
+    (net "Net-(+1-Pad1)"
+      (pins USB1-A6 USB1-B6)
+    )
+    (net "Net-(-1-Pad1)"
+      (pins USB1-A7 USB1-B7)
+    )
+    (net "Net-(USB1-PadA6)"
+      (pins +-1)
+    )
+    (net "Net-(USB1-PadA7)"
+      (pins --1)
+    )
+    (net GND
+      (pins R1-1 G-1 USB1-A1 USB1-A12 USB1-B1 USB1-B12 R2-2)
+    )
+    (net "Net-(B1-Pad1)"
+      (pins USB1-A8 B1-1)
+    )
+    (net "Net-(B2-Pad1)"
+      (pins USB1-B8 B2-1)
+    )
+    (net VCC
+      (pins V-1 USB1-A4 USB1-A9 USB1-B4 USB1-B9)
+    )
+    (net "unconnected-(USB1-PadS1)"
+      (pins USB1-S1 USB1-S1@1 USB1-S1@2 USB1-S1@3)
+    )
+    (net "Net-(R1-Pad2)"
+      (pins R1-2 USB1-A5 C1-1)
+    )
+    (net "Net-(R2-Pad1)"
+      (pins USB1-B5 R2-1 C2-1)
+    )
+    (class kicad_default GND "Net-(+1-Pad1)" "Net-(-1-Pad1)" "Net-(B1-Pad1)"
+      "Net-(B2-Pad1)" "Net-(R1-Pad2)" "Net-(R2-Pad1)" "Net-(USB1-PadA6)" "Net-(USB1-PadA7)"
+      VCC "unconnected-(USB1-PadS1)"
+      (circuit
+        (use_via "Via[0-1]_800:400_um")
+      )
+      (rule
+        (width 250)
+        (clearance 200)
+      )
+    )
+  )
+  (wiring
+  )
+)
