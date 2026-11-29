@@ -1,5 +1,5 @@
 {
- "zaman": "2026-11-29T20:45:36+00:00",
+ "zaman": "2026-11-29T20:47:52+00:00",
  "asamalar": [
   {
    "ad": "grup",
@@ -126,10 +126,13 @@
    "isci": "github-actions",
    "aciklama": "DSN'leri Freerouting ile rotala (GitHub Actions)",
    "parca": 27,
-   "bitti": 0,
+   "bitti": 1,
    "hata": 0,
-   "ornek": 0,
-   "nedenler": {}
+   "ornek": 40,
+   "nedenler": {
+    "ses": 8,
+    "sessiz": 32
+   }
   },
   {
    "ad": "kompakt",
@@ -149,18 +152,10 @@
    "isci": "yerel",
    "aciklama": "tur4 eğitim karışımı (<=2560 token, test kartları hariç)",
    "parca": 1,
-   "bitti": 1,
+   "bitti": 0,
    "hata": 0,
    "ornek": 1,
-   "nedenler": {
-    "yerlesim": 482,
-    "rota": 427,
-    "qa": 241,
-    "harici": 241,
-    "netlist": 241,
-    "train": 1600,
-    "val": 32
-   }
+   "nedenler": {}
   },
   {
    "ad": "egitim",
@@ -187,7 +182,7 @@
   }
  ],
  "zincir": {
-  "son_tur": "2026-11-29T23:43:03",
+  "son_tur": "2026-11-29T23:47:10",
   "asamalar": {
    "grup": {
     "isci": "yerel",
@@ -219,7 +214,7 @@
    },
    "freerouting": {
     "isci": "github-actions",
-    "durum": "Actions: 0/27 bitti, 3 çalışıyor"
+    "durum": "Actions: 1/27 bitti, 3 çalışıyor"
    },
    "qa-aciklama": {
     "isci": "yerel",
@@ -231,11 +226,11 @@
    },
    "karisim": {
     "isci": "yerel",
-    "durum": "bitti"
+    "durum": "başlatıldı"
    },
    "egitim": {
     "isci": "yerel",
-    "durum": "başlatıldı"
+    "durum": "sırada: karisim bekleniyor"
    },
    "kart-cikarimi": {
     "isci": "yerel",
@@ -247,7 +242,6 @@
   "dsn": 1043,
   "grup": 989,
   "harici": 5833,
-  "karisim": 1,
   "kompakt": 989,
   "lisans": 0,
   "qa-aciklama": 1429,
@@ -257,22 +251,22 @@
  },
  "donanim": {
   "gpu": {
-   "kullanim": 100.0,
-   "vram_gb": 24.0,
+   "kullanim": 0.0,
+   "vram_gb": 0.4,
    "vram_toplam_gb": 24,
-   "kenar_c": 61.0,
-   "junction_c": 106.0,
-   "bellek_c": 82.0,
-   "guc_w": 261
+   "kenar_c": 41.0,
+   "junction_c": 45.0,
+   "bellek_c": 60.0,
+   "guc_w": 6
   },
   "cpu": {
-   "kullanim": 26,
-   "sicaklik_c": 76.625,
-   "yuk": "3.31"
+   "kullanim": 23,
+   "sicaklik_c": 75.5,
+   "yuk": "2.18"
   },
   "ram": {
    "toplam_gb": 38,
-   "bos_gb": 28
+   "bos_gb": 30
   }
  }
 }
