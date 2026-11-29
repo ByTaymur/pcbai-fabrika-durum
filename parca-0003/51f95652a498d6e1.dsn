@@ -1,0 +1,484 @@
+(pcb "51f95652a498d6e1.dsn"
+  (parser
+    (string_quote ")
+    (space_in_quoted_tokens on)
+    (host_cad "KiCad's Pcbnew")
+    (host_version "10.0.7+dfsg-1")
+  )
+  (resolution um 10)
+  (unit um)
+  (structure
+    (layer F.Cu
+      (type signal)
+      (property
+        (index 0)
+      )
+    )
+    (layer B.Cu
+      (type signal)
+      (property
+        (index 1)
+      )
+    )
+    (boundary
+      (path pcb 0  147447 -28702  147609 -28704.7  147931 -28747  148244 -28830.9
+            148544 -28955  148824 -29117.2  149082 -29314.6  149311 -29543.9
+            149508 -29801.2  149670 -30082  149795 -30381.6  149879 -30694.8
+            149921 -31016.4  149924 -31178.5  149733 -124079  149733 -124778
+            149731 -124927  149691 -125224  149614 -125513  149499 -125790
+            149350 -126049  149168 -126286  148956 -126498  148718 -126680
+            148459 -126830  148183 -126945  147893 -127022  147597 -127061
+            147447 -127064  89979.5 -127127  89821.5 -127124  89508.2 -127083
+            89203 -127001  88911.1 -126880  88637.5 -126722  88386.8 -126530
+            88163.4 -126307  87971 -126056  87813 -125782  87692.1 -125490
+            87610.3 -125185  87569.1 -124872  87566.5 -124714  87566.5 -124016
+            87566.5 -31115  87568.8 -30961.5  87605.8 -30656.7  87679.3 -30358.7
+            87788.2 -30071.6  87930.8 -29799.8  88105.2 -29547.1  88308.8 -29317.3
+            88538.6 -29113.7  88791.3 -28939.3  89063.1 -28796.7  89350.2 -28687.8
+            89648.2 -28614.3  89953 -28577.3  90106.5 -28575  147447 -28702)
+    )
+    (via "Via[0-1]_800:400_um")
+    (rule
+      (width 250)
+      (clearance 200)
+      (clearance 50 (type smd_smd))
+    )
+  )
+  (placement
+    (component keyboard_parts:HOLE_M2.6
+      (place HOLE_M2.6 147383.5 -124079 front 0 (PN VAL**))
+      (place HOLE_M2.6_1 89979.5 -124079 front 0 (PN VAL**))
+      (place HOLE_M2.6_2 90106.5 -31115 front 0 (PN VAL**))
+      (place HOLE_M2.6_3 147320 -31115 front 0 (PN VAL**))
+    )
+    (component keyboard_parts:D_SOD123_axial
+      (place D0 99441 -47815.5 back 180 (PN D))
+      (place D2 135445.5 -48260 back 180 (PN D))
+      (place D5 137668 -67056 back 180 (PN D))
+      (place D6 99568 -86233 back 180 (PN D))
+      (place D8 138112.5 -86233 back 180 (PN D))
+      (place D10 119951.5 -105410 back 180 (PN D))
+      (place D13 137731.5 -124523.5 back 180 (PN D))
+    )
+    (component Button_Switch_Keyboard:SW_Cherry_MX1A_1.00u_PCB
+      (place K0 102108 -34163 front 0 (PN KEYSW))
+      (place K2 140462 -34163 front 0 (PN KEYSW))
+      (place K4 121285 -53340 front 0 (PN KEYSW))
+      (place K6 102108 -72517 front 0 (PN KEYSW))
+      (place K8 140462 -72517 front 0 (PN KEYSW))
+      (place K10 121285 -91694 front 0 (PN KEYSW))
+    )
+    (component Button_Switch_Keyboard:SW_Cherry_MX1A_1.00u_PCB::1
+      (place K1 121285 -34163 front 0 (PN KEYSW))
+      (place K3 102108 -53340 front 0 (PN KEYSW))
+      (place K5 140462 -53340 front 0 (PN KEYSW))
+      (place K7 121285 -72517 front 0 (PN KEYSW))
+      (place K9 102108 -91694 front 0 (PN KEYSW))
+      (place K11 140462 -91694 front 0 (PN KEYSW))
+      (place K13 140462 -110871 front 0 (PN KEYSW))
+    )
+    (component Button_Switch_Keyboard:SW_Cherry_MX1A_2.00u_PCB
+      (place K12 111633 -110871 front 0 (PN KEYSW))
+    )
+    (component promicro:ProMicro
+      (place U1 118745 -45085 back 90 (PN ProMicro))
+    )
+    (component Button_Switch_SMD:SW_SPST_TL3342
+      (place SW_RST1 108966 -68072 back 270 (PN SW_PUSH))
+    )
+    (component keyboard_parts:D_SOD123_axial::1
+      (place D1 118935.5 -47879 back 180 (PN D))
+      (place D3 96964.5 -67056 back 180 (PN D))
+      (place D4 121856.5 -66992.5 back 180 (PN D))
+      (place D7 118554.5 -86169.5 back 180 (PN D))
+      (place D9 99441 -105410 back 180 (PN D))
+      (place D11 137731.5 -105410 back 180 (PN D))
+      (place D12 108839 -124587 back 180 (PN D))
+    )
+    (component qmk:qmk_powered
+      (place G*** 118046.5 -88709.5 back 0 (PN LOGO))
+    )
+  )
+  (library
+    (image keyboard_parts:HOLE_M2.6
+      (keepout "" (circle F.Cu 3300))
+      (keepout "" (circle B.Cu 3300))
+    )
+    (image keyboard_parts:D_SOD123_axial
+      (outline (path signal 200  2800 -1200  -3000 -1200))
+      (outline (path signal 200  2800 1200  2800 -1200))
+      (outline (path signal 200  -3000 1200  2800 1200))
+      (outline (path signal 200  -2925 1200  -2925 -1200))
+      (outline (path signal 200  -2800 1200  -2800 -1200))
+      (outline (path signal 200  -3025 -1200  -3025 1200))
+      (outline (path signal 200  -2625 1200  -2625 -1200))
+      (outline (path signal 200  -2450 1200  -2450 -1200))
+      (outline (path signal 200  -2275 1200  -2275 -1200))
+      (pin Rect[T]Pad_2500.000000x500.000000_um 2 2700 0)
+      (pin Rect[T]Pad_2500.000000x500.000000_um 1 -2700 0)
+      (pin Round[A]Pad_1600.000000_um 2@1 3900 0)
+      (pin Rect[A]Pad_1600.000000x1600.000000_um 1@1 -3900 0)
+      (pin Rect[T]Pad_1200.000000x1200.000000_um 1@2 -1575 0)
+      (pin Rect[T]Pad_1200.000000x1200.000000_um 2@2 1575 0)
+    )
+    (image Button_Switch_Keyboard:SW_Cherry_MX1A_1.00u_PCB
+      (outline (polygon signal 0  4055 -11675  -9135 -11675  -9135 1515  4055 1515))
+      (outline (path signal 120  -9525 -12065  -9525 1905))
+      (outline (path signal 120  4445 -12065  -9525 -12065))
+      (outline (path signal 120  4445 1905  4445 -12065))
+      (outline (path signal 120  -9525 1905  4445 1905))
+      (outline (path signal 150  -12065 -14605  -12065 4445))
+      (outline (path signal 150  6985 -14605  -12065 -14605))
+      (outline (path signal 150  6985 4445  6985 -14605))
+      (outline (path signal 150  -12065 4445  6985 4445))
+      (outline (path signal 150  -8890 -11430  -8890 1270))
+      (outline (path signal 150  3810 -11430  -8890 -11430))
+      (outline (path signal 150  3810 1270  3810 -11430))
+      (outline (path signal 150  -8890 1270  3810 1270))
+      (pin Round[A]Pad_2200.000000_um 2 -6350 -2540)
+      (pin Round[A]Pad_2200.000000_um 1 0 0)
+      (keepout "" (circle F.Cu 2200 2540 -5080))
+      (keepout "" (circle B.Cu 2200 2540 -5080))
+      (keepout "" (circle F.Cu 2200 -7620 -5080))
+      (keepout "" (circle B.Cu 2200 -7620 -5080))
+      (keepout "" (circle F.Cu 4500 -2540 -5080))
+      (keepout "" (circle B.Cu 4500 -2540 -5080))
+    )
+    (image Button_Switch_Keyboard:SW_Cherry_MX1A_1.00u_PCB::1
+      (outline (polygon signal 0  4055 -11675  -9135 -11675  -9135 1515  4055 1515))
+      (outline (path signal 150  -8890 1270  3810 1270))
+      (outline (path signal 150  3810 1270  3810 -11430))
+      (outline (path signal 150  3810 -11430  -8890 -11430))
+      (outline (path signal 150  -8890 -11430  -8890 1270))
+      (outline (path signal 150  -12065 4445  6985 4445))
+      (outline (path signal 150  6985 4445  6985 -14605))
+      (outline (path signal 150  6985 -14605  -12065 -14605))
+      (outline (path signal 150  -12065 -14605  -12065 4445))
+      (outline (path signal 120  -9525 1905  4445 1905))
+      (outline (path signal 120  4445 1905  4445 -12065))
+      (outline (path signal 120  4445 -12065  -9525 -12065))
+      (outline (path signal 120  -9525 -12065  -9525 1905))
+      (pin Round[A]Pad_2200.000000_um 1 0 0)
+      (pin Round[A]Pad_2200.000000_um 2 -6350 -2540)
+      (keepout "" (circle F.Cu 4500 -2540 -5080))
+      (keepout "" (circle B.Cu 4500 -2540 -5080))
+      (keepout "" (circle F.Cu 2200 -7620 -5080))
+      (keepout "" (circle B.Cu 2200 -7620 -5080))
+      (keepout "" (circle F.Cu 2200 2540 -5080))
+      (keepout "" (circle B.Cu 2200 2540 -5080))
+    )
+    (image Button_Switch_Keyboard:SW_Cherry_MX1A_2.00u_PCB
+      (outline (polygon signal 0  4055 -11675  -9135 -11675  -9135 1515  4055 1515))
+      (outline (path signal 150  -8890 1270  3810 1270))
+      (outline (path signal 150  3810 1270  3810 -11430))
+      (outline (path signal 150  3810 -11430  -8890 -11430))
+      (outline (path signal 150  -8890 -11430  -8890 1270))
+      (outline (path signal 150  -21590 4445  16510 4445))
+      (outline (path signal 150  16510 4445  16510 -14605))
+      (outline (path signal 150  16510 -14605  -21590 -14605))
+      (outline (path signal 150  -21590 -14605  -21590 4445))
+      (outline (path signal 120  -9525 1905  4445 1905))
+      (outline (path signal 120  4445 1905  4445 -12065))
+      (outline (path signal 120  4445 -12065  -9525 -12065))
+      (outline (path signal 120  -9525 -12065  -9525 1905))
+      (pin Round[A]Pad_2200.000000_um 1 0 0)
+      (pin Round[A]Pad_2200.000000_um 2 -6350 -2540)
+      (keepout "" (circle F.Cu 4500 -2540 -5080))
+      (keepout "" (circle B.Cu 4500 -2540 -5080))
+      (keepout "" (circle F.Cu 2200 -7620 -5080))
+      (keepout "" (circle B.Cu 2200 -7620 -5080))
+      (keepout "" (circle F.Cu 2200 2540 -5080))
+      (keepout "" (circle B.Cu 2200 2540 -5080))
+      (keepout "" (circle F.Cu 4500 9360 -13320))
+      (keepout "" (circle B.Cu 4500 9360 -13320))
+      (keepout "" (circle F.Cu 4500 -14440 -13320))
+      (keepout "" (circle B.Cu 4500 -14440 -13320))
+      (keepout "" (circle F.Cu 3550 -14440 1920))
+      (keepout "" (circle B.Cu 3550 -14440 1920))
+      (keepout "" (circle F.Cu 3550 9360 1920))
+      (keepout "" (circle B.Cu 3550 9360 1920))
+    )
+    (image promicro:ProMicro
+      (outline (path signal 150  15240 8890  15240 -8890))
+      (outline (path signal 150  15240 -8890  -15240 -8890))
+      (outline (path signal 150  -15240 -8890  -15240 -3810))
+      (outline (path signal 150  -15240 -3810  -17780 -3810))
+      (outline (path signal 150  -17780 -3810  -17780 3810))
+      (outline (path signal 150  -17780 3810  -15240 3810))
+      (outline (path signal 150  -15240 3810  -15240 8890))
+      (outline (path signal 150  -15240 8890  15240 8890))
+      (outline (path signal 150  -15240 -8890  15240 -8890))
+      (outline (path signal 150  -15240 -8890  -15240 -3810))
+      (outline (path signal 150  -15240 -3810  -17780 -3810))
+      (outline (path signal 150  -17780 -3810  -17780 3810))
+      (outline (path signal 150  -17780 3810  -15240 3810))
+      (outline (path signal 150  -15240 3810  -15240 8890))
+      (outline (path signal 150  -15240 8890  15240 8890))
+      (outline (path signal 150  15240 8890  15240 -8890))
+      (pin Rect[A]Pad_1600.000000x1600.000000_um 1 -13970 -7620)
+      (pin Round[A]Pad_1600.000000_um 2 -11430 -7620)
+      (pin Round[A]Pad_1600.000000_um 3 -8890 -7620)
+      (pin Round[A]Pad_1600.000000_um 4 -6350 -7620)
+      (pin Round[A]Pad_1600.000000_um 5 -3810 -7620)
+      (pin Round[A]Pad_1600.000000_um 6 -1270 -7620)
+      (pin Round[A]Pad_1600.000000_um 7 1270 -7620)
+      (pin Round[A]Pad_1600.000000_um 8 3810 -7620)
+      (pin Round[A]Pad_1600.000000_um 9 6350 -7620)
+      (pin Round[A]Pad_1600.000000_um 10 8890 -7620)
+      (pin Round[A]Pad_1600.000000_um 11 11430 -7620)
+      (pin Round[A]Pad_1600.000000_um 12 13970 -7620)
+      (pin Round[A]Pad_1600.000000_um 13 13970 7620)
+      (pin Round[A]Pad_1600.000000_um 14 11430 7620)
+      (pin Round[A]Pad_1600.000000_um 15 8890 7620)
+      (pin Round[A]Pad_1600.000000_um 16 6350 7620)
+      (pin Round[A]Pad_1600.000000_um 17 3810 7620)
+      (pin Round[A]Pad_1600.000000_um 18 1270 7620)
+      (pin Round[A]Pad_1600.000000_um 19 -1270 7620)
+      (pin Round[A]Pad_1600.000000_um 20 -3810 7620)
+      (pin Round[A]Pad_1600.000000_um 21 -6350 7620)
+      (pin Round[A]Pad_1600.000000_um 22 -8890 7620)
+      (pin Round[A]Pad_1600.000000_um 23 -11430 7620)
+      (pin Round[A]Pad_1600.000000_um 24 -13970 7620)
+    )
+    (image Button_Switch_SMD:SW_SPST_TL3342
+      (outline (polygon signal 0  4245 2995  4245 -2995  -4245 -2995  -4245 2995))
+      (outline (path signal 100  3200 -2100  3200 -1600))
+      (outline (path signal 100  3200 2100  3200 1600))
+      (outline (path signal 100  -3200 -2100  -3200 -1600))
+      (outline (path signal 100  -3200 2100  -3200 1600))
+      (outline (path signal 100  2700 2100  2700 1600))
+      (outline (path signal 100  1700 2100  3200 2100))
+      (outline (path signal 100  3200 1600  2200 1600))
+      (outline (path signal 100  -2700 2100  -2700 1600))
+      (outline (path signal 100  -1700 2100  -3200 2100))
+      (outline (path signal 100  -3200 1600  -2200 1600))
+      (outline (path signal 100  -2700 -2100  -2700 -1600))
+      (outline (path signal 100  -3200 -1600  -2200 -1600))
+      (outline (path signal 100  -1700 -2100  -3200 -2100))
+      (outline (path signal 100  1700 -2100  3200 -2100))
+      (outline (path signal 100  2700 -2100  2700 -1600))
+      (outline (path signal 100  3200 -1600  2200 -1600))
+      (outline (path signal 120  -1700 -2300  -1250 -2750))
+      (outline (path signal 120  1700 -2300  1250 -2750))
+      (outline (path signal 120  1700 2300  1250 2750))
+      (outline (path signal 120  -1700 2300  -1250 2750))
+      (outline (path signal 100  -2000 1000  -1000 2000))
+      (outline (path signal 100  -1000 2000  1000 2000))
+      (outline (path signal 100  1000 2000  2000 1000))
+      (outline (path signal 100  2000 1000  2000 -1000))
+      (outline (path signal 100  2000 -1000  1000 -2000))
+      (outline (path signal 100  1000 -2000  -1000 -2000))
+      (outline (path signal 100  -1000 -2000  -2000 -1000))
+      (outline (path signal 100  -2000 -1000  -2000 1000))
+      (outline (path signal 120  2750 1000  2750 -1000))
+      (outline (path signal 120  -1250 -2750  1250 -2750))
+      (outline (path signal 120  -2750 1000  -2750 -1000))
+      (outline (path signal 120  -1250 2750  1250 2750))
+      (outline (path signal 100  -2600 1200  -2600 -1200))
+      (outline (path signal 100  -2600 -1200  -1200 -2600))
+      (outline (path signal 100  -1200 -2600  1200 -2600))
+      (outline (path signal 100  1200 -2600  2600 -1200))
+      (outline (path signal 100  2600 -1200  2600 1200))
+      (outline (path signal 100  2600 1200  1200 2600))
+      (outline (path signal 100  1200 2600  -1200 2600))
+      (outline (path signal 100  -1200 2600  -2600 1200))
+      (outline (path signal 100  0 1000  195.09 980.785  382.683 923.88  555.57 831.47
+            707.107 707.107  831.47 555.57  923.88 382.683  980.785 195.09
+            1000 0  980.785 -195.09  923.88 -382.683  831.47 -555.57  707.107 -707.107
+            555.57 -831.47  382.683 -923.88  195.09 -980.785  0 -1000  -195.09 -980.785
+            -382.683 -923.88  -555.57 -831.47  -707.107 -707.107  -831.47 -555.57
+            -923.88 -382.683  -980.785 -195.09  -1000 0  -980.785 195.09
+            -923.88 382.683  -831.47 555.57  -707.107 707.107  -555.57 831.47
+            -382.683 923.88  -195.09 980.785  0 1000))
+      (pin Rect[T]Pad_1700.000000x1000.000000_um 1 -3150 1900)
+      (pin Rect[T]Pad_1700.000000x1000.000000_um 1@1 3150 1900)
+      (pin Rect[T]Pad_1700.000000x1000.000000_um 2 -3150 -1900)
+      (pin Rect[T]Pad_1700.000000x1000.000000_um 2@1 3150 -1900)
+    )
+    (image keyboard_parts:D_SOD123_axial::1
+      (outline (path signal 200  -2275 1200  -2275 -1200))
+      (outline (path signal 200  -2450 1200  -2450 -1200))
+      (outline (path signal 200  -2625 1200  -2625 -1200))
+      (outline (path signal 200  -3025 -1200  -3025 1200))
+      (outline (path signal 200  -2800 1200  -2800 -1200))
+      (outline (path signal 200  -2925 1200  -2925 -1200))
+      (outline (path signal 200  -3000 1200  2800 1200))
+      (outline (path signal 200  2800 1200  2800 -1200))
+      (outline (path signal 200  2800 -1200  -3000 -1200))
+      (pin Rect[T]Pad_1200.000000x1200.000000_um 2 1575 0)
+      (pin Rect[T]Pad_1200.000000x1200.000000_um 1 -1575 0)
+      (pin Rect[A]Pad_1600.000000x1600.000000_um 1@1 -3900 0)
+      (pin Round[A]Pad_1600.000000_um 2@1 3900 0)
+      (pin Rect[T]Pad_2500.000000x500.000000_um 1@2 -2700 0)
+      (pin Rect[T]Pad_2500.000000x500.000000_um 2@2 2700 0)
+    )
+    (image qmk:qmk_powered
+    )
+    (padstack Round[A]Pad_1600.000000_um
+      (shape (circle F.Cu 1600))
+      (shape (circle B.Cu 1600))
+      (attach off)
+    )
+    (padstack Round[A]Pad_2200.000000_um
+      (shape (circle F.Cu 2200))
+      (shape (circle B.Cu 2200))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_2500.000000x500.000000_um
+      (shape (rect F.Cu -1250 -250 1250 250))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_1200.000000x1200.000000_um
+      (shape (rect F.Cu -600 -600 600 600))
+      (attach off)
+    )
+    (padstack Rect[A]Pad_1600.000000x1600.000000_um
+      (shape (rect F.Cu -800 -800 800 800))
+      (shape (rect B.Cu -800 -800 800 800))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_1700.000000x1000.000000_um
+      (shape (rect F.Cu -850 -500 850 500))
+      (attach off)
+    )
+    (padstack "Via[0-1]_800:400_um"
+      (shape (circle F.Cu 800))
+      (shape (circle B.Cu 800))
+      (attach off)
+    )
+  )
+  (network
+    (net Row0
+      (pins D0-1 D0-1@1 D0-1@2 U1-20 D1-1 D1-1@1 D1-1@2 D2-1 D2-1@1 D2-1@2)
+    )
+    (net "Net-(D0-Pad2)"
+      (pins D0-2 D0-2@1 D0-2@2 K0-2)
+    )
+    (net "Net-(D1-Pad2)"
+      (pins K1-2 D1-2 D1-2@1 D1-2@2)
+    )
+    (net "Net-(D2-Pad2)"
+      (pins K2-2 D2-2 D2-2@1 D2-2@2)
+    )
+    (net "Net-(D3-Pad2)"
+      (pins K3-2 D3-2 D3-2@1 D3-2@2)
+    )
+    (net Row1
+      (pins U1-19 D3-1 D3-1@1 D3-1@2 D4-1 D4-1@1 D4-1@2 D5-1 D5-1@1 D5-1@2)
+    )
+    (net "Net-(D4-Pad2)"
+      (pins K4-2 D4-2 D4-2@1 D4-2@2)
+    )
+    (net "Net-(D5-Pad2)"
+      (pins K5-2 D5-2 D5-2@1 D5-2@2)
+    )
+    (net "Net-(D6-Pad2)"
+      (pins K6-2 D6-2 D6-2@1 D6-2@2)
+    )
+    (net Row2
+      (pins U1-18 D6-1 D6-1@1 D6-1@2 D7-1 D7-1@1 D7-1@2 D8-1 D8-1@1 D8-1@2)
+    )
+    (net "Net-(D7-Pad2)"
+      (pins K7-2 D7-2 D7-2@1 D7-2@2)
+    )
+    (net "Net-(D8-Pad2)"
+      (pins K8-2 D8-2 D8-2@1 D8-2@2)
+    )
+    (net Row3
+      (pins U1-17 D9-1 D9-1@1 D9-1@2 D10-1 D10-1@1 D10-1@2 D11-1 D11-1@1 D11-1@2)
+    )
+    (net "Net-(D9-Pad2)"
+      (pins K9-2 D9-2 D9-2@1 D9-2@2)
+    )
+    (net "Net-(D10-Pad2)"
+      (pins K10-2 D10-2 D10-2@1 D10-2@2)
+    )
+    (net "Net-(D11-Pad2)"
+      (pins K11-2 D11-2 D11-2@1 D11-2@2)
+    )
+    (net "Net-(D12-Pad2)"
+      (pins K12-2 D12-2 D12-2@1 D12-2@2)
+    )
+    (net Row4
+      (pins U1-16 D12-1 D12-1@1 D12-1@2 D13-1 D13-1@1 D13-1@2)
+    )
+    (net "Net-(D13-Pad2)"
+      (pins K13-2 D13-2 D13-2@1 D13-2@2)
+    )
+    (net Col0
+      (pins K0-1 K3-1 K6-1 K9-1 K12-1 U1-13)
+    )
+    (net Col1
+      (pins K1-1 K4-1 K7-1 K10-1 K13-1 U1-14)
+    )
+    (net Col2
+      (pins K2-1 K5-1 K8-1 K11-1 U1-15)
+    )
+    (net "Net-(U1-Pad1)"
+      (pins U1-1)
+    )
+    (net "Net-(U1-Pad2)"
+      (pins U1-2)
+    )
+    (net "Net-(U1-Pad3)"
+      (pins U1-3)
+    )
+    (net "Net-(U1-Pad4)"
+      (pins U1-4)
+    )
+    (net "Net-(U1-Pad5)"
+      (pins U1-5)
+    )
+    (net "Net-(U1-Pad6)"
+      (pins U1-6)
+    )
+    (net "Net-(U1-Pad7)"
+      (pins U1-7)
+    )
+    (net "Net-(U1-Pad8)"
+      (pins U1-8)
+    )
+    (net "Net-(U1-Pad9)"
+      (pins U1-9)
+    )
+    (net "Net-(U1-Pad10)"
+      (pins U1-10)
+    )
+    (net "Net-(U1-Pad11)"
+      (pins U1-11)
+    )
+    (net "Net-(U1-Pad12)"
+      (pins U1-12)
+    )
+    (net "Net-(U1-Pad21)"
+      (pins U1-21)
+    )
+    (net "Net-(U1-Pad24)"
+      (pins U1-24)
+    )
+    (net "Net-(SW_RST1-Pad1)"
+      (pins U1-23 SW_RST1-1 SW_RST1-1@1)
+    )
+    (net "Net-(SW_RST1-Pad2)"
+      (pins U1-22 SW_RST1-2 SW_RST1-2@1)
+    )
+    (class kicad_default Col0 Col1 Col2 "Net-(D0-Pad2)" "Net-(D1-Pad2)" "Net-(D10-Pad2)"
+      "Net-(D11-Pad2)" "Net-(D12-Pad2)" "Net-(D13-Pad2)" "Net-(D2-Pad2)" "Net-(D3-Pad2)"
+      "Net-(D4-Pad2)" "Net-(D5-Pad2)" "Net-(D6-Pad2)" "Net-(D7-Pad2)" "Net-(D8-Pad2)"
+      "Net-(D9-Pad2)" "Net-(SW_RST1-Pad1)" "Net-(SW_RST1-Pad2)" "Net-(U1-Pad1)"
+      "Net-(U1-Pad10)" "Net-(U1-Pad11)" "Net-(U1-Pad12)" "Net-(U1-Pad2)" "Net-(U1-Pad21)"
+      "Net-(U1-Pad24)" "Net-(U1-Pad3)" "Net-(U1-Pad4)" "Net-(U1-Pad5)" "Net-(U1-Pad6)"
+      "Net-(U1-Pad7)" "Net-(U1-Pad8)" "Net-(U1-Pad9)" Row0 Row1 Row2 Row3
+      Row4
+      (circuit
+        (use_via "Via[0-1]_800:400_um")
+      )
+      (rule
+        (width 250)
+        (clearance 200)
+      )
+    )
+  )
+  (wiring
+  )
+)
