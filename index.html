@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PcbAi veri fabrikası</title>
+<style>
+:root{--bg:#0f1216;--kart:#171b21;--cizgi:#262c35;--yazi:#dfe3e8;--soluk:#7a8290;--yesil:#4cd97b;--sari:#f5c542;--kirmizi:#ff6b6b;--mavi:#5ec8f2}
+@media (prefers-color-scheme: light){:root{--bg:#f5f6f8;--kart:#fff;--cizgi:#e1e4e8;--yazi:#1d2127;--soluk:#68707c;--yesil:#1f9d55;--sari:#b7791f;--kirmizi:#d64545;--mavi:#1f78b4}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--yazi);font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:960px;margin:0 auto;padding:20px 16px 40px}
+h1{font-size:20px;margin:0 0 4px}
+.alt{color:var(--soluk);font-size:12px}
+.izgara{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin:16px 0}
+.kart{background:var(--kart);border:1px solid var(--cizgi);border-radius:10px;padding:12px 14px}
+.kart h2{font-size:12px;font-weight:600;color:var(--soluk);margin:0 0 6px;text-transform:uppercase;letter-spacing:.04em}
+.buyuk{font-size:24px;font-weight:650;font-variant-numeric:tabular-nums}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+td,th{padding:8px 6px;border-bottom:1px solid var(--cizgi);text-align:left;vertical-align:top}
+th{font-size:12px;color:var(--soluk);font-weight:600}
+.bar{height:6px;background:var(--cizgi);border-radius:3px;overflow:hidden;margin-top:4px;min-width:80px}
+.bar i{display:block;height:100%;background:var(--yesil)}
+.etiket{font-size:12px;padding:1px 7px;border-radius:9px;border:1px solid currentColor;white-space:nowrap}
+.y{color:var(--yesil)}.s{color:var(--sari)}.k{color:var(--kirmizi)}.m{color:var(--mavi)}.so{color:var(--soluk)}
+.neden{color:var(--soluk);font-size:12px}
+.tablo{overflow-x:auto}
+</style>
+</head>
+<body>
+<main>
+<h1>PcbAi veri fabrikası</h1>
+<div class="alt" id="zaman">yükleniyor…</div>
+<div class="izgara" id="ozet"></div>
+<div class="kart tablo"><h2>Aşamalar</h2><table id="asamalar"></table></div>
+<div class="izgara" id="donanim"></div>
+<p class="alt">Sayfa 60 sn'de bir yenilenir; makine özeti 2 dk'da bir gönderir. Yalnız sayılar ve durum yayınlanır.</p>
+</main>
+<script>
+const URL_ = "https://api.github.com/repos/ByTaymur/pcbai-fabrika-durum/contents/status.json?ref=durum";
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const isi = (t, a, b) => t == null ? "so" : t >= b ? "k" : t >= a ? "s" : "y";
+function durumRenk(d){ if(/HATA/.test(d)) return "k"; if(/bitti|çalışıyor|başlatıldı|güncel/.test(d)) return "y"; return "s"; }
+async function yukle(){
+  try{
+    const r = await fetch(URL_, {headers:{Accept:"application/vnd.github.raw+json"}, cache:"no-store"});
+    if(!r.ok) throw new Error(r.status);
+    const d = await r.json();
+    const yas = Math.round((Date.now() - new Date(d.zaman)) / 60000);
+    document.getElementById("zaman").innerHTML = `son güncelleme: ${new Date(d.zaman).toLocaleString("tr-TR")} <span class="${yas > 6 ? "k" : "so"}">(${yas} dk önce${yas > 6 ? " — makine özet göndermiyor" : ""})</span>`;
+    const toplam = Object.values(d.hazir || {}).reduce((a, b) => a + b, 0);
+    document.getElementById("ozet").innerHTML =
+      `<div class="kart"><h2>Hazır örnek (toplanan)</h2><div class="buyuk">${toplam.toLocaleString("tr-TR")}</div><div class="neden">${Object.entries(d.hazir||{}).map(([k,v])=>`${esc(k)} ${v}`).join(" · ")}</div></div>` +
+      `<div class="kart"><h2>Üretilen (tüm aşamalar)</h2><div class="buyuk">${d.asamalar.reduce((a,s)=>a+s.ornek,0).toLocaleString("tr-TR")}</div></div>` +
+      `<div class="kart"><h2>Zincir son tur</h2><div class="buyuk" style="font-size:18px">${esc((d.zincir.son_tur||"").slice(11))}</div><div class="neden">10 dk'da bir otomatik</div></div>`;
+    const z = (d.zincir && d.zincir.asamalar) || {};
+    let rows = `<tr><th>Aşama</th><th>İşçi</th><th>İlerleme</th><th>Örnek</th><th>Zincir</th></tr>`;
+    for(const s of d.asamalar){
+      const yuzde = s.parca ? Math.round(100 * s.bitti / s.parca) : 0;
+      const zd = (z[s.ad] && z[s.ad].durum) || "—";
+      const neden = Object.entries(s.nedenler).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`${esc(k)}=${v}`).join("  ");
+      rows += `<tr><td><b>${esc(s.ad)}</b><div class="neden">${esc(s.aciklama)}</div></td><td>${esc(s.isci)}</td>
+        <td>${s.bitti}/${s.parca} ${s.hata ? `<span class="k">hata ${s.hata}</span>` : ""}<div class="bar"><i style="width:${yuzde}%"></i></div><div class="neden">${neden}</div></td>
+        <td class="m">${s.ornek.toLocaleString("tr-TR")}</td><td><span class="etiket ${durumRenk(zd)}">${esc(zd)}</span></td></tr>`;
+    }
+    if(z["kart-cikarimi"]) rows += `<tr><td><b>kart-cikarimi</b></td><td>yerel</td><td colspan="2"></td><td><span class="etiket ${durumRenk(z["kart-cikarimi"].durum)}">${esc(z["kart-cikarimi"].durum)}</span></td></tr>`;
+    document.getElementById("asamalar").innerHTML = rows;
+    const g = d.donanim.gpu || {}, c = d.donanim.cpu || {}, m = d.donanim.ram || {};
+    document.getElementById("donanim").innerHTML =
+      `<div class="kart"><h2>GPU (RX 7900 XTX)</h2><div class="buyuk">${g.kullanim ?? "–"}%</div>
+        <div>VRAM ${g.vram_gb}/${g.vram_toplam_gb} GB · ${g.guc_w ?? "–"} W</div>
+        <div>kenar <span class="${isi(g.kenar_c,75,90)}">${Math.round(g.kenar_c)}°C</span> · junction <span class="${isi(g.junction_c,90,105)}">${Math.round(g.junction_c)}°C</span> · bellek <span class="${isi(g.bellek_c,90,100)}">${Math.round(g.bellek_c)}°C</span></div></div>` +
+      `<div class="kart"><h2>CPU</h2><div class="buyuk">${c.kullanim ?? "–"}%</div><div>yük ${esc(c.yuk)} · <span class="${isi(c.sicaklik_c,80,90)}">${Math.round(c.sicaklik_c)}°C</span></div></div>` +
+      `<div class="kart"><h2>RAM</h2><div class="buyuk">${m.toplam_gb - m.bos_gb} / ${m.toplam_gb} GB</div><div>boş ${m.bos_gb} GB</div></div>`;
+  }catch(e){
+    document.getElementById("zaman").innerHTML = `<span class="k">durum alınamadı (${esc(e.message)})</span>`;
+  }
+}
+yukle(); setInterval(yukle, 60000);
+</script>
+</body>
+</html>
