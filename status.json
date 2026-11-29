@@ -1,5 +1,5 @@
 {
- "zaman": "2026-11-29T19:03:06+00:00",
+ "zaman": "2026-11-29T19:05:22+00:00",
  "asamalar": [
   {
    "ad": "grup",
@@ -95,10 +95,10 @@
    "ad": "kompakt",
    "isci": "yerel",
    "aciklama": "yerleşim örneklerini kompakt girdiye çevir",
-   "parca": 0,
+   "parca": 1,
    "bitti": 0,
    "hata": 0,
-   "ornek": 0,
+   "ornek": 214,
    "nedenler": {}
   },
   {
@@ -126,17 +126,17 @@
    "isci": "yerel-gpu",
    "aciklama": "yerel öğretmen (qwen36moe) ile QA açıklaması",
    "parca": 29,
-   "bitti": 9,
+   "bitti": 10,
    "hata": 0,
-   "ornek": 448,
+   "ornek": 498,
    "nedenler": {
-    "ok": 448,
+    "ok": 498,
     "value_changed": 2
    }
   }
  ],
  "zincir": {
-  "son_tur": "2026-11-29T21:54:47",
+  "son_tur": "2026-11-29T22:04:47",
   "asamalar": {
    "grup": {
     "isci": "yerel",
@@ -144,7 +144,7 @@
    },
    "rota": {
     "isci": "yerel",
-    "durum": "başlatıldı"
+    "durum": "bitti"
    },
    "qa": {
     "isci": "yerel",
@@ -160,11 +160,23 @@
    },
    "freerouting": {
     "isci": "github-actions",
-    "durum": "sırada: rota bekleniyor"
+    "durum": "gönderici hazırlanıyor"
    },
    "qa-aciklama": {
     "isci": "yerel",
     "durum": "çalışıyor"
+   },
+   "kompakt": {
+    "isci": "yerel",
+    "durum": "başlatıldı"
+   },
+   "karisim": {
+    "isci": "yerel",
+    "durum": "sırada: kompakt, qa-aciklama bekleniyor"
+   },
+   "egitim": {
+    "isci": "yerel",
+    "durum": "sırada: karisim bekleniyor"
    },
    "kart-cikarimi": {
     "isci": "yerel",
@@ -176,23 +188,23 @@
   "grup": 989,
   "harici": 5833,
   "qa": 1431,
-  "rota": 1392,
+  "rota": 1407,
   "sema": 346
  },
  "donanim": {
   "gpu": {
-   "kullanim": 93.0,
-   "vram_gb": 22.0,
+   "kullanim": 92.0,
+   "vram_gb": 22.3,
    "vram_toplam_gb": 24,
    "kenar_c": 62.0,
-   "junction_c": 103.0,
-   "bellek_c": 87.0,
-   "guc_w": 260
+   "junction_c": 99.0,
+   "bellek_c": 86.0,
+   "guc_w": 252
   },
   "cpu": {
-   "kullanim": 22,
-   "sicaklik_c": 84.75,
-   "yuk": "2.15"
+   "kullanim": 25,
+   "sicaklik_c": 85.125,
+   "yuk": "3.26"
   },
   "ram": {
    "toplam_gb": 38,
