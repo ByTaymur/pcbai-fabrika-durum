@@ -1,0 +1,50 @@
+name: freerouting
+# PcbAi veri fabrikası: fr-is dalındaki parca-NNNN/*.dsn dosyalarını Freerouting ile rotalar.
+# Girdi yalnız yeniden dağıtılabilir lisanslı açık kaynak kartlardır. Sonuç: SES + ölçüm (artifact, 3 gün).
+on:
+  workflow_dispatch:
+    inputs:
+      parca:
+        description: "parça klasörü (ör. parca-0000)"
+        required: true
+permissions:
+  contents: read
+jobs:
+  rota:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy:
+      fail-fast: false
+      matrix:
+        dilim: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: fr-is
+          sparse-checkout: ${{ inputs.parca }}
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "21"
+      - name: freerouting indir
+        run: curl -fsSL -o fr.jar https://github.com/freerouting/freerouting/releases/download/v2.1.0/freerouting-2.1.0.jar
+      - name: rotala
+        run: |
+          sudo apt-get install -y -qq xvfb >/dev/null
+          mkdir -p out
+          i=0
+          for f in "${{ inputs.parca }}"/*.dsn; do
+            if [ $((i % 4)) -eq ${{ matrix.dilim }} ]; then
+              id=$(basename "$f" .dsn)
+              start=$(date +%s)
+              timeout 300 xvfb-run -a java -Xmx3g -jar fr.jar -de "$f" -do "out/$id.ses" -mp 30 > "out/$id.log" 2>&1 || true
+              echo "{\"id\":\"$id\",\"sure\":$(( $(date +%s) - start )),\"ses\":$([ -s "out/$id.ses" ] && echo true || echo false)}" >> out/olcum.jsonl
+              tail -c 2000 "out/$id.log" > "out/$id.log.tail"; rm -f "out/$id.log"
+            fi
+            i=$((i + 1))
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sonuc-${{ inputs.parca }}-${{ matrix.dilim }}
+          path: out/
+          retention-days: 3
