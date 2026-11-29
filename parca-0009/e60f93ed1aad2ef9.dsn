@@ -1,0 +1,138 @@
+(pcb "e60f93ed1aad2ef9.dsn"
+  (parser
+    (string_quote ")
+    (space_in_quoted_tokens on)
+    (host_cad "KiCad's Pcbnew")
+    (host_version "10.0.7+dfsg-1")
+  )
+  (resolution um 10)
+  (unit um)
+  (structure
+    (layer F.Cu
+      (type signal)
+      (property
+        (index 0)
+      )
+    )
+    (layer B.Cu
+      (type signal)
+      (property
+        (index 1)
+      )
+    )
+    (boundary
+      (path pcb 0  165000 -79000  165000 -85000  164000 -86000  154000 -86000
+            153000 -85000  153000 -79000  154000 -78000  164000 -78000  165000 -79000)
+    )
+    (plane "Net-(AE1-Pad2)" (polygon F.Cu 0  156997 -83439  155702 -83439  154432 -83439  154432 -82931
+            154432 -82423  156997 -82423  156997 -83439))
+    (plane GND (polygon F.Cu 0  165000 -86000  157226 -86000  157226 -77978  165000 -78000
+            165000 -86000))
+    (plane GND (polygon B.Cu 0  165000 -86000  157226 -86000  157226 -77978  165000 -78000
+            165000 -86000))
+    (plane "Net-(AE1-Pad1)" (polygon F.Cu 0  156997 -81661  154432 -81661  154432 -80645  155702 -80645
+            156997 -80645  156997 -81661))
+    (plane "Net-(J1-Pad1)" (polygon F.Cu 0  162179 -81661  157861 -81661  157861 -80645  160274 -80645
+            161417 -80645  162179 -80645  162179 -81661))
+    (via "Via[0-1]_800:400_um")
+    (rule
+      (width 250)
+      (clearance 200)
+      (clearance 50 (type smd_smd))
+    )
+  )
+  (placement
+    (component ""
+      (place REF** 161290 -80772 front 90)
+      (place REF**_1 154940 -80137 front 0)
+      (place REF**_2 154940 -83947 front 0)
+    )
+    (component RF_Converter:Balun_Johanson_0896BM15A0001
+      (place U1 157480 -82042 front -90 (PN 0915BM15A0001))
+    )
+    (component TXV_Library_Footprints:PlatedEdgePad_6mm
+      (place REF**_3 161290 -80772 back 0 (PN PlatedEdgePad_6mm))
+    )
+  )
+  (library
+    (image ""
+      (pin RoundRect[T]Pad_3000.000000x2000.000000_501.903000_um_0.000000_0 (rotate 90) 1 0 0)
+    )
+    (image RF_Converter:Balun_Johanson_0896BM15A0001
+      (outline (polygon signal 0  1645 1245  1645 -1245  -1645 -1245  -1645 1245))
+      (outline (path signal 120  -1300 1050  600 1050))
+      (outline (path signal 120  -600 -1050  600 -1050))
+      (outline (path signal 100  -312.5 1000  -625 687.5))
+      (outline (path signal 100  625 1000  625 -1000))
+      (outline (path signal 100  -625 -1000  -625 687.5))
+      (outline (path signal 100  -312.5 1000  625 1000))
+      (outline (path signal 100  625 -1000  -625 -1000))
+      (pin Rect[T]Pad_1000.000000x350.000000_um 1 -900 650)
+      (pin Rect[T]Pad_1000.000000x350.000000_um 2 -900 0)
+      (pin Rect[T]Pad_1000.000000x350.000000_um 3 -900 -650)
+      (pin Rect[T]Pad_1000.000000x350.000000_um 4 900 -650)
+      (pin Rect[T]Pad_1000.000000x350.000000_um 5 900 0)
+      (pin Rect[T]Pad_1000.000000x350.000000_um 6 900 650)
+    )
+    (image TXV_Library_Footprints:PlatedEdgePad_6mm
+      (outline (path signal 120  -4000 0  4000 0))
+      (pin RoundRect[T]Pad_5000.000000x2000.000000_501.903000_um_0.000000_0 1 0 0)
+    )
+    (padstack RoundRect[T]Pad_3000.000000x2000.000000_501.903000_um_0.000000_0
+      (shape (polygon F.Cu 0  -1501.9 500  -1490.43 606.687  -1440.51 740.537  -1354.9 854.899
+            -1240.54 940.51  -1106.69 990.433  -999.999 1001.9  1000 1001.9
+            1106.69 990.433  1240.54 940.51  1354.9 854.899  1440.51 740.537
+            1490.43 606.687  1501.9 499.999  1501.9 -500  1490.43 -606.687
+            1440.51 -740.537  1354.9 -854.899  1240.54 -940.51  1106.69 -990.433
+            999.999 -1001.9  -1000 -1001.9  -1106.69 -990.433  -1240.54 -940.51
+            -1354.9 -854.899  -1440.51 -740.537  -1490.43 -606.687  -1501.9 -499.999
+            -1501.9 500))
+      (attach off)
+    )
+    (padstack RoundRect[T]Pad_5000.000000x2000.000000_501.903000_um_0.000000_0
+      (shape (polygon F.Cu 0  -2501.9 500  -2490.43 606.687  -2440.51 740.537  -2354.9 854.899
+            -2240.54 940.51  -2106.69 990.433  -2000 1001.9  2000 1001.9
+            2106.69 990.433  2240.54 940.51  2354.9 854.899  2440.51 740.537
+            2490.43 606.687  2501.9 499.999  2501.9 -500  2490.43 -606.687
+            2440.51 -740.537  2354.9 -854.899  2240.54 -940.51  2106.69 -990.433
+            2000 -1001.9  -2000 -1001.9  -2106.69 -990.433  -2240.54 -940.51
+            -2354.9 -854.899  -2440.51 -740.537  -2490.43 -606.687  -2501.9 -499.999
+            -2501.9 500))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_1000.000000x350.000000_um
+      (shape (rect F.Cu -500 -175 500 175))
+      (attach off)
+    )
+    (padstack "Via[0-1]_800:400_um"
+      (shape (circle F.Cu 800))
+      (shape (circle B.Cu 800))
+      (attach off)
+    )
+  )
+  (network
+    (net GND
+      (pins U1-2 U1-5 U1-6 REF**_3-1)
+    )
+    (net "Net-(J1-Pad1)"
+      (pins REF**-1 U1-1)
+    )
+    (net "Net-(AE1-Pad1)"
+      (pins U1-3 REF**_1-1)
+    )
+    (net "Net-(AE1-Pad2)"
+      (pins U1-4 REF**_2-1)
+    )
+    (class kicad_default GND "Net-(AE1-Pad1)" "Net-(AE1-Pad2)" "Net-(J1-Pad1)"
+      (circuit
+        (use_via "Via[0-1]_800:400_um")
+      )
+      (rule
+        (width 250)
+        (clearance 200)
+      )
+    )
+  )
+  (wiring
+  )
+)
