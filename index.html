@@ -37,13 +37,13 @@ th{font-size:12px;color:var(--soluk);font-weight:600}
 <p class="alt">Sayfa 60 sn'de bir yenilenir; makine özeti 2 dk'da bir gönderir. Yalnız sayılar ve durum yayınlanır.</p>
 </main>
 <script>
-const URL_ = "https://api.github.com/repos/ByTaymur/pcbai-fabrika-durum/contents/status.json?ref=durum";
+const URL_ = "https://raw.githubusercontent.com/ByTaymur/pcbai-fabrika-durum/durum/status.json";
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const isi = (t, a, b) => t == null ? "so" : t >= b ? "k" : t >= a ? "s" : "y";
 function durumRenk(d){ if(/HATA/.test(d)) return "k"; if(/bitti|çalışıyor|başlatıldı|güncel/.test(d)) return "y"; return "s"; }
 async function yukle(){
   try{
-    const r = await fetch(URL_, {headers:{Accept:"application/vnd.github.raw+json"}, cache:"no-store"});
+    const r = await fetch(URL_ + "?t=" + Date.now(), {cache:"no-store"});
     if(!r.ok) throw new Error(r.status);
     const d = await r.json();
     const yas = Math.round((Date.now() - new Date(d.zaman)) / 60000);
