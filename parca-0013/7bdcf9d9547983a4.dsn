@@ -1,0 +1,173 @@
+(pcb "7bdcf9d9547983a4.dsn"
+  (parser
+    (string_quote ")
+    (space_in_quoted_tokens on)
+    (host_cad "KiCad's Pcbnew")
+    (host_version "10.0.7+dfsg-1")
+  )
+  (resolution um 10)
+  (unit um)
+  (structure
+    (layer F.Cu
+      (type signal)
+      (property
+        (index 0)
+      )
+    )
+    (layer B.Cu
+      (type signal)
+      (property
+        (index 1)
+      )
+    )
+    (boundary
+      (path pcb 0  188150 -164200  132900 -164200  132900 -109000  188150 -109000
+            188150 -164200)
+    )
+    (via "Via[0-1]_600:300_um")
+    (rule
+      (width 200)
+      (clearance 200)
+      (clearance 50 (type smd_smd))
+    )
+  )
+  (placement
+    (component "Screw Terminal"
+      (place REF** 139000 -112500 front 0 (PN "Screw Terminal 3 Pin"))
+      (place REF**_2 173000 -157500 front 0 (PN "Screw Terminal 3 Pin"))
+    )
+    (component "Shunt Resistor:Resistor Qater Watt"
+      (place REF**_1 137000 -149850 front 90 (PN 50k))
+      (place REF**_5 139500 -147350 front 90 (PN 1.2k))
+    )
+    (component "Resistor Qater Watt"
+      (place REF**_3 134500 -127000 front 0 (PN 10k))
+      (place REF**_4 151000 -138600 front 0 (PN 1.2k))
+      (place REF**_6 157000 -127500 front 0 (PN 10k))
+      (place REF**_7 156500 -144100 front 0 (PN 50K))
+      (place REF**_12 157500 -134600 front 0 (PN "10k adj"))
+    )
+    (component "DC to DC Buck Down 5V"
+      (place REF**_8 168100 -151500 front 90 (PN "DC to DC Buck Down 5V"))
+    )
+    (component LM358:DIP08
+      (place REF**_9 150000 -145500 front -90 (PN DIP08))
+      (place REF**_10 150500 -128500 front -90 (PN DIP08))
+    )
+    (component Capacitor_THT:C_Disc_D7.5mm_W2.5mm_P5.00mm
+      (place REF**_11 136500 -120600 front 0 (PN C_Disc_D7.5mm_W2.5mm_P5.00mm))
+    )
+    (component "Shunt Resistor"
+      (place REF**_13 139500 -153500 front 0 (PN "Shunt Resistor"))
+    )
+  )
+  (library
+    (image "Screw Terminal"
+      (outline (path signal 100  -2000 1750  9000 1750  9000 -2000  -2000 -2000  -2000 1750))
+      (pin Round[A]Pad_1524.000000_um 1 0 0)
+      (pin Round[A]Pad_1524.000000_um 2 3500 0)
+      (pin Round[A]Pad_1524.000000_um 3 7000 0)
+    )
+    (image "Shunt Resistor:Resistor Qater Watt"
+      (outline (path signal 100  1500 1000  1500 -1000  8000 -1000  8000 1000  1500 1000))
+      (pin Round[A]Pad_1524.000000_um 1 0 0)
+      (pin Round[A]Pad_1524.000000_um 2 9500 0)
+    )
+    (image "Resistor Qater Watt"
+      (outline (path signal 100  1500 1000  8000 1000  8000 -1000  1500 -1000  1500 1000))
+      (pin Round[A]Pad_1524.000000_um 1 0 0)
+      (pin Round[A]Pad_1524.000000_um 2 9500 0)
+    )
+    (image "DC to DC Buck Down 5V"
+      (outline (path signal 100  0 0  0 -20000  30000 -20000  30000 0  0 0))
+      (pin Round[A]Pad_2000.000000_um 1 2500 -2500)
+      (pin Round[A]Pad_2000.000000_um 2 2500 -17500)
+      (pin Round[A]Pad_2000.000000_um 3 27500 -2500)
+      (pin Round[A]Pad_2000.000000_um 4 27500 -17500)
+    )
+    (image LM358:DIP08
+      (outline (path signal 203.2  -5080 -2540  5080 -2540))
+      (outline (path signal 203.2  -5080 -2540  -5080 -1016))
+      (outline (path signal 203.2  -5080 2540  -5080 1016))
+      (outline (path signal 203.2  5080 2540  5080 -2540))
+      (outline (path signal 203.2  5080 2540  -5080 2540))
+      (outline (polygon signal 0  -5080 914.4  -5130.8 928.012  -5167.99 965.2  -5181.6 1016
+            -5167.99 1066.8  -5130.8 1103.99  -5080 1117.6  -4885.93 1100.62
+            -4697.76 1050.2  -4521.2 967.87  -4361.62 856.131  -4223.87 718.379
+            -4112.13 558.8  -4029.8 382.242  -3979.38 194.069  -3962.4 0
+            -3979.38 -194.069  -4029.8 -382.242  -4112.13 -558.8  -4223.87 -718.379
+            -4361.62 -856.131  -4521.2 -967.87  -4697.76 -1050.2  -4885.93 -1100.62
+            -5080 -1117.6  -5130.8 -1103.99  -5167.99 -1066.8  -5181.6 -1016
+            -5167.99 -965.2  -5130.8 -928.012  -5080 -914.4  -4989.94 -914.4
+            -4813.28 -879.26  -4646.87 -810.33  -4497.1 -710.261  -4369.74 -582.896
+            -4269.67 -433.131  -4200.74 -266.721  -4165.6 -90.061  -4165.6 90.061
+            -4200.74 266.721  -4269.67 433.131  -4369.74 582.896  -4497.1 710.261
+            -4646.87 810.33  -4813.28 879.26  -4989.94 914.4  -5080 914.4))
+      (pin Round[A]Pad_1625.600000_um 1 -3810 -3810)
+      (pin Round[A]Pad_1625.600000_um 2 -1270 -3810)
+      (pin Round[A]Pad_1625.600000_um 3 1270 -3810)
+      (pin Round[A]Pad_1625.600000_um 4 3810 -3810)
+      (pin Round[A]Pad_1625.600000_um 5 3810 3810)
+      (pin Round[A]Pad_1625.600000_um 6 1270 3810)
+      (pin Round[A]Pad_1625.600000_um 7 -1270 3810)
+      (pin Round[A]Pad_1625.600000_um 8 -3810 3810)
+    )
+    (image Capacitor_THT:C_Disc_D7.5mm_W2.5mm_P5.00mm
+      (outline (polygon signal 0  6495 -1495  -1495 -1495  -1495 1495  6495 1495))
+      (outline (path signal 120  -1370 1370  -1370 -1370))
+      (outline (path signal 120  -1370 1370  6370 1370))
+      (outline (path signal 120  -1370 -1370  6370 -1370))
+      (outline (path signal 120  6370 1370  6370 -1370))
+      (outline (path signal 100  -1250 1250  -1250 -1250))
+      (outline (path signal 100  -1250 -1250  6250 -1250))
+      (outline (path signal 100  6250 1250  -1250 1250))
+      (outline (path signal 100  6250 -1250  6250 1250))
+      (pin Round[A]Pad_2000.000000_um 1 0 0)
+      (pin Round[A]Pad_2000.000000_um 2 5000 0)
+    )
+    (image "Shunt Resistor"
+      (outline (path signal 100  0 0  22000 0  22000 -9000  0 -9000  0 0))
+      (pin Round[A]Pad_1524.000000_um 1 26000 -4500)
+      (pin Round[A]Pad_1524.000000_um 2 -4000 -4500)
+    )
+    (padstack Round[A]Pad_1524.000000_um
+      (shape (circle F.Cu 1524))
+      (shape (circle B.Cu 1524))
+      (attach off)
+    )
+    (padstack Round[A]Pad_1625.600000_um
+      (shape (circle F.Cu 1625.6))
+      (shape (circle B.Cu 1625.6))
+      (attach off)
+    )
+    (padstack Round[A]Pad_2000.000000_um
+      (shape (circle F.Cu 2000))
+      (shape (circle B.Cu 2000))
+      (attach off)
+    )
+    (padstack "Via[0-1]_600:300_um"
+      (shape (circle F.Cu 600))
+      (shape (circle B.Cu 600))
+      (attach off)
+    )
+  )
+  (network
+    (net GND
+      (pins REF**-3)
+    )
+    (net Vin
+      (pins REF**-1)
+    )
+    (class kicad_default GND Vin
+      (circuit
+        (use_via "Via[0-1]_600:300_um")
+      )
+      (rule
+        (width 200)
+        (clearance 200)
+      )
+    )
+  )
+  (wiring
+  )
+)
