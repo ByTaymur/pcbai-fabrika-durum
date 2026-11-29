@@ -1,1 +1,172 @@
-{}
+{
+ "zaman": "2026-11-29T18:56:31+00:00",
+ "asamalar": [
+  {
+   "ad": "grup",
+   "isci": "yerel",
+   "aciklama": "insan yerleşiminden grup+rol+anchor etiketi",
+   "parca": 124,
+   "bitti": 124,
+   "hata": 0,
+   "ornek": 994,
+   "nedenler": {
+    "too_few": 3636,
+    "too_many": 454,
+    "ok": 994,
+    "low_coverage": 253,
+    "few_groups": 664,
+    "not_compact": 142,
+    "error": 9,
+    "multi_page": 1
+   }
+  },
+  {
+   "ad": "rota",
+   "isci": "yerel",
+   "aciklama": "gerçek bakırdan net bazlı rota stratejisi",
+   "parca": 124,
+   "bitti": 123,
+   "hata": 0,
+   "ornek": 1412,
+   "nedenler": {
+    "few_nets": 3480,
+    "too_long": 840,
+    "ok": 1412,
+    "partly_routed": 166,
+    "unrouted": 199,
+    "error": 5,
+    "few_copper_nets": 1
+   }
+  },
+  {
+   "ad": "qa",
+   "isci": "yerel",
+   "aciklama": "formülle doğrulanmış mühendislik soru-cevap",
+   "parca": 4,
+   "bitti": 4,
+   "hata": 0,
+   "ornek": 5000,
+   "nedenler": {
+    "ok": 5000
+   }
+  },
+  {
+   "ad": "sema",
+   "isci": "yerel",
+   "aciklama": "tasarımcının şema sayfalarından grup etiketi",
+   "parca": 124,
+   "bitti": 124,
+   "hata": 0,
+   "ornek": 349,
+   "nedenler": {
+    "no_sheets": 4555,
+    "one_sheet": 850,
+    "too_many": 395,
+    "ok": 349,
+    "multi_page": 3,
+    "error": 1
+   }
+  },
+  {
+   "ad": "harici",
+   "isci": "yerel",
+   "aciklama": "indirilmiş HF setlerini (SPICE, KiCad QA) formata çevir",
+   "parca": 1,
+   "bitti": 1,
+   "hata": 0,
+   "ornek": 5834,
+   "nedenler": {
+    "mascarade-spice-dataset": 3091,
+    "mascarade-kicad-dataset": 2645,
+    "kicad9plus-permissive": 98
+   }
+  },
+  {
+   "ad": "freerouting",
+   "isci": "bulut-cpu",
+   "aciklama": "soyulmuş kartı Freerouting ile rotala (DPO çifti)",
+   "parca": 0,
+   "bitti": 0,
+   "hata": 0,
+   "ornek": 0,
+   "nedenler": {}
+  },
+  {
+   "ad": "qa-aciklama",
+   "isci": "yerel-gpu",
+   "aciklama": "yerel öğretmen (qwen36moe) ile QA açıklaması",
+   "parca": 29,
+   "bitti": 5,
+   "hata": 0,
+   "ornek": 249,
+   "nedenler": {
+    "ok": 249,
+    "value_changed": 1
+   }
+  }
+ ],
+ "zincir": {
+  "son_tur": "2026-11-29T21:54:47",
+  "asamalar": {
+   "grup": {
+    "isci": "yerel",
+    "durum": "bitti"
+   },
+   "rota": {
+    "isci": "yerel",
+    "durum": "başlatıldı"
+   },
+   "qa": {
+    "isci": "yerel",
+    "durum": "bitti"
+   },
+   "sema": {
+    "isci": "yerel",
+    "durum": "bitti"
+   },
+   "harici": {
+    "isci": "yerel",
+    "durum": "bitti"
+   },
+   "freerouting": {
+    "isci": "github-actions",
+    "durum": "sırada: rota bekleniyor"
+   },
+   "qa-aciklama": {
+    "isci": "yerel",
+    "durum": "çalışıyor"
+   },
+   "kart-cikarimi": {
+    "isci": "yerel",
+    "durum": "güncel (0 sa önce)"
+   }
+  }
+ },
+ "hazir": {
+  "grup": 989,
+  "harici": 5833,
+  "qa": 1431,
+  "rota": 1392,
+  "sema": 346
+ },
+ "donanim": {
+  "gpu": {
+   "kullanim": 94.0,
+   "vram_gb": 22.2,
+   "vram_toplam_gb": 24,
+   "kenar_c": 62.0,
+   "junction_c": 101.0,
+   "bellek_c": 86.0,
+   "guc_w": 260
+  },
+  "cpu": {
+   "kullanim": 21,
+   "sicaklik_c": 86.25,
+   "yuk": "4.41"
+  },
+  "ram": {
+   "toplam_gb": 38,
+   "bos_gb": 22
+  }
+ }
+}
