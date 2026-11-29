@@ -1,0 +1,183 @@
+(pcb "6343576fcfb2cd16.dsn"
+  (parser
+    (string_quote ")
+    (space_in_quoted_tokens on)
+    (host_cad "KiCad's Pcbnew")
+    (host_version "10.0.7+dfsg-1")
+  )
+  (resolution um 10)
+  (unit um)
+  (structure
+    (layer F.Cu
+      (type signal)
+      (property
+        (index 0)
+      )
+    )
+    (layer B.Cu
+      (type signal)
+      (property
+        (index 1)
+      )
+    )
+    (boundary
+      (path pcb 0  149606 -91948  130810 -91948  130810 -68834  135890 -64389
+            149606 -64389  149606 -91948)
+    )
+    (plane /GND (polygon F.Cu 0  149860 -94615  130810 -94615  130810 -66675  135890 -60960
+            149860 -60960  149860 -94615))
+    (plane /GND (polygon B.Cu 0  149860 -94615  130810 -94615  130810 -66675  135890 -60960
+            149860 -60960  149860 -94615))
+    (via "Via[0-1]_800:400_um")
+    (rule
+      (width 250)
+      (clearance 200)
+      (clearance 50 (type smd_smd))
+    )
+  )
+  (placement
+    (component "Alpenglow:MNTG-HOLE-440"
+      (place H1 140208 -66294 front 0 (PN MountingHole))
+    )
+    (component "Alpenglow:MNTG-HOLE-440::1"
+      (place H2 140208 -87376 front 0 (PN MountingHole))
+    )
+    (component "Connector_IDC:IDC-Header_2x03_P2.54mm_Vertical"
+      (place J1 138938 -75565 front 0 (PN "AVR-ISP-6"))
+    )
+    (component "Alpenglow:CONN-ISP-Pogo"
+      (place J2 140208 -80391 front 0 (PN "AVR-ISP-6"))
+    )
+    (component Alpenglow:AlpenglowLogo5mm
+      (place G*** 146685 -70485 back 90 (PN LOGO))
+    )
+  )
+  (library
+    (image "Alpenglow:MNTG-HOLE-440"
+      (pin Round[A]Pad_5334.000000_um 1 0 -1270)
+    )
+    (image "Alpenglow:MNTG-HOLE-440::1"
+      (pin Round[A]Pad_5334.000000_um 2 0 -1270)
+    )
+    (image "Connector_IDC:IDC-Header_2x03_P2.54mm_Vertical"
+      (outline (polygon signal 0  6215 -10685  -3675 -10685  -3675 5595  6215 5595))
+      (outline (path signal 120  -4680 8  -3680 508))
+      (outline (path signal 120  -3290 5210  5830 5210))
+      (outline (path signal 120  -1980 -8990  -1980 -7620))
+      (outline (path signal 120  -3302 5210  -3302 508))
+      (outline (path signal 120  -4680 1008  -4680 8))
+      (outline (path signal 120  -1980 3910  4520 3910))
+      (outline (path signal 120  5830 5210  5842 762))
+      (outline (path signal 120  5842 -7620  5842 -10290))
+      (outline (path signal 120  -1980 508  -1980 3910))
+      (outline (path signal 120  4520 -7620  4520 -8990))
+      (outline (path signal 120  5830 -10290  -3290 -10290))
+      (outline (path signal 120  4572 3910  4572 762))
+      (outline (path signal 120  -3290 -10290  -3290 -7620))
+      (outline (path signal 120  -3680 508  -4680 1008))
+      (outline (path signal 120  4520 -8990  -1980 -8990))
+      (outline (path signal 100  5720 -10180  -3180 -10180))
+      (outline (path signal 100  5720 5100  5720 -10180))
+      (outline (path signal 100  4520 -8990  -1980 -8990))
+      (outline (path signal 100  -1980 -490  -1980 3910))
+      (outline (path signal 100  -3180 4100  -2180 5100))
+      (outline (path signal 100  -1980 3910  4520 3910))
+      (outline (path signal 100  -1980 -8990  -1980 -6604))
+      (outline (path signal 100  -2180 5100  5720 5100))
+      (outline (path signal 100  -3180 -10180  -3180 4100))
+      (outline (path signal 100  4520 3910  4520 -8990))
+      (pin RoundRect[A]Pad_1700.000000x1700.000000_250.951000_um_0.000000_0 1 0 0)
+      (pin Round[A]Pad_1700.000000_um 2 2540 0)
+      (pin Round[A]Pad_1700.000000_um 3 0 -2540)
+      (pin Round[A]Pad_1700.000000_um 4 2540 -2540)
+      (pin Round[A]Pad_1700.000000_um 5 0 -5080)
+      (pin Round[A]Pad_1700.000000_um 6 2540 -5080)
+    )
+    (image "Alpenglow:CONN-ISP-Pogo"
+      (pin Rect[B]Pad_2540.000000x1270.000000_um 1 -5800 3800)
+      (pin Round[A]Pad_2032.000000_um 1@1 -3810 3810)
+      (pin Rect[B]Pad_2540.000000x1270.000000_um 2 5800 3800)
+      (pin Round[A]Pad_2032.000000_um 2@1 3810 3810)
+      (pin Rect[B]Pad_2540.000000x1270.000000_um 3 -5800 1300)
+      (pin Round[A]Pad_2032.000000_um 3@1 -3810 1270)
+      (pin Rect[B]Pad_2540.000000x1270.000000_um 4 5800 1300)
+      (pin Round[A]Pad_2032.000000_um 4@1 3810 1270)
+      (pin Round[A]Pad_2032.000000_um 5 -3810 -1270)
+      (pin Rect[B]Pad_2540.000000x1270.000000_um 5@1 -5800 -1300)
+      (pin Rect[B]Pad_2540.000000x1270.000000_um 6 5800 -1300)
+      (pin Round[A]Pad_2032.000000_um 6@1 3810 -1270)
+    )
+    (image Alpenglow:AlpenglowLogo5mm
+    )
+    (padstack Round[A]Pad_1700.000000_um
+      (shape (circle F.Cu 1700))
+      (shape (circle B.Cu 1700))
+      (attach off)
+    )
+    (padstack Round[A]Pad_2032.000000_um
+      (shape (circle F.Cu 2032))
+      (shape (circle B.Cu 2032))
+      (attach off)
+    )
+    (padstack Round[A]Pad_5334.000000_um
+      (shape (circle F.Cu 5334))
+      (shape (circle B.Cu 5334))
+      (attach off)
+    )
+    (padstack RoundRect[A]Pad_1700.000000x1700.000000_250.951000_um_0.000000_0
+      (shape (polygon F.Cu 0  -850.951 600  -831.848 696.035  -777.449 777.449  -696.035 831.848
+            -599.999 850.95  600 850.951  696.035 831.848  777.449 777.449
+            831.848 696.035  850.95 599.999  850.951 -600  831.848 -696.035
+            777.449 -777.449  696.035 -831.848  599.999 -850.95  -600 -850.951
+            -696.035 -831.848  -777.449 -777.449  -831.848 -696.035  -850.95 -599.999
+            -850.951 600))
+      (shape (polygon B.Cu 0  -850.951 600  -831.848 696.035  -777.449 777.449  -696.035 831.848
+            -599.999 850.95  600 850.951  696.035 831.848  777.449 777.449
+            831.848 696.035  850.95 599.999  850.951 -600  831.848 -696.035
+            777.449 -777.449  696.035 -831.848  599.999 -850.95  -600 -850.951
+            -696.035 -831.848  -777.449 -777.449  -831.848 -696.035  -850.95 -599.999
+            -850.951 600))
+      (attach off)
+    )
+    (padstack Rect[B]Pad_2540.000000x1270.000000_um
+      (shape (rect B.Cu -1270 -635 1270 635))
+      (attach off)
+    )
+    (padstack "Via[0-1]_800:400_um"
+      (shape (circle F.Cu 800))
+      (shape (circle B.Cu 800))
+      (attach off)
+    )
+  )
+  (network
+    (net /GND
+      (pins H1-1 H2-2 J1-6 J2-6 J2-6@1)
+    )
+    (net /MOSI
+      (pins J1-4 J2-4 J2-4@1)
+    )
+    (net /RST
+      (pins J1-5 J2-5 J2-5@1)
+    )
+    (net /SCK
+      (pins J1-3 J2-3 J2-3@1)
+    )
+    (net /MISO
+      (pins J1-1 J2-1 J2-1@1)
+    )
+    (net /VCC
+      (pins J1-2 J2-2 J2-2@1)
+    )
+    (class kicad_default /GND /MISO /MOSI /RST /SCK /VCC
+      (circuit
+        (use_via "Via[0-1]_800:400_um")
+      )
+      (rule
+        (width 250)
+        (clearance 200)
+      )
+    )
+  )
+  (wiring
+  )
+)
