@@ -1,0 +1,319 @@
+(pcb "95b6120c0b5255c0.dsn"
+  (parser
+    (string_quote ")
+    (space_in_quoted_tokens on)
+    (host_cad "KiCad's Pcbnew")
+    (host_version "10.0.7+dfsg-1")
+  )
+  (resolution um 10)
+  (unit um)
+  (structure
+    (layer F.Cu
+      (type signal)
+      (property
+        (index 0)
+      )
+    )
+    (layer B.Cu
+      (type signal)
+      (property
+        (index 1)
+      )
+    )
+    (boundary
+      (path pcb 0  75438 -68707  47498 -68707  47498 -26289  75438 -26289
+            75438 -68707)
+    )
+    (plane GND (polygon F.Cu 0  75438 -68707  47498 -68707  47498 -26289  75438 -26289
+            75438 -68707))
+    (plane GND (polygon B.Cu 0  75438 -68707  47498 -68707  47498 -26289  75438 -26289
+            75438 -68707))
+    (via "Via[0-1]_800:400_um")
+    (rule
+      (width 250)
+      (clearance 200)
+      (clearance 50 (type smd_smd))
+    )
+  )
+  (placement
+    (component "Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical"
+      (place J2 66421 -55181.5 front -90 (PN "Logic Analyzer"))
+    )
+    (component "Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical::1"
+      (place J1 66421 -40459 front -90 (PN Aardvark))
+    )
+    (component CJMCU_FT232H:CJMCU_FT232H
+      (place CJMCU_FT1 47498 -26289 front 0 (PN CJMCU_FT232H))
+    )
+    (component Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+      (place J3 55245 -31750 front 90 (PN I2C/SWD))
+    )
+  )
+  (library
+    (image "Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical"
+      (outline (polygon signal 0  6215 5595  6215 -15755  -3675 -15755  -3675 5595))
+      (outline (path signal 120  5830 -15370  -3290 -15370))
+      (outline (path signal 120  4520 3910  4520 -14070))
+      (outline (path signal 120  -3290 5210  5830 5210))
+      (outline (path signal 120  -1980 -7130  -1980 -7130))
+      (outline (path signal 120  -1980 3910  4520 3910))
+      (outline (path signal 120  -1980 -14070  -1980 -7130))
+      (outline (path signal 120  -3680 0  -4680 500))
+      (outline (path signal 120  -4680 -500  -3680 0))
+      (outline (path signal 120  4520 -14070  -1980 -14070))
+      (outline (path signal 120  -1980 -7130  -3290 -7130))
+      (outline (path signal 120  -4680 500  -4680 -500))
+      (outline (path signal 120  -3290 -15370  -3290 5210))
+      (outline (path signal 120  -1980 -3030  -1980 3910))
+      (outline (path signal 120  5830 5210  5830 -15370))
+      (outline (path signal 120  -3290 -3030  -1980 -3030))
+      (outline (path signal 100  5720 -15260  -3180 -15260))
+      (outline (path signal 100  -1980 -3030  -1980 3910))
+      (outline (path signal 100  4520 3910  4520 -14070))
+      (outline (path signal 100  -1980 -7130  -3180 -7130))
+      (outline (path signal 100  -1980 3910  4520 3910))
+      (outline (path signal 100  -1980 -14070  -1980 -7130))
+      (outline (path signal 100  -3180 4100  -2180 5100))
+      (outline (path signal 100  -2180 5100  5720 5100))
+      (outline (path signal 100  -3180 -3030  -1980 -3030))
+      (outline (path signal 100  4520 -14070  -1980 -14070))
+      (outline (path signal 100  -1980 -7130  -1980 -7130))
+      (outline (path signal 100  -3180 -15260  -3180 4100))
+      (outline (path signal 100  5720 5100  5720 -15260))
+      (pin RoundRect[A]Pad_1700.000000x1700.000000_250.951000_um_0.000000_0 1 0 0)
+      (pin Round[A]Pad_1700.000000_um 2 2540 0)
+      (pin Round[A]Pad_1700.000000_um 3 0 -2540)
+      (pin Round[A]Pad_1700.000000_um 4 2540 -2540)
+      (pin Round[A]Pad_1700.000000_um 5 0 -5080)
+      (pin Round[A]Pad_1700.000000_um 6 2540 -5080)
+      (pin Round[A]Pad_1700.000000_um 7 0 -7620)
+      (pin Round[A]Pad_1700.000000_um 8 2540 -7620)
+      (pin Round[A]Pad_1700.000000_um 9 0 -10160)
+      (pin Round[A]Pad_1700.000000_um 10 2540 -10160)
+    )
+    (image "Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical::1"
+      (outline (polygon signal 0  6215 5595  6215 -15755  -3675 -15755  -3675 5595))
+      (outline (path signal 120  -4680 -500  -3680 0))
+      (outline (path signal 120  -1980 -7130  -3290 -7130))
+      (outline (path signal 120  4520 3910  4520 -14070))
+      (outline (path signal 120  -1980 3910  4520 3910))
+      (outline (path signal 120  5830 5210  5830 -15370))
+      (outline (path signal 120  -3290 -15370  -3290 5210))
+      (outline (path signal 120  -3290 5210  5830 5210))
+      (outline (path signal 120  -1980 -7130  -1980 -7130))
+      (outline (path signal 120  -4680 500  -4680 -500))
+      (outline (path signal 120  -1980 -14070  -1980 -7130))
+      (outline (path signal 120  -3680 0  -4680 500))
+      (outline (path signal 120  -3290 -3030  -1980 -3030))
+      (outline (path signal 120  5830 -15370  -3290 -15370))
+      (outline (path signal 120  4520 -14070  -1980 -14070))
+      (outline (path signal 120  -1980 -3030  -1980 3910))
+      (outline (path signal 100  4520 3910  4520 -14070))
+      (outline (path signal 100  -1980 -14070  -1980 -7130))
+      (outline (path signal 100  -1980 -3030  -1980 3910))
+      (outline (path signal 100  -1980 -7130  -3180 -7130))
+      (outline (path signal 100  -3180 4100  -2180 5100))
+      (outline (path signal 100  -3180 -3030  -1980 -3030))
+      (outline (path signal 100  -1980 -7130  -1980 -7130))
+      (outline (path signal 100  -3180 -15260  -3180 4100))
+      (outline (path signal 100  5720 5100  5720 -15260))
+      (outline (path signal 100  5720 -15260  -3180 -15260))
+      (outline (path signal 100  -2180 5100  5720 5100))
+      (outline (path signal 100  4520 -14070  -1980 -14070))
+      (outline (path signal 100  -1980 3910  4520 3910))
+      (pin RoundRect[A]Pad_1700.000000x1700.000000_250.951000_um_0.000000_0 1 0 0)
+      (pin Round[A]Pad_1700.000000_um 2 2540 0)
+      (pin Round[A]Pad_1700.000000_um 3 0 -2540)
+      (pin Round[A]Pad_1700.000000_um 4 2540 -2540)
+      (pin Round[A]Pad_1700.000000_um 5 0 -5080)
+      (pin Round[A]Pad_1700.000000_um 6 2540 -5080)
+      (pin Round[A]Pad_1700.000000_um 7 0 -7620)
+      (pin Round[A]Pad_1700.000000_um 8 2540 -7620)
+      (pin Round[A]Pad_1700.000000_um 9 0 -10160)
+      (pin Round[A]Pad_1700.000000_um 10 2540 -10160)
+    )
+    (image CJMCU_FT232H:CJMCU_FT232H
+      (outline (path signal 150  20320 -2794  20320 0))
+      (outline (path signal 150  27940 -42418  27940 0))
+      (outline (path signal 150  8128 -2794  20320 -2794))
+      (outline (path signal 150  19812 0  27940 0))
+      (outline (path signal 150  19812 0  7620 0))
+      (outline (path signal 150  8128 0  8128 -2794))
+      (outline (path signal 150  0 0  0 -42418))
+      (outline (path signal 150  0 0  7620 0))
+      (outline (path signal 150  0 -42418  27940 -42418))
+      (pin Round[A]Pad_4000.000000_um @1 3048 -3048)
+      (pin Round[A]Pad_4000.000000_um @2 24892 -3048)
+      (pin Round[A]Pad_4000.000000_um @3 24892 -39370)
+      (pin Round[A]Pad_4000.000000_um @4 3048 -39370)
+      (pin Round[A]Pad_1700.000000_um +3.3V 12700 -41148)
+      (pin Round[A]Pad_1700.000000_um +5V1 1270 -32258)
+      (pin Round[A]Pad_1700.000000_um +5V2 17780 -41148)
+      (pin Round[A]Pad_1700.000000_um AC0 26670 -34798)
+      (pin Round[A]Pad_1700.000000_um AC1 26670 -32258)
+      (pin Round[A]Pad_1700.000000_um AC2 26670 -29718)
+      (pin Round[A]Pad_1700.000000_um AC3 26670 -27178)
+      (pin Round[A]Pad_1700.000000_um AC4 26670 -24638)
+      (pin Round[A]Pad_1700.000000_um AC5 26670 -22098)
+      (pin Round[A]Pad_1700.000000_um AC6 26670 -19558)
+      (pin Round[A]Pad_1700.000000_um AC7 26670 -17018)
+      (pin Round[A]Pad_1700.000000_um AC8 26670 -14478)
+      (pin Round[A]Pad_1700.000000_um AC9 26670 -11938)
+      (pin Round[A]Pad_1700.000000_um AD0 1270 -11938)
+      (pin Round[A]Pad_1700.000000_um AD1 1270 -14478)
+      (pin Round[A]Pad_1700.000000_um AD2 1270 -17018)
+      (pin Round[A]Pad_1700.000000_um AD3 1270 -19558)
+      (pin Round[A]Pad_1700.000000_um AD4 1270 -22098)
+      (pin Round[A]Pad_1700.000000_um AD5 1270 -24638)
+      (pin Round[A]Pad_1700.000000_um AD6 1270 -27178)
+      (pin Round[A]Pad_1700.000000_um AD7 1270 -29718)
+      (pin Round[A]Pad_1700.000000_um GND1 1270 -34798)
+      (pin Round[A]Pad_1700.000000_um GND2 10160 -41148)
+      (pin Round[A]Pad_1700.000000_um Vcore 15240 -41148)
+    )
+    (image Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical
+      (outline (polygon signal 0  -1795 -4345  -1795 1795  1795 1795  1795 -4345))
+      (outline (path signal 120  -1330 1330  0 1330))
+      (outline (path signal 120  -1330 -3870  1330 -3870))
+      (outline (path signal 120  1330 -1270  1330 -3870))
+      (outline (path signal 120  -1330 -1270  1330 -1270))
+      (outline (path signal 120  -1330 -1270  -1330 -3870))
+      (outline (path signal 120  -1330 0  -1330 1330))
+      (outline (path signal 100  1270 1270  1270 -3810))
+      (outline (path signal 100  -635 1270  1270 1270))
+      (outline (path signal 100  1270 -3810  -1270 -3810))
+      (outline (path signal 100  -1270 -3810  -1270 635))
+      (outline (path signal 100  -1270 635  -635 1270))
+      (pin Rect[A]Pad_1700.000000x1700.000000_um 1 0 0)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 2 0 -2540)
+    )
+    (padstack Round[A]Pad_1700.000000_um
+      (shape (circle F.Cu 1700))
+      (shape (circle B.Cu 1700))
+      (attach off)
+    )
+    (padstack Round[A]Pad_4000.000000_um
+      (shape (circle F.Cu 4000))
+      (shape (circle B.Cu 4000))
+      (attach off)
+    )
+    (padstack Oval[A]Pad_1700.000000x1700.000000_um
+      (shape (path F.Cu 1700  0 0  0 0))
+      (shape (path B.Cu 1700  0 0  0 0))
+      (attach off)
+    )
+    (padstack RoundRect[A]Pad_1700.000000x1700.000000_250.951000_um_0.000000_0
+      (shape (polygon F.Cu 0  -850.951 600  -831.848 696.035  -777.449 777.449  -696.035 831.848
+            -599.999 850.95  600 850.951  696.035 831.848  777.449 777.449
+            831.848 696.035  850.95 599.999  850.951 -600  831.848 -696.035
+            777.449 -777.449  696.035 -831.848  599.999 -850.95  -600 -850.951
+            -696.035 -831.848  -777.449 -777.449  -831.848 -696.035  -850.95 -599.999
+            -850.951 600))
+      (shape (polygon B.Cu 0  -850.951 600  -831.848 696.035  -777.449 777.449  -696.035 831.848
+            -599.999 850.95  600 850.951  696.035 831.848  777.449 777.449
+            831.848 696.035  850.95 599.999  850.951 -600  831.848 -696.035
+            777.449 -777.449  696.035 -831.848  599.999 -850.95  -600 -850.951
+            -696.035 -831.848  -777.449 -777.449  -831.848 -696.035  -850.95 -599.999
+            -850.951 600))
+      (attach off)
+    )
+    (padstack Rect[A]Pad_1700.000000x1700.000000_um
+      (shape (rect F.Cu -850 -850 850 850))
+      (shape (rect B.Cu -850 -850 850 850))
+      (attach off)
+    )
+    (padstack "Via[0-1]_800:400_um"
+      (shape (circle F.Cu 800))
+      (shape (circle B.Cu 800))
+      (attach off)
+    )
+  )
+  (network
+    (net AD0
+      (pins J2-7 J1-1 J1-7 CJMCU_FT1-AD0)
+    )
+    (net GND
+      (pins J2-9 J2-10 J1-2 J1-10 CJMCU_FT1-@1 CJMCU_FT1-@2 CJMCU_FT1-@3 CJMCU_FT1-@4
+        CJMCU_FT1-GND1 CJMCU_FT1-GND2)
+    )
+    (net AD2
+      (pins J2-3 J1-3 J1-5 CJMCU_FT1-AD2 J3-2)
+    )
+    (net AC1
+      (pins J2-6 J1-4 CJMCU_FT1-AC1)
+    )
+    (net AC0
+      (pins J2-8 J1-6 CJMCU_FT1-AC0)
+    )
+    (net AD1
+      (pins J2-5 J1-8 CJMCU_FT1-AD1 J3-1)
+    )
+    (net AD3
+      (pins J2-1 J1-9 CJMCU_FT1-AD3)
+    )
+    (net AC3
+      (pins J2-2 CJMCU_FT1-AC3)
+    )
+    (net AC2
+      (pins J2-4 CJMCU_FT1-AC2)
+    )
+    (net "unconnected-(CJMCU_FT1-Pad+3.3V)"
+      (pins CJMCU_FT1-+3.3V)
+    )
+    (net "unconnected-(CJMCU_FT1-PadVcore)"
+      (pins CJMCU_FT1-Vcore)
+    )
+    (net "unconnected-(CJMCU_FT1-Pad+5V2)"
+      (pins CJMCU_FT1-+5V2)
+    )
+    (net "unconnected-(CJMCU_FT1-PadAC5)"
+      (pins CJMCU_FT1-AC5)
+    )
+    (net "unconnected-(CJMCU_FT1-PadAC6)"
+      (pins CJMCU_FT1-AC6)
+    )
+    (net "unconnected-(CJMCU_FT1-PadAC7)"
+      (pins CJMCU_FT1-AC7)
+    )
+    (net "unconnected-(CJMCU_FT1-PadAC4)"
+      (pins CJMCU_FT1-AC4)
+    )
+    (net "unconnected-(CJMCU_FT1-PadAC9)"
+      (pins CJMCU_FT1-AC9)
+    )
+    (net "unconnected-(CJMCU_FT1-PadAC8)"
+      (pins CJMCU_FT1-AC8)
+    )
+    (net "unconnected-(CJMCU_FT1-PadAD5)"
+      (pins CJMCU_FT1-AD5)
+    )
+    (net "unconnected-(CJMCU_FT1-PadAD7)"
+      (pins CJMCU_FT1-AD7)
+    )
+    (net "unconnected-(CJMCU_FT1-PadAD6)"
+      (pins CJMCU_FT1-AD6)
+    )
+    (net "unconnected-(CJMCU_FT1-PadAD4)"
+      (pins CJMCU_FT1-AD4)
+    )
+    (net "unconnected-(CJMCU_FT1-Pad+5V1)"
+      (pins CJMCU_FT1-+5V1)
+    )
+    (class kicad_default AC0 AC1 AC2 AC3 AD0 AD1 AD2 AD3 GND "unconnected-(CJMCU_FT1-Pad+3.3V)"
+      "unconnected-(CJMCU_FT1-Pad+5V1)" "unconnected-(CJMCU_FT1-Pad+5V2)"
+      "unconnected-(CJMCU_FT1-PadAC4)" "unconnected-(CJMCU_FT1-PadAC5)" "unconnected-(CJMCU_FT1-PadAC6)"
+      "unconnected-(CJMCU_FT1-PadAC7)" "unconnected-(CJMCU_FT1-PadAC8)" "unconnected-(CJMCU_FT1-PadAC9)"
+      "unconnected-(CJMCU_FT1-PadAD4)" "unconnected-(CJMCU_FT1-PadAD5)" "unconnected-(CJMCU_FT1-PadAD6)"
+      "unconnected-(CJMCU_FT1-PadAD7)" "unconnected-(CJMCU_FT1-PadVcore)"
+      (circuit
+        (use_via "Via[0-1]_800:400_um")
+      )
+      (rule
+        (width 250)
+        (clearance 200)
+      )
+    )
+  )
+  (wiring
+  )
+)

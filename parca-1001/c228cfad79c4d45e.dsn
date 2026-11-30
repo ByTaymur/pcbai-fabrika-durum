@@ -1,0 +1,439 @@
+(pcb "c228cfad79c4d45e.dsn"
+  (parser
+    (string_quote ")
+    (space_in_quoted_tokens on)
+    (host_cad "KiCad's Pcbnew")
+    (host_version "10.0.7+dfsg-1")
+  )
+  (resolution um 10)
+  (unit um)
+  (structure
+    (layer F.Cu
+      (type signal)
+      (property
+        (index 0)
+      )
+    )
+    (layer B.Cu
+      (type signal)
+      (property
+        (index 1)
+      )
+    )
+    (boundary
+      (path pcb 0  172000 -109000  50000 -109000  50000 -25000  172000 -25000
+            172000 -109000)
+    )
+    (plane "Net-(H1-Pad1)" (polygon F.Cu 0  50500 -25500  171500 -25500  171500 -108500  50500 -108500
+            50500 -25500))
+    (plane "Net-(H1-Pad1)" (polygon B.Cu 0  50500 -25500  171500 -25500  171500 -108500  50500 -108500
+            50500 -25500))
+    (via "Via[0-1]_3000:2000_um")
+    (rule
+      (width 2000)
+      (clearance 500)
+      (clearance 125 (type smd_smd))
+    )
+  )
+  (placement
+    (component "extra-footprints:MountingHole_4.9mm_Pad_Via"
+      (place H2 147500 -91200 front 0 (PN MountingHole_Pad))
+      (place H1 63600 -95000 front 0 (PN MountingHole_Pad))
+    )
+    (component "extra-footprints:Coaxial-RCJ-2123"
+      (place J3 70000 -23500 front 0 (PN "RCA L&R"))
+      (place J2 120500 -23500 front 0 (PN "RCA L&R"))
+      (place J1 152000 -23500 front 0 (PN "RCA L&R"))
+    )
+    (component "extra-footprints:4PDT-SPUN191400"
+      (place SW1 153000 -63500 front 90 (PN 4PDT))
+    )
+    (component Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+      (place R1 114500 -66500 front 180 (PN 10K))
+      (place R2 114500 -54500 front 180 (PN 10K))
+      (place R3 101500 -60500 front 180 (PN 10K))
+      (place R4 101500 -48500 front 180 (PN 10K))
+    )
+    (component "extra-footprints:POT-RK09712200MC"
+      (place RV1 132250 -109000 front 180 (PN 10K))
+    )
+    (component "Symbol:OSHW-Logo2_14.6x12mm_SilkScreen"
+      (place REF** 97500 -76500 front 0 (PN "OSHW-Logo2_14.6x12mm_SilkScreen"))
+      (place REF**_1 119000 -76500 front 0 (PN "KiCad-Logo2_8mm_SilkScreen"))
+    )
+    (component "extra-footprints:Symbol_CreativeCommons_Silkscreen_Type2_Small"
+      (place REF**_2 70000 -76000 front 0)
+    )
+    (component "extra-footprints:Symbol_CC-Attribution_Silkscreen_Small"
+      (place REF**_3 76000 -76000 front 0)
+    )
+    (component "extra-footprints:Symbol_CC-ShareAlike_Silkscreen_Small"
+      (place REF**_4 82000 -76000 front 0)
+    )
+  )
+  (library
+    (image "extra-footprints:MountingHole_4.9mm_Pad_Via"
+      (outline (polygon signal 0  655.902 4702.01  1086.95 4621.43  1508.73 4501.42  1917.62 4343.02
+            2310.17 4147.55  2683 3916.7  3032.95 3652.44  3357.01 3357.01
+            3652.44 3032.95  3916.7 2683  4147.55 2310.18  4343.02 1917.62
+            4501.42 1508.73  4621.43 1086.95  4702 655.903  4742.47 219.23
+            4745 0  4742.47 -219.229  4702 -655.902  4621.43 -1086.95  4501.42 -1508.73
+            4343.02 -1917.62  4147.55 -2310.17  3916.7 -2683  3652.44 -3032.95
+            3357.01 -3357.01  3032.95 -3652.44  2683 -3916.7  2310.17 -4147.55
+            1917.62 -4343.02  1508.73 -4501.42  1086.95 -4621.43  655.902 -4702
+            219.255 -4742.47  -219.255 -4742.47  -655.903 -4702  -1086.95 -4621.43
+            -1508.73 -4501.42  -1917.62 -4343.02  -2310.18 -4147.55  -2683 -3916.7
+            -3032.95 -3652.44  -3357.01 -3357.01  -3652.44 -3032.95  -3916.7 -2683
+            -4147.55 -2310.17  -4343.02 -1917.62  -4501.42 -1508.73  -4621.43 -1086.95
+            -4702.01 -655.902  -4742.47 -219.254  -4742.47 219.255  -4702.01 655.903
+            -4621.43 1086.95  -4501.42 1508.73  -4343.02 1917.62  -4147.55 2310.18
+            -3916.7 2683  -3652.44 3032.95  -3357.01 3357.01  -3032.95 3652.44
+            -2683 3916.7  -2310.18 4147.55  -1917.62 4343.02  -1508.73 4501.42
+            -1086.95 4621.43  -655.903 4702.01  -219.255 4742.47  219.255 4742.47))
+      (outline (path signal 150  4500 0  4480.8 -415.208  4423.38 -826.873  4328.22 -1231.48
+            4196.12 -1625.59  4028.24 -2005.82  3825.98 -2368.95  3591.08 -2711.86
+            3325.54 -3031.63  3031.63 -3325.54  2711.86 -3591.08  2368.95 -3825.98
+            2005.82 -4028.24  1625.59 -4196.12  1231.48 -4328.22  826.873 -4423.38
+            415.208 -4480.8  0 -4500  -415.208 -4480.8  -826.873 -4423.38
+            -1231.48 -4328.22  -1625.59 -4196.12  -2005.82 -4028.24  -2368.95 -3825.98
+            -2711.86 -3591.08  -3031.63 -3325.54  -3325.54 -3031.63  -3591.08 -2711.86
+            -3825.98 -2368.95  -4028.24 -2005.82  -4196.12 -1625.59  -4328.22 -1231.48
+            -4423.38 -826.873  -4480.8 -415.208  -4500 0  -4480.8 415.208
+            -4423.38 826.873  -4328.22 1231.48  -4196.12 1625.59  -4028.24 2005.82
+            -3825.98 2368.95  -3591.08 2711.86  -3325.54 3031.63  -3031.63 3325.54
+            -2711.86 3591.08  -2368.95 3825.98  -2005.82 4028.24  -1625.59 4196.12
+            -1231.48 4328.22  -826.873 4423.38  -415.208 4480.8  0 4500
+            415.208 4480.8  826.873 4423.38  1231.48 4328.22  1625.59 4196.12
+            2005.82 4028.24  2368.95 3825.98  2711.86 3591.08  3031.63 3325.54
+            3325.54 3031.63  3591.08 2711.86  3825.98 2368.95  4028.24 2005.82
+            4196.12 1625.59  4328.22 1231.48  4423.38 826.873  4480.8 415.208
+            4500 0))
+      (pin Round[A]Pad_900.000000_um 1 2386.49 2386.49)
+      (pin Round[A]Pad_900.000000_um 1@1 0 3375)
+      (pin Round[A]Pad_900.000000_um 1@2 -2386.49 2386.49)
+      (pin Round[A]Pad_900.000000_um 1@3 -3375 0)
+      (pin Round[A]Pad_900.000000_um 1@4 -2386.49 -2386.49)
+      (pin Round[A]Pad_900.000000_um 1@5 0 -3375)
+      (pin Round[A]Pad_900.000000_um 1@6 2386.49 -2386.49)
+      (pin Round[A]Pad_900.000000_um 1@7 3375 0)
+      (pin Round[A]Pad_9000.000000_um 1@8 0 0)
+    )
+    (image "extra-footprints:Coaxial-RCJ-2123"
+      (outline (path signal 150  -13000 -10250  -13700 -10250))
+      (outline (path signal 150  5000 -10250  13700 -10250))
+      (outline (path signal 150  1000 -10250  -9000 -10250))
+      (outline (path signal 150  -13700 0  -13700 -10250))
+      (outline (path signal 150  13700 0  13700 -10250))
+      (outline (path signal 150  13700 0  -13700 0))
+      (pin Round[A]Pad_2400.000000_um 2 3000 -10250)
+      (pin Round[A]Pad_2400.000000_um 1 -11000 -10250)
+      (pin Round[A]Pad_5000.000000_um 3 7000 -5500)
+      (pin Round[A]Pad_5000.000000_um 3@1 -7000 -5500)
+      (pin Oval[A]Pad_2700.000000x4400.000000_um @1 12150 -5500)
+      (pin Oval[A]Pad_2700.000000x4400.000000_um @2 -12150 -5500)
+    )
+    (image "extra-footprints:4PDT-SPUN191400"
+      (outline (path signal 150  0 0  0 -10000))
+      (outline (path signal 150  -36000 0  0 0))
+      (outline (path signal 150  0 -10000  -36000 -10000))
+      (outline (path signal 150  -36000 0  -36000 -1000))
+      (outline (path signal 150  -36000 -10000  -36000 -9000))
+      (outline (path signal 150  -45500 -1000  -36000 -1000))
+      (outline (path signal 150  -45500 -9000  -36000 -9000))
+      (outline (path signal 150  -45500 -1000  -45500 -9000))
+      (pin Round[A]Pad_3000.000000_um 12 -11000 -8000)
+      (pin Round[A]Pad_3000.000000_um 11 -7000 -8000)
+      (pin Round[A]Pad_3000.000000_um 5 -7000 -2000)
+      (pin Round[A]Pad_3000.000000_um 6 -11000 -2000)
+      (pin Round[A]Pad_3000.000000_um 8 -19000 -8000)
+      (pin Round[A]Pad_3000.000000_um 10 -15000 -8000)
+      (pin Round[A]Pad_3000.000000_um 4 -15000 -2000)
+      (pin Round[A]Pad_3000.000000_um 2 -19000 -2000)
+      (pin Round[A]Pad_3000.000000_um 9 -23000 -8000)
+      (pin Round[A]Pad_3000.000000_um 3 -23000 -2000)
+      (pin Round[A]Pad_3000.000000_um 1 -27000 -2000)
+      (pin Round[A]Pad_3000.000000_um 7 -27000 -8000)
+    )
+    (image Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal
+      (outline (polygon signal 0  -1045 1495  11205 1495  11205 -1495  -1045 -1495))
+      (outline (path signal 120  9120 0  8350 0))
+      (outline (path signal 120  1040 0  1810 0))
+      (outline (path signal 120  8350 1370  1810 1370))
+      (outline (path signal 120  8350 -1370  8350 1370))
+      (outline (path signal 120  1810 -1370  8350 -1370))
+      (outline (path signal 120  1810 1370  1810 -1370))
+      (outline (path signal 100  10160 0  8230 0))
+      (outline (path signal 100  0 0  1930 0))
+      (outline (path signal 100  8230 1250  1930 1250))
+      (outline (path signal 100  8230 -1250  8230 1250))
+      (outline (path signal 100  1930 -1250  8230 -1250))
+      (outline (path signal 100  1930 1250  1930 -1250))
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 2 10160 0)
+      (pin Round[A]Pad_1600.000000_um 1 0 0)
+    )
+    (image "extra-footprints:POT-RK09712200MC"
+      (outline (path signal 150  4750 -15000  -4750 -15000))
+      (outline (path signal 150  -4750 -15000  -4750 -5000))
+      (outline (path signal 150  4750 -5000  4750 -15000))
+      (outline (path signal 150  4750 -5000  -4750 -5000))
+      (outline (path signal 150  -3000 -5000  -3000 0))
+      (outline (path signal 150  -3000 0  3000 0))
+      (outline (path signal 150  3000 0  3000 -5000))
+      (outline (path signal 150  -3000 -4000  3000 -4000))
+      (outline (path signal 150  3000 -4000  3000 -3000))
+      (outline (path signal 150  3000 -3000  -3000 -3000))
+      (outline (path signal 150  -3000 -2000  3000 -2000))
+      (outline (path signal 150  3000 -1000  -3000 -1000))
+      (pin Round[A]Pad_2000.000000_um 3 -2500 -10000)
+      (pin Round[A]Pad_2000.000000_um 2 0 -10000)
+      (pin Round[A]Pad_2000.000000_um 1 2500 -10000)
+      (pin Round[A]Pad_2000.000000_um 6 -2500 -12500)
+      (pin Round[A]Pad_2000.000000_um 5 0 -12500)
+      (pin Round[A]Pad_2000.000000_um 4 2500 -12500)
+    )
+    (image "Symbol:OSHW-Logo2_14.6x12mm_SilkScreen"
+    )
+    (image "extra-footprints:Symbol_CreativeCommons_Silkscreen_Type2_Small"
+      (outline (path signal 381  1750.2 900.1  1651.14 999.16))
+      (outline (path signal 381  1651.14 999.16  1450.48 1100.76))
+      (outline (path signal 381  1450.48 1100.76  1150.76 1100.76))
+      (outline (path signal 381  1150.76 1100.76  851.04 999.16))
+      (outline (path signal 381  851.04 999.16  650.38 600.38))
+      (outline (path signal 381  650.38 600.38  548.78 100))
+      (outline (path signal 381  548.78 100  548.78 -298.78))
+      (outline (path signal 381  548.78 -298.78  749.44 -700.1))
+      (outline (path signal 381  749.44 -700.1  1150.76 -900.76))
+      (outline (path signal 381  1150.76 -900.76  1348.88 -900.76))
+      (outline (path signal 381  1348.88 -900.76  1651.14 -900.76))
+      (outline (path signal 381  1651.14 -900.76  1750.2 -700.1))
+      (outline (path signal 381  -248.78 900.1  -350.38 999.16))
+      (outline (path signal 381  -350.38 999.16  -650.1 1100.76))
+      (outline (path signal 381  -650.1 1100.76  -1048.88 999.16))
+      (outline (path signal 381  -1048.88 999.16  -1351.14 801.04))
+      (outline (path signal 381  -1351.14 801.04  -1450.2 399.72))
+      (outline (path signal 381  -1450.2 399.72  -1450.2 0.94))
+      (outline (path signal 381  -1450.2 0.94  -1351.14 -499.44))
+      (outline (path signal 381  -1351.14 -499.44  -1150.48 -799.16))
+      (outline (path signal 381  -1150.48 -799.16  -850.76 -900.76))
+      (outline (path signal 381  -850.76 -900.76  -449.44 -900.76))
+      (outline (path signal 381  -449.44 -900.76  -248.78 -700.1))
+      (outline (path signal 381  150 2599.36  50.94 2599.36))
+      (outline (path signal 381  50.94 2599.36  -551.04 2500.3))
+      (outline (path signal 381  -551.04 2500.3  -1048.88 2299.64))
+      (outline (path signal 381  -1048.88 2299.64  -1549.26 1900.86))
+      (outline (path signal 381  -1549.26 1900.86  -2049.64 1298.88))
+      (outline (path signal 381  -2049.64 1298.88  -2250.3 900.1))
+      (outline (path signal 381  -2250.3 900.1  -2349.36 399.72))
+      (outline (path signal 381  -2349.36 399.72  -2349.36 -199.72))
+      (outline (path signal 381  -2349.36 -199.72  -2151.24 -999.82))
+      (outline (path signal 381  -2151.24 -999.82  -1549.26 -1700.86))
+      (outline (path signal 381  -1549.26 -1700.86  -1048.88 -2099.64))
+      (outline (path signal 381  -1048.88 -2099.64  -350.38 -2399.36))
+      (outline (path signal 381  -350.38 -2399.36  449.72 -2399.36))
+      (outline (path signal 381  449.72 -2399.36  1049.16 -2201.24))
+      (outline (path signal 381  1049.16 -2201.24  1651.14 -1898.98))
+      (outline (path signal 381  1651.14 -1898.98  2148.98 -1401.14))
+      (outline (path signal 381  2148.98 -1401.14  2550.3 -700.1))
+      (outline (path signal 381  2550.3 -700.1  2649.36 -100.66))
+      (outline (path signal 381  2649.36 -100.66  2649.36 498.78))
+      (outline (path signal 381  2649.36 498.78  2451.24 1100.76))
+      (outline (path signal 381  2451.24 1100.76  2148.98 1601.14))
+      (outline (path signal 381  2148.98 1601.14  1651.14 2098.98))
+      (outline (path signal 381  1651.14 2098.98  1150.76 2401.24))
+      (outline (path signal 381  1150.76 2401.24  749.44 2500.3))
+      (outline (path signal 381  749.44 2500.3  150 2599.36))
+    )
+    (image "extra-footprints:Symbol_CC-Attribution_Silkscreen_Small"
+      (outline (path signal 381  0 1899.92  0 1501.14))
+      (outline (path signal 381  -701.04 701.04  599.44 701.04))
+      (outline (path signal 381  500.38 398.78  -701.04 398.78))
+      (outline (path signal 381  -800.1 99.06  500.38 99.06))
+      (outline (path signal 381  0 -299.72  0 -1600.2))
+      (outline (path signal 381  99.06 -1800.86  299.72 -1800.86))
+      (outline (path signal 381  299.72 -1800.86  299.72 -200.66))
+      (outline (path signal 381  -299.72 -299.72  -299.72 -1800.86))
+      (outline (path signal 381  -299.72 -1800.86  200.66 -1800.86))
+      (outline (path signal 381  -800.1 1000.76  701.04 1000.76))
+      (outline (path signal 381  701.04 1000.76  701.04 -200.66))
+      (outline (path signal 381  701.04 -200.66  -800.1 -200.66))
+      (outline (path signal 381  -800.1 -200.66  -800.1 1000.76))
+      (outline (path signal 381  315.666 1699.26  298.562 1596.76  249.105 1505.37  172.653 1434.99
+            77.491 1393.25  -26.067 1384.67  -126.802 1410.18  -213.795 1467.02
+            -277.62 1549.02  -311.361 1647.3  -311.361 1751.22  -277.62 1849.5
+            -213.795 1931.5  -126.802 1988.34  -26.067 2013.85  77.491 2005.27
+            172.653 1963.53  249.105 1893.15  298.562 1801.76  315.666 1699.26))
+      (outline (path signal 381  0 2499.36  -99.06 2499.36))
+      (outline (path signal 381  -99.06 2499.36  -701.04 2400.3))
+      (outline (path signal 381  -701.04 2400.3  -1198.88 2199.64))
+      (outline (path signal 381  -1198.88 2199.64  -1699.26 1800.86))
+      (outline (path signal 381  -1699.26 1800.86  -2199.64 1198.88))
+      (outline (path signal 381  -2199.64 1198.88  -2400.3 800.1))
+      (outline (path signal 381  -2400.3 800.1  -2499.36 299.72))
+      (outline (path signal 381  -2499.36 299.72  -2499.36 -299.72))
+      (outline (path signal 381  -2499.36 -299.72  -2301.24 -1099.82))
+      (outline (path signal 381  -2301.24 -1099.82  -1699.26 -1800.86))
+      (outline (path signal 381  -1699.26 -1800.86  -1198.88 -2199.64))
+      (outline (path signal 381  -1198.88 -2199.64  -500.38 -2499.36))
+      (outline (path signal 381  -500.38 -2499.36  299.72 -2499.36))
+      (outline (path signal 381  299.72 -2499.36  899.16 -2301.24))
+      (outline (path signal 381  899.16 -2301.24  1501.14 -1998.98))
+      (outline (path signal 381  1501.14 -1998.98  1998.98 -1501.14))
+      (outline (path signal 381  1998.98 -1501.14  2400.3 -800.1))
+      (outline (path signal 381  2400.3 -800.1  2499.36 -200.66))
+      (outline (path signal 381  2499.36 -200.66  2499.36 398.78))
+      (outline (path signal 381  2499.36 398.78  2301.24 1000.76))
+      (outline (path signal 381  2301.24 1000.76  1998.98 1501.14))
+      (outline (path signal 381  1998.98 1501.14  1501.14 1998.98))
+      (outline (path signal 381  1501.14 1998.98  1000.76 2301.24))
+      (outline (path signal 381  1000.76 2301.24  599.44 2400.3))
+      (outline (path signal 381  599.44 2400.3  0 2499.36))
+    )
+    (image "extra-footprints:Symbol_CC-ShareAlike_Silkscreen_Small"
+      (outline (path signal 381  -1099.82 -1198.88  -599.44 -1501.14))
+      (outline (path signal 381  -599.44 -1501.14  -99.06 -1600.2))
+      (outline (path signal 381  -99.06 -1600.2  398.78 -1501.14))
+      (outline (path signal 381  398.78 -1501.14  899.16 -1300.48))
+      (outline (path signal 381  899.16 -1300.48  1300.48 -899.16))
+      (outline (path signal 381  1300.48 -899.16  1600.2 -398.78))
+      (outline (path signal 381  1600.2 -398.78  1600.2 0))
+      (outline (path signal 381  1600.2 0  1501.14 500.38))
+      (outline (path signal 381  1501.14 500.38  1198.88 1000.76))
+      (outline (path signal 381  1198.88 1000.76  899.16 1300.48))
+      (outline (path signal 381  899.16 1300.48  299.72 1600.2))
+      (outline (path signal 381  299.72 1600.2  -99.06 1600.2))
+      (outline (path signal 381  -99.06 1600.2  -500.38 1501.14))
+      (outline (path signal 381  -500.38 1501.14  -1000.76 1300.48))
+      (outline (path signal 381  0 2499.36  -99.06 2499.36))
+      (outline (path signal 381  -99.06 2499.36  -701.04 2400.3))
+      (outline (path signal 381  -701.04 2400.3  -1198.88 2199.64))
+      (outline (path signal 381  -1198.88 2199.64  -1699.26 1800.86))
+      (outline (path signal 381  -1699.26 1800.86  -2199.64 1198.88))
+      (outline (path signal 381  -2199.64 1198.88  -2400.3 800.1))
+      (outline (path signal 381  -2400.3 800.1  -2499.36 299.72))
+      (outline (path signal 381  -2499.36 299.72  -2499.36 -299.72))
+      (outline (path signal 381  -2499.36 -299.72  -2301.24 -1099.82))
+      (outline (path signal 381  -2301.24 -1099.82  -1699.26 -1800.86))
+      (outline (path signal 381  -1699.26 -1800.86  -1198.88 -2199.64))
+      (outline (path signal 381  -1198.88 -2199.64  -500.38 -2499.36))
+      (outline (path signal 381  -500.38 -2499.36  299.72 -2499.36))
+      (outline (path signal 381  299.72 -2499.36  899.16 -2301.24))
+      (outline (path signal 381  899.16 -2301.24  1501.14 -1998.98))
+      (outline (path signal 381  1501.14 -1998.98  1998.98 -1501.14))
+      (outline (path signal 381  1998.98 -1501.14  2400.3 -800.1))
+      (outline (path signal 381  2400.3 -800.1  2499.36 -200.66))
+      (outline (path signal 381  2499.36 -200.66  2499.36 398.78))
+      (outline (path signal 381  2499.36 398.78  2301.24 1000.76))
+      (outline (path signal 381  2301.24 1000.76  1998.98 1501.14))
+      (outline (path signal 381  1998.98 1501.14  1501.14 1998.98))
+      (outline (path signal 381  1501.14 1998.98  1000.76 2301.24))
+      (outline (path signal 381  1000.76 2301.24  599.44 2400.3))
+      (outline (path signal 381  599.44 2400.3  0 2499.36))
+    )
+    (padstack Round[A]Pad_1600.000000_um
+      (shape (circle F.Cu 1600))
+      (shape (circle B.Cu 1600))
+      (attach off)
+    )
+    (padstack Round[A]Pad_2000.000000_um
+      (shape (circle F.Cu 2000))
+      (shape (circle B.Cu 2000))
+      (attach off)
+    )
+    (padstack Round[A]Pad_2400.000000_um
+      (shape (circle F.Cu 2400))
+      (shape (circle B.Cu 2400))
+      (attach off)
+    )
+    (padstack Round[A]Pad_3000.000000_um
+      (shape (circle F.Cu 3000))
+      (shape (circle B.Cu 3000))
+      (attach off)
+    )
+    (padstack Round[A]Pad_5000.000000_um
+      (shape (circle F.Cu 5000))
+      (shape (circle B.Cu 5000))
+      (attach off)
+    )
+    (padstack Round[A]Pad_9000.000000_um
+      (shape (circle F.Cu 9000))
+      (shape (circle B.Cu 9000))
+      (attach off)
+    )
+    (padstack Round[A]Pad_900.000000_um
+      (shape (circle F.Cu 900))
+      (shape (circle B.Cu 900))
+      (attach off)
+    )
+    (padstack Oval[A]Pad_1600.000000x1600.000000_um
+      (shape (path F.Cu 1600  0 0  0 0))
+      (shape (path B.Cu 1600  0 0  0 0))
+      (attach off)
+    )
+    (padstack Oval[A]Pad_2700.000000x4400.000000_um
+      (shape (path F.Cu 2700  0 -850  0 850))
+      (shape (path B.Cu 2700  0 -850  0 850))
+      (attach off)
+    )
+    (padstack "Via[0-1]_3000:2000_um"
+      (shape (circle F.Cu 3000))
+      (shape (circle B.Cu 3000))
+      (attach off)
+    )
+  )
+  (network
+    (net "Net-(J1-Pad1)"
+      (pins SW1-6 J1-1)
+    )
+    (net "Net-(J1-Pad2)"
+      (pins SW1-3 J1-2)
+    )
+    (net "Net-(J2-Pad2)"
+      (pins SW1-9 J2-2)
+    )
+    (net "Net-(J2-Pad1)"
+      (pins SW1-12 J2-1)
+    )
+    (net "Net-(J3-Pad1)"
+      (pins J3-1 R1-2 R3-2)
+    )
+    (net "Net-(J3-Pad2)"
+      (pins J3-2 R2-2 R4-2)
+    )
+    (net "Net-(RV1-Pad3)"
+      (pins SW1-8 SW1-1 RV1-3)
+    )
+    (net "Net-(RV1-Pad6)"
+      (pins SW1-11 SW1-4 RV1-6)
+    )
+    (net "Net-(H1-Pad1)"
+      (pins H2-1 H2-1@1 H2-1@2 H2-1@3 H2-1@4 H2-1@5 H2-1@6 H2-1@7 H2-1@8 H1-1 H1-1@1
+        H1-1@2 H1-1@3 H1-1@4 H1-1@5 H1-1@6 H1-1@7 H1-1@8 J3-3 J3-3@1 J2-3 J2-3@1 J1-3
+        J1-3@1 RV1-1 RV1-4)
+    )
+    (net "Net-(R1-Pad1)"
+      (pins R1-1 RV1-5)
+    )
+    (net "Net-(R2-Pad1)"
+      (pins R2-1 RV1-2)
+    )
+    (net "Net-(R3-Pad1)"
+      (pins SW1-5 SW1-10 R3-1)
+    )
+    (net "Net-(R4-Pad1)"
+      (pins SW1-2 SW1-7 R4-1)
+    )
+    (class kicad_default "Net-(H1-Pad1)" "Net-(J1-Pad1)" "Net-(J1-Pad2)" "Net-(J2-Pad1)"
+      "Net-(J2-Pad2)" "Net-(J3-Pad1)" "Net-(J3-Pad2)" "Net-(R1-Pad1)" "Net-(R2-Pad1)"
+      "Net-(R3-Pad1)" "Net-(R4-Pad1)" "Net-(RV1-Pad3)" "Net-(RV1-Pad6)"
+      (circuit
+        (use_via "Via[0-1]_3000:2000_um")
+      )
+      (rule
+        (width 2000)
+        (clearance 500)
+      )
+    )
+  )
+  (wiring
+  )
+)
