@@ -1,0 +1,670 @@
+(pcb "0d2153022c5122c8.dsn"
+  (parser
+    (string_quote ")
+    (space_in_quoted_tokens on)
+    (host_cad "KiCad's Pcbnew")
+    (host_version "10.0.7+dfsg-1")
+  )
+  (resolution um 10)
+  (unit um)
+  (structure
+    (layer F.Cu
+      (type signal)
+      (property
+        (index 0)
+      )
+    )
+    (layer In1.Cu
+      (type signal)
+      (property
+        (index 1)
+      )
+    )
+    (layer In2.Cu
+      (type signal)
+      (property
+        (index 2)
+      )
+    )
+    (layer B.Cu
+      (type signal)
+      (property
+        (index 3)
+      )
+    )
+    (boundary
+      (path pcb 0  109566 -100002  109692 -100036  109806 -100102  109898 -100194
+            109964 -100308  109998 -100434  110000 -100500  110000 -111500
+            109998 -111566  109964 -111692  109898 -111806  109806 -111898
+            109692 -111964  109566 -111998  109500 -112000  100500 -112000
+            100434 -111998  100308 -111964  100194 -111898  100102 -111806
+            100036 -111692  100002 -111566  100000 -111500  100000 -100500
+            100002 -100434  100036 -100308  100102 -100194  100194 -100102
+            100308 -100036  100434 -100002  100500 -100000  109500 -100000
+            109566 -100002)
+    )
+    (plane GND (polygon F.Cu 0  110000 -112000  100000 -112000  100000 -100000  110000 -100000
+            110000 -112000))
+    (plane +3V3 (polygon In2.Cu 0  110000 -112000  100000 -112000  100000 -100000  110000 -100000
+            110000 -112000))
+    (plane GND (polygon B.Cu 0  110000 -112000  100000 -112000  100000 -100000  110000 -100000
+            110000 -112000))
+    (plane GND (polygon In1.Cu 0  110000 -112000  100000 -112000  100000 -100000  110000 -100000
+            110000 -112000))
+    (via "Via[0-3]_500:300_um")
+    (rule
+      (width 125)
+      (clearance 125)
+      (clearance 31.25 (type smd_smd))
+    )
+  )
+  (placement
+    (component "Yolo-GPS:C_0201_0603Metric_mod"
+      (place C7 104100 -109150 front 180 (PN 1u))
+    )
+    (component Capacitor_SMD:C_0402_1005Metric
+      (place C2 103750 -104250 front 90 (PN 1u))
+    )
+    (component "Connector_Coaxial:U.FL_Molex_MCRF_73412-0110_Vertical"
+      (place J1 107600 -102400 front 0 (PN Ant))
+    )
+    (component LED_SMD:LED_0201_0603Metric
+      (place D1 102550 -109200 front 180 (PN green))
+    )
+    (component "Yolo-GPS:pad_1x1.5"
+      (place TP5 107475 -111200 front 0 (PN GNSS_Tx))
+      (place TP4 102525 -111200 front 0 (PN SCL))
+      (place TP7 109125 -111200 front 0 (PN Gnd))
+      (place TP3 104175 -111200 front 0 (PN SDA))
+      (place TP6 105825 -111200 front 0 (PN GNSS_Rx))
+      (place TP2 100875 -111200 front 0 (PN Vin))
+    )
+    (component "Yolo-GPS:ZOE-M8"
+      (place U3 107300 -107100 front 0 (PN "ZOE-M8Q"))
+    )
+    (component Capacitor_SMD:C_0402_1005Metric::1
+      (place C5 103400 -100825 front 0 (PN 4u7))
+    )
+    (component "Yolo-GPS:R_0201_0603Metric_mod"
+      (place R3 100825 -101825 front -90 (PN 2k7))
+    )
+    (component "Yolo-GPS:C_0201_0603Metric_mod::1"
+      (place C4 102125 -102075 front -90 (PN 1u))
+    )
+    (component "Yolo-GPS:D_SOD-932F_0402_1005Metric"
+      (place D2 100950 -109200 front 180 (PN "CDBQC0130L-HF"))
+    )
+    (component "Yolo-GPS:BGA-12_4x4_1.6x1.6mm"
+      (place U2 103425 -102250 front 180 (PN MMC3416xPJ))
+    )
+    (component "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A"
+      (place C6 102475 -107800 front 0 (PN 100u))
+    )
+    (component "Yolo-GPS:R_0201_0603Metric_mod::1"
+      (place R2 101475 -101825 front -90 (PN 2k7))
+    )
+    (component "Yolo-GPS:R_0201_0603Metric_mod::2"
+      (place R1 104675 -104075 front -90 (PN 360R))
+    )
+    (component "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A::1"
+      (place C3 102475 -106000 front 180 (PN 100u))
+    )
+    (component Capacitor_SMD:C_0402_1005Metric::2
+      (place C1 100800 -104175 front -90 (PN 1u))
+    )
+    (component "Yolo-GPS:C_0201_0603Metric_mod::2"
+      (place C8 104725 -102275 front 90 (PN 1u))
+    )
+    (component "Yolo-GPS:OnSemi-XDFN-4-1EP_1x1mm_P0.65mm_EP0.52x0.52mm"
+      (place U1 102100 -104425 front 180 (PN NCP160xMX))
+    )
+    (component TestPoint:TestPoint_Pad_D1.0mm
+      (place TP1 107300 -107100 back 0 (PN TestPoint))
+    )
+  )
+  (library
+    (image "Yolo-GPS:C_0201_0603Metric_mod"
+      (outline (polygon signal 0  -545 295  545 295  545 -295  -545 -295))
+      (outline (path signal 100  300 -150  -300 -150))
+      (outline (path signal 100  300 150  300 -150))
+      (outline (path signal 100  -300 -150  -300 150))
+      (outline (path signal 100  -300 150  300 150))
+      (pin RoundRect[T]Pad_300.000000x400.000000_75.285000_um_0.000000_0 1 -300 0)
+      (pin RoundRect[T]Pad_300.000000x400.000000_75.285000_um_0.000000_0 2 300 0)
+    )
+    (image Capacitor_SMD:C_0402_1005Metric
+      (outline (polygon signal 0  -905 -455  -905 455  905 455  905 -455))
+      (outline (path signal 120  -107.836 -360  107.836 -360))
+      (outline (path signal 120  -107.836 360  107.836 360))
+      (outline (path signal 100  500 -250  -500 -250))
+      (outline (path signal 100  500 250  500 -250))
+      (outline (path signal 100  -500 250  500 250))
+      (outline (path signal 100  -500 -250  -500 250))
+      (pin RoundRect[T]Pad_560.000000x620.000000_140.533000_um_0.000000_0 1 -480 0)
+      (pin RoundRect[T]Pad_560.000000x620.000000_140.533000_um_0.000000_0 2 480 0)
+    )
+    (image "Connector_Coaxial:U.FL_Molex_MCRF_73412-0110_Vertical"
+      (outline (polygon signal 0  2495 -2495  -2495 -2495  -2495 2495  2495 2495))
+      (outline (path signal 120  -1500 1300  -1500 1500))
+      (outline (path signal 120  1500 -1500  700 -1500))
+      (outline (path signal 120  700 -1500  700 -2000))
+      (outline (path signal 120  1500 1500  1500 1300))
+      (outline (path signal 120  1500 -1300  1500 -1500))
+      (outline (path signal 120  -700 -1500  -700 -2000))
+      (outline (path signal 120  700 1500  1500 1500))
+      (outline (path signal 120  -1300 -1500  -1500 -1300))
+      (outline (path signal 120  -700 -1500  -1300 -1500))
+      (outline (path signal 120  -1500 1500  -700 1500))
+      (outline (path signal 100  -300 -1300  0 -1000))
+      (outline (path signal 100  -1300 1300  1300 1300))
+      (outline (path signal 100  -1300 1300  -1300 -1000))
+      (outline (path signal 100  1300 1300  1300 -1300))
+      (outline (path signal 100  -1000 -1300  1300 -1300))
+      (outline (path signal 100  0 -1000  300 -1300))
+      (outline (path signal 100  -1300 -1000  -1000 -1300))
+      (outline (path signal 100  200 0  182.709 -81.347  133.826 -148.629  61.803 -190.211
+            -20.906 -198.904  -100 -173.205  -161.803 -117.557  -195.63 -41.582
+            -195.63 41.582  -161.803 117.557  -100 173.205  -20.906 198.904
+            61.803 190.211  133.826 148.629  182.709 81.347  200 0))
+      (outline (path signal 100  125 0  108.253 -62.5  62.5 -108.253  0 -125  -62.5 -108.253
+            -108.253 -62.5  -125 0  -108.253 62.5  -62.5 108.253  0 125
+            62.5 108.253  108.253 62.5  125 0))
+      (outline (path signal 100  50 0  38.302 -32.139  8.682 -49.24  -25 -43.301  -46.985 -17.101
+            -46.985 17.101  -25 43.301  8.682 49.24  38.302 32.139  50 0))
+      (outline (path signal 100  900 0  881.577 -181.169  827.062 -354.92  738.687 -514.141
+            620.07 -652.314  476.068 -763.78  312.575 -843.977  136.285 -889.621
+            -45.584 -898.845  -225.587 -871.269  -396.355 -808.024  -550.895 -711.698
+            -682.882 -586.235  -786.912 -436.772  -858.725 -269.427  -895.382 -91.051
+            -895.382 91.051  -858.725 269.427  -786.912 436.772  -682.882 586.235
+            -550.895 711.698  -396.355 808.024  -225.587 871.269  -45.584 898.845
+            136.285 889.621  312.575 843.977  476.068 763.78  620.07 652.314
+            738.687 514.141  827.062 354.92  881.577 181.169  900 0))
+      (pin Rect[T]Pad_1000.000000x1000.000000_um 1 0 -1500)
+      (pin Rect[T]Pad_1000.000000x1000.000000_um 2 0 1500)
+      (pin Rect[T]Pad_1050.000000x2200.000000_um 2@1 1475 0)
+      (pin Rect[T]Pad_1050.000000x2200.000000_um 2@2 -1475 0)
+    )
+    (image LED_SMD:LED_0201_0603Metric
+      (outline (polygon signal 0  -695 345  695 345  695 -345  -695 -345))
+      (outline (path signal 100  -910 0  -898.302 32.139  -868.682 49.24  -835 43.301  -813.015 17.101
+            -813.015 -17.101  -835 -43.301  -868.682 -49.24  -898.302 -32.139
+            -910 0))
+      (outline (path signal 100  300 -150  -300 -150))
+      (outline (path signal 100  -200 -150  -200 150))
+      (outline (path signal 100  -300 150  300 150))
+      (outline (path signal 100  -100 -150  -100 150))
+      (outline (path signal 100  300 150  300 -150))
+      (outline (path signal 100  -300 -150  -300 150))
+      (pin RoundRect[T]Pad_460.000000x400.000000_100.381000_um_0.000000_0 1 -320 0)
+      (pin RoundRect[T]Pad_460.000000x400.000000_100.381000_um_0.000000_0 2 320 0)
+    )
+    (image "Yolo-GPS:pad_1x1.5"
+      (pin Rect[T]Pad_1000.000000x1500.000000_um 1 0 0)
+    )
+    (image "Yolo-GPS:ZOE-M8"
+      (outline (polygon signal 0  2495 -2495  -2495 -2495  -2495 2495  2495 2495))
+      (outline (path signal 120  -3000 2500  2500 2500))
+      (outline (path signal 120  -2500 -2500  -2500 2500))
+      (outline (path signal 120  -2500 -2500  2500 -2500))
+      (outline (path signal 120  2500 2500  2500 -2500))
+      (outline (path signal 100  -2250 2250  -2250 -2250))
+      (outline (path signal 100  2250 -2250  2250 2250))
+      (outline (path signal 100  2250 2250  -2250 2250))
+      (outline (path signal 100  -2250 -2250  2250 -2250))
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$2E1 -2000 0)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$A1 -2000 2000)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$A2 -1500 2000)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$A3 -1000 2000)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$A4 -500 2000)
+      (pin Round[T]Pad_270.000000_um P$A5 0 2000)
+      (pin Round[T]Pad_270.000000_um (rotate 90) P$A6 500 2000)
+      (pin Round[T]Pad_270.000000_um (rotate 90) P$A7 1000 2000)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$A8 1500 2000)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$A9 2000 2000)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$B1 -2000 1500)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$B9 2000 1500)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$C1 -2000 1000)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$C3 -1000 1000)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$C4 -500 1000)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$C5 0 1000)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$C6 500 1000)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$C7 1000 1000)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$C9 2000 1000)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$D1 -2000 500)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$D3 -1000 500)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$D4 -500 500)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$D6 500 500)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$D9 2000 500)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$E3 -1000 0)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$E7 1000 0)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$E9 2000 0)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$F1 -2000 -500)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$F3 -1000 -500)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$F4 -500 -500)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$F6 500 -500)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$F7 1000 -500)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$F9 2000 -500)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$G1 -2000 -1000)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$G3 -1000 -1000)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$G4 -500 -1000)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$G5 0 -1000)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$G6 500 -1000)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$G7 1000 -1000)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$G9 2000 -1000)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$H1 -2000 -1500)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$H9 2000 -1500)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$J1 -2000 -2000)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$J2 -1500 -2000)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$J3 -1000 -2000)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$J4 -500 -2000)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$J5 0 -2000)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$J6 500 -2000)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$J7 1000 -2000)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$J8 1500 -2000)
+      (pin Round[T]Pad_270.000000_um (rotate 180) P$J9 2000 -2000)
+    )
+    (image Capacitor_SMD:C_0402_1005Metric::1
+      (outline (polygon signal 0  905 -455  -905 -455  -905 455  905 455))
+      (outline (path signal 120  -107.836 360  107.836 360))
+      (outline (path signal 120  -107.836 -360  107.836 -360))
+      (outline (path signal 100  -500 -250  -500 250))
+      (outline (path signal 100  500 -250  -500 -250))
+      (outline (path signal 100  -500 250  500 250))
+      (outline (path signal 100  500 250  500 -250))
+      (pin RoundRect[T]Pad_560.000000x620.000000_140.533000_um_0.000000_0 1 -480 0)
+      (pin RoundRect[T]Pad_560.000000x620.000000_140.533000_um_0.000000_0 2 480 0)
+    )
+    (image "Yolo-GPS:R_0201_0603Metric_mod"
+      (outline (polygon signal 0  545 295  545 -295  -545 -295  -545 295))
+      (outline (path signal 100  -300 150  300 150))
+      (outline (path signal 100  300 150  300 -150))
+      (outline (path signal 100  300 -150  -300 -150))
+      (outline (path signal 100  -300 -150  -300 150))
+      (pin RoundRect[T]Pad_300.000000x400.000000_75.285000_um_0.000000_0 1 -300 0)
+      (pin RoundRect[T]Pad_300.000000x400.000000_75.285000_um_0.000000_0 2 300 0)
+    )
+    (image "Yolo-GPS:C_0201_0603Metric_mod::1"
+      (outline (polygon signal 0  545 295  545 -295  -545 -295  -545 295))
+      (outline (path signal 100  300 -150  -300 -150))
+      (outline (path signal 100  300 150  300 -150))
+      (outline (path signal 100  -300 -150  -300 150))
+      (outline (path signal 100  -300 150  300 150))
+      (pin RoundRect[T]Pad_300.000000x400.000000_75.285000_um_0.000000_0 1 -300 0)
+      (pin RoundRect[T]Pad_300.000000x400.000000_75.285000_um_0.000000_0 2 300 0)
+    )
+    (image "Yolo-GPS:D_SOD-932F_0402_1005Metric"
+      (outline (polygon signal 0  -595 395  595 395  595 -395  -595 -395))
+      (outline (path signal 100  -750 0  -738.302 32.139  -708.682 49.24  -675 43.301  -653.015 17.101
+            -653.015 -17.101  -675 -43.301  -708.682 -49.24  -738.302 -32.139
+            -750 0))
+      (outline (path signal 100  500 250  500 -250))
+      (outline (path signal 100  -400 -250  -400 250))
+      (outline (path signal 100  -300 -250  -300 250))
+      (outline (path signal 100  500 -250  -500 -250))
+      (outline (path signal 100  -500 -250  -500 250))
+      (outline (path signal 100  -500 250  500 250))
+      (pin RoundRect[T]Pad_400.000000x700.000000_100.381000_um_0.000000_0 1 -350 0)
+      (pin RoundRect[T]Pad_400.000000x700.000000_100.381000_um_0.000000_0 2 350 0)
+    )
+    (image "Yolo-GPS:BGA-12_4x4_1.6x1.6mm"
+      (outline (polygon signal 0  -995 995  995 995  995 -995  -995 -995))
+      (outline (path signal 120  -520 -920  -920 -920))
+      (outline (path signal 120  -1100 920  -520 920))
+      (outline (path signal 120  920 920  920 520))
+      (outline (path signal 120  520 -920  920 -920))
+      (outline (path signal 120  920 920  920 520))
+      (outline (path signal 120  520 920  920 920))
+      (outline (path signal 120  520 920  920 920))
+      (outline (path signal 120  920 920  920 520))
+      (outline (path signal 120  -920 -920  -920 -520))
+      (outline (path signal 120  920 -920  920 -520))
+      (outline (path signal 120  520 920  920 920))
+      (outline (path signal 120  -920 520  -920 920))
+      (outline (path signal 100  0 800  -800 0))
+      (outline (path signal 100  -800 -800  800 -800))
+      (outline (path signal 100  800 -800  800 800))
+      (outline (path signal 100  800 800  0 800))
+      (outline (path signal 100  -800 0  -800 -800))
+      (pin Round[T]Pad_270.000000_um 1 -600 600)
+      (pin Round[T]Pad_270.000000_um 2 -200 600)
+      (pin Round[T]Pad_270.000000_um 3 200 600)
+      (pin Round[T]Pad_270.000000_um 4 600 600)
+      (pin Round[T]Pad_270.000000_um 5 600 200)
+      (pin Round[T]Pad_270.000000_um 6 600 -200)
+      (pin Round[T]Pad_270.000000_um 7 600 -600)
+      (pin Round[T]Pad_270.000000_um 8 200 -600)
+      (pin Round[T]Pad_270.000000_um 9 -200 -600)
+      (pin Round[T]Pad_270.000000_um 10 -600 -600)
+      (pin Round[T]Pad_270.000000_um 11 -600 -200)
+      (pin Round[T]Pad_270.000000_um 12 -600 200)
+    )
+    (image "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A"
+      (outline (polygon signal 0  2295 -1045  -2295 -1045  -2295 1045  2295 1045))
+      (outline (path signal 120  -2310 935  -2310 -935))
+      (outline (path signal 120  -2310 -935  1600 -935))
+      (outline (path signal 120  1600 935  -2310 935))
+      (outline (path signal 100  1600 -800  1600 800))
+      (outline (path signal 100  -1200 800  -1600 400))
+      (outline (path signal 100  -1600 400  -1600 -800))
+      (outline (path signal 100  -1600 -800  1600 -800))
+      (outline (path signal 100  1600 800  -1200 800))
+      (pin RoundRect[T]Pad_1400.000000x1350.000000_250.951000_um_0.000000_0 1 -1350 0)
+      (pin RoundRect[T]Pad_1400.000000x1350.000000_250.951000_um_0.000000_0 2 1350 0)
+    )
+    (image "Yolo-GPS:R_0201_0603Metric_mod::1"
+      (outline (polygon signal 0  545 295  545 -295  -545 -295  -545 295))
+      (outline (path signal 100  -300 -150  -300 150))
+      (outline (path signal 100  300 -150  -300 -150))
+      (outline (path signal 100  -300 150  300 150))
+      (outline (path signal 100  300 150  300 -150))
+      (pin RoundRect[T]Pad_300.000000x400.000000_75.285000_um_0.000000_0 1 -300 0)
+      (pin RoundRect[T]Pad_300.000000x400.000000_75.285000_um_0.000000_0 2 300 0)
+    )
+    (image "Yolo-GPS:R_0201_0603Metric_mod::2"
+      (outline (polygon signal 0  545 295  545 -295  -545 -295  -545 295))
+      (outline (path signal 100  -300 -150  -300 150))
+      (outline (path signal 100  -300 150  300 150))
+      (outline (path signal 100  300 150  300 -150))
+      (outline (path signal 100  300 -150  -300 -150))
+      (pin RoundRect[T]Pad_300.000000x400.000000_75.285000_um_0.000000_0 1 -300 0)
+      (pin RoundRect[T]Pad_300.000000x400.000000_75.285000_um_0.000000_0 2 300 0)
+    )
+    (image "Capacitor_Tantalum_SMD:CP_EIA-3216-18_Kemet-A::1"
+      (outline (polygon signal 0  -2295 1045  2295 1045  2295 -1045  -2295 -1045))
+      (outline (path signal 120  -2310 935  -2310 -935))
+      (outline (path signal 120  1600 935  -2310 935))
+      (outline (path signal 120  -2310 -935  1600 -935))
+      (outline (path signal 100  -1600 400  -1600 -800))
+      (outline (path signal 100  1600 -800  1600 800))
+      (outline (path signal 100  1600 800  -1200 800))
+      (outline (path signal 100  -1600 -800  1600 -800))
+      (outline (path signal 100  -1200 800  -1600 400))
+      (pin RoundRect[T]Pad_1400.000000x1350.000000_250.951000_um_0.000000_0 1 -1350 0)
+      (pin RoundRect[T]Pad_1400.000000x1350.000000_250.951000_um_0.000000_0 2 1350 0)
+    )
+    (image Capacitor_SMD:C_0402_1005Metric::2
+      (outline (polygon signal 0  905 455  905 -455  -905 -455  -905 455))
+      (outline (path signal 120  -107.836 -360  107.836 -360))
+      (outline (path signal 120  -107.836 360  107.836 360))
+      (outline (path signal 100  500 250  500 -250))
+      (outline (path signal 100  -500 250  500 250))
+      (outline (path signal 100  -500 -250  -500 250))
+      (outline (path signal 100  500 -250  -500 -250))
+      (pin RoundRect[T]Pad_560.000000x620.000000_140.533000_um_0.000000_0 1 -480 0)
+      (pin RoundRect[T]Pad_560.000000x620.000000_140.533000_um_0.000000_0 2 480 0)
+    )
+    (image "Yolo-GPS:C_0201_0603Metric_mod::2"
+      (outline (polygon signal 0  -545 -295  -545 295  545 295  545 -295))
+      (outline (path signal 100  300 -150  -300 -150))
+      (outline (path signal 100  300 150  300 -150))
+      (outline (path signal 100  -300 150  300 150))
+      (outline (path signal 100  -300 -150  -300 150))
+      (pin RoundRect[T]Pad_300.000000x400.000000_75.285000_um_0.000000_0 1 -300 0)
+      (pin RoundRect[T]Pad_300.000000x400.000000_75.285000_um_0.000000_0 2 300 0)
+    )
+    (image "Yolo-GPS:OnSemi-XDFN-4-1EP_1x1mm_P0.65mm_EP0.52x0.52mm"
+      (outline (polygon signal 0  -895 745  895 745  895 -745  -895 -745))
+      (outline (path signal 120  610 -630  -610 -630))
+      (outline (path signal 120  610 630  0 630))
+      (outline (path signal 100  500 -500  -500 -500))
+      (outline (path signal 100  500 500  500 -500))
+      (outline (path signal 100  -500 -500  -500 120))
+      (outline (path signal 100  -120 500  -500 120))
+      (outline (path signal 100  -120 500  500 500))
+      (pin Cust[T]Pad_220.000000x250.000000_470.000000x250.000000_5_um_6FA78CF416179F7E646A09C93174197C 1 -540 325)
+      (pin Cust[T]Pad_220.000000x250.000000_400.000000x250.000000_6_um_E06DA15DFD9C1A7497130A96220CEA4A 2 -540 -325)
+      (pin Cust[T]Pad_220.000000x250.000000_400.000000x250.000000_6_um_7033AE7834C42F2AE103ADE9C41E8163 3 540 -325)
+      (pin Cust[T]Pad_220.000000x250.000000_400.000000x250.000000_6_um_3BE4AC5CA873FB5B23CFA17789593F77 4 540 325)
+      (pin Rect[T]Pad_520.000000x520.000000_um (rotate 45) 5 0 0)
+    )
+    (image TestPoint:TestPoint_Pad_D1.0mm
+      (outline (polygon signal 0  -250.035 -965.709  -439.318 -895.607  -610.606 -788.842
+            -756.902 -649.778  -872.205 -484.116  -951.804 -298.631  -992.448 -100.855
+            -994.998 0  -992.448 100.854  -951.804 298.63  -872.205 484.115
+            -756.902 649.777  -610.606 788.841  -439.318 895.606  -250.035 965.708
+            -50.529 996.272  151.062 986.048  346.454 935.458  527.668 846.567
+            687.281 723.018  818.755 569.87  916.709 393.39  977.134 200.803
+            997.553 0  977.134 -200.804  916.709 -393.391  818.755 -569.871
+            687.281 -723.019  527.668 -846.568  346.454 -935.459  151.062 -986.049
+            -50.529 -996.273))
+      (outline (path signal 120  -700 0  -681.131 161.431  -625.543 314.159  -536.231 449.951
+            -418.011 561.486  -277.256 642.751  -121.554 689.365  40.701 698.816
+            200.762 670.593  350 606.218  480.369 509.162  584.841 384.656
+            657.785 239.414  695.267 81.265  695.267 -81.265  657.785 -239.414
+            584.841 -384.656  480.369 -509.162  350 -606.218  200.762 -670.593
+            40.701 -698.816  -121.554 -689.365  -277.256 -642.751  -418.011 -561.486
+            -536.231 -449.951  -625.543 -314.159  -681.131 -161.431  -700 0))
+      (pin Round[T]Pad_1000.000000_um 1 0 0)
+    )
+    (padstack Round[T]Pad_1000.000000_um
+      (shape (circle F.Cu 1000))
+      (attach off)
+    )
+    (padstack Round[T]Pad_270.000000_um
+      (shape (circle F.Cu 270))
+      (attach off)
+    )
+    (padstack Cust[T]Pad_220.000000x250.000000_400.000000x250.000000_6_um_E06DA15DFD9C1A7497130A96220CEA4A
+      (shape (polygon F.Cu 0  -110 125  110 125  290 -55  290 -125  -110 -125  -110 125))
+      (attach off)
+    )
+    (padstack Cust[T]Pad_220.000000x250.000000_470.000000x250.000000_5_um_6FA78CF416179F7E646A09C93174197C
+      (shape (polygon F.Cu 0  -110 125  360 125  110 -125  -110 -125  -110 125))
+      (attach off)
+    )
+    (padstack RoundRect[T]Pad_300.000000x400.000000_75.285000_um_0.000000_0
+      (shape (polygon F.Cu 0  -150.285 125  -144.554 153.81  -128.235 178.235  -103.81 194.554
+            -74.999 200.284  75 200.285  103.81 194.554  128.235 178.235
+            144.554 153.81  150.284 124.999  150.285 -125  144.554 -153.81
+            128.235 -178.235  103.81 -194.554  74.999 -200.284  -75 -200.285
+            -103.81 -194.554  -128.235 -178.235  -144.554 -153.81  -150.284 -124.999
+            -150.285 125))
+      (attach off)
+    )
+    (padstack RoundRect[T]Pad_400.000000x700.000000_100.381000_um_0.000000_0
+      (shape (polygon F.Cu 0  -200.381 250  -192.74 288.414  -170.98 320.98  -138.414 342.74
+            -99.999 350.38  100 350.381  138.414 342.74  170.98 320.98  192.74 288.414
+            200.38 249.999  200.381 -250  192.74 -288.414  170.98 -320.98
+            138.414 -342.74  99.999 -350.38  -100 -350.381  -138.414 -342.74
+            -170.98 -320.98  -192.74 -288.414  -200.38 -249.999  -200.381 250))
+      (attach off)
+    )
+    (padstack RoundRect[T]Pad_460.000000x400.000000_100.381000_um_0.000000_0
+      (shape (polygon F.Cu 0  -230.381 100  -222.74 138.414  -200.98 170.98  -168.414 192.74
+            -129.999 200.38  130 200.381  168.414 192.74  200.98 170.98
+            222.74 138.414  230.38 99.999  230.381 -100  222.74 -138.414
+            200.98 -170.98  168.414 -192.74  129.999 -200.38  -130 -200.381
+            -168.414 -192.74  -200.98 -170.98  -222.74 -138.414  -230.38 -99.999
+            -230.381 100))
+      (attach off)
+    )
+    (padstack RoundRect[T]Pad_560.000000x620.000000_140.533000_um_0.000000_0
+      (shape (polygon F.Cu 0  -280.533 170  -269.836 223.78  -239.372 269.372  -193.78 299.836
+            -139.999 310.532  140 310.533  193.78 299.836  239.372 269.372
+            269.836 223.78  280.532 169.999  280.533 -170  269.836 -223.78
+            239.372 -269.372  193.78 -299.836  139.999 -310.532  -140 -310.533
+            -193.78 -299.836  -239.372 -269.372  -269.836 -223.78  -280.532 -169.999
+            -280.533 170))
+      (attach off)
+    )
+    (padstack Cust[T]Pad_220.000000x250.000000_400.000000x250.000000_6_um_7033AE7834C42F2AE103ADE9C41E8163
+      (shape (polygon F.Cu 0  -290 -55  -110 125  110 125  110 -125  -290 -125  -290 -55))
+      (attach off)
+    )
+    (padstack Cust[T]Pad_220.000000x250.000000_400.000000x250.000000_6_um_3BE4AC5CA873FB5B23CFA17789593F77
+      (shape (polygon F.Cu 0  -290 125  110 125  110 -125  -110 -125  -290 55  -290 125))
+      (attach off)
+    )
+    (padstack RoundRect[T]Pad_1400.000000x1350.000000_250.951000_um_0.000000_0
+      (shape (polygon F.Cu 0  -700.951 425  -681.848 521.035  -627.449 602.449  -546.035 656.848
+            -449.999 675.95  450 675.951  546.035 656.848  627.449 602.449
+            681.848 521.035  700.95 424.999  700.951 -425  681.848 -521.035
+            627.449 -602.449  546.035 -656.848  449.999 -675.95  -450 -675.951
+            -546.035 -656.848  -627.449 -602.449  -681.848 -521.035  -700.95 -424.999
+            -700.951 425))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_520.000000x520.000000_um
+      (shape (rect F.Cu -260 -260 260 260))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_1000.000000x1000.000000_um
+      (shape (rect F.Cu -500 -500 500 500))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_1000.000000x1500.000000_um
+      (shape (rect F.Cu -500 -750 500 750))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_1050.000000x2200.000000_um
+      (shape (rect F.Cu -525 -1100 525 1100))
+      (attach off)
+    )
+    (padstack "Via[0-3]_500:300_um"
+      (shape (circle F.Cu 500))
+      (shape (circle In1.Cu 500))
+      (shape (circle In2.Cu 500))
+      (shape (circle B.Cu 500))
+      (attach off)
+    )
+  )
+  (network
+    (net +5V
+      (pins D2-1 C6-1 C1-1 U1-3 U1-4)
+    )
+    (net GND
+      (pins C7-2 C2-2 J1-2 J1-2@1 J1-2@2 D1-1 U3-P$A1 U3-P$A3 U3-P$A5 U3-P$A7 U3-P$A8
+        U3-P$A9 U3-P$B9 U3-P$C7 U3-P$C9 U3-P$D6 U3-P$D9 U3-P$E7 U3-P$F7 U3-P$G3 U3-P$G6
+        U3-P$G7 U3-P$J3 U3-P$J9 C5-2 C4-2 TP7-1 U2-11 C6-2 C3-2 C1-2 C8-2 U1-2 U1-5)
+    )
+    (net +3V3
+      (pins C7-1 C2-1 U3-P$G1 U3-P$H1 U3-P$J1 U3-P$J2 R3-1 C4-1 U2-6 U2-12 R2-1 C3-1
+        C8-1 U1-1)
+    )
+    (net "Net-(C5-Pad1)"
+      (pins C5-1 U2-8)
+    )
+    (net "Net-(D1-Pad2)"
+      (pins D1-2 R1-2)
+    )
+    (net "Net-(J1-Pad1)"
+      (pins J1-1 U3-P$A4)
+    )
+    (net SDA
+      (pins U2-4 TP3-1 R2-2)
+    )
+    (net SCL
+      (pins R3-2 TP4-1 U2-3)
+    )
+    (net "Net-(TP1-Pad1)"
+      (pins U3-P$C4 TP1-1)
+    )
+    (net "unconnected-(U2-Pad1)"
+      (pins U2-1)
+    )
+    (net "unconnected-(U2-Pad5)"
+      (pins U2-5)
+    )
+    (net "unconnected-(U3-PadP$F4)"
+      (pins U3-P$F4)
+    )
+    (net "unconnected-(U3-PadP$F1)"
+      (pins U3-P$F1)
+    )
+    (net "unconnected-(U3-PadP$2E1)"
+      (pins U3-P$2E1)
+    )
+    (net "unconnected-(U3-PadP$A2)"
+      (pins U3-P$A2)
+    )
+    (net "unconnected-(U3-PadP$D1)"
+      (pins U3-P$D1)
+    )
+    (net "unconnected-(U3-PadP$C1)"
+      (pins U3-P$C1)
+    )
+    (net "unconnected-(U3-PadP$A6)"
+      (pins U3-P$A6)
+    )
+    (net "unconnected-(U3-PadP$E9)"
+      (pins U3-P$E9)
+    )
+    (net "unconnected-(U3-PadP$F9)"
+      (pins U3-P$F9)
+    )
+    (net "unconnected-(U3-PadP$B1)"
+      (pins U3-P$B1)
+    )
+    (net "unconnected-(U3-PadP$F6)"
+      (pins U3-P$F6)
+    )
+    (net "unconnected-(U3-PadP$J8)"
+      (pins U3-P$J8)
+    )
+    (net "unconnected-(U3-PadP$J7)"
+      (pins U3-P$J7)
+    )
+    (net "unconnected-(U3-PadP$J6)"
+      (pins U3-P$J6)
+    )
+    (net "unconnected-(U3-PadP$D4)"
+      (pins U3-P$D4)
+    )
+    (net "unconnected-(U3-PadP$G4)"
+      (pins U3-P$G4)
+    )
+    (net "unconnected-(U3-PadP$E3)"
+      (pins U3-P$E3)
+    )
+    (net "unconnected-(U3-PadP$G5)"
+      (pins U3-P$G5)
+    )
+    (net "unconnected-(U3-PadP$F3)"
+      (pins U3-P$F3)
+    )
+    (net "unconnected-(U3-PadP$D3)"
+      (pins U3-P$D3)
+    )
+    (net "unconnected-(U3-PadP$C6)"
+      (pins U3-P$C6)
+    )
+    (net "unconnected-(U3-PadP$C5)"
+      (pins U3-P$C5)
+    )
+    (net GNSS_Tx
+      (pins TP5-1 U3-P$J5)
+    )
+    (net GNSS_Rx
+      (pins U3-P$J4 TP6-1)
+    )
+    (net "Net-(U3-PadP$G9)"
+      (pins U3-P$G9 U3-P$H9)
+    )
+    (net "Net-(R1-Pad1)"
+      (pins U3-P$C3 R1-1)
+    )
+    (net "Net-(D2-Pad2)"
+      (pins D2-2 TP2-1)
+    )
+    (class kicad_default +3V3 +5V GND GNSS_Rx GNSS_Tx "Net-(C5-Pad1)" "Net-(D1-Pad2)"
+      "Net-(D2-Pad2)" "Net-(J1-Pad1)" "Net-(R1-Pad1)" "Net-(TP1-Pad1)" "Net-(U3-PadP$G9)"
+      SCL SDA "unconnected-(U2-Pad1)" "unconnected-(U2-Pad5)" "unconnected-(U3-PadP$2E1)"
+      "unconnected-(U3-PadP$A2)" "unconnected-(U3-PadP$A6)" "unconnected-(U3-PadP$B1)"
+      "unconnected-(U3-PadP$C1)" "unconnected-(U3-PadP$C5)" "unconnected-(U3-PadP$C6)"
+      "unconnected-(U3-PadP$D1)" "unconnected-(U3-PadP$D3)" "unconnected-(U3-PadP$D4)"
+      "unconnected-(U3-PadP$E3)" "unconnected-(U3-PadP$E9)" "unconnected-(U3-PadP$F1)"
+      "unconnected-(U3-PadP$F3)" "unconnected-(U3-PadP$F4)" "unconnected-(U3-PadP$F6)"
+      "unconnected-(U3-PadP$F9)" "unconnected-(U3-PadP$G4)" "unconnected-(U3-PadP$G5)"
+      "unconnected-(U3-PadP$J6)" "unconnected-(U3-PadP$J7)" "unconnected-(U3-PadP$J8)"
+      (circuit
+        (use_via "Via[0-3]_500:300_um")
+      )
+      (rule
+        (width 125)
+        (clearance 125)
+      )
+    )
+  )
+  (wiring
+  )
+)
