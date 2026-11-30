@@ -1,0 +1,377 @@
+(pcb "a77113be14f27fa6.dsn"
+  (parser
+    (string_quote ")
+    (space_in_quoted_tokens on)
+    (host_cad "KiCad's Pcbnew")
+    (host_version "10.0.7+dfsg-1")
+  )
+  (resolution um 10)
+  (unit um)
+  (structure
+    (layer F.Cu
+      (type signal)
+      (property
+        (index 0)
+      )
+    )
+    (layer B.Cu
+      (type signal)
+      (property
+        (index 1)
+      )
+    )
+    (boundary
+      (path pcb 0  109220 -101600  83820 -101600  83820 -59055  76200 -59055
+            76200 -40640  109220 -40640  109220 -101600)
+    )
+    (plane GND (polygon F.Cu 0  76835 -41275  104140 -41275  104140 -48260  108585 -48260
+            108585 -97790  84455 -97790  84455 -58420  76835 -58420  76835 -41275))
+    (plane GND (polygon B.Cu 0  76835 -41275  104140 -41275  104140 -48260  108585 -48260
+            108585 -97790  84455 -97790  84455 -58420  76835 -58420  76835 -41275))
+    (keepout "" (polygon F.Cu 0  91440 -60960  91440 -40640  101600 -40640  101600 -60960
+            91440 -60960))
+    (keepout "" (polygon B.Cu 0  91440 -60960  91440 -40640  101600 -40640  101600 -60960
+            91440 -60960))
+    (via "Via[0-1]_889:381_um")
+    (rule
+      (width 254)
+      (clearance 254)
+      (clearance 63.5 (type smd_smd))
+    )
+  )
+  (placement
+    (component Connector_PinSocket_2.54mm:PinSocket_1x12_P2.54mm_Vertical
+      (place J1 106680 -71120 front 0 (PN Conn_01x12))
+    )
+    (component Connector_PinSocket_2.54mm:PinSocket_1x16_P2.54mm_Vertical
+      (place J2 86360 -60960 front 0 (PN Conn_01x16))
+    )
+    (component CFL_EE_BioSensor_Lib_FP:CONN_SLDR_BRDG_NO
+      (place J8 101600 -88900 front 180 (PN CONN_JUMPER_NO))
+      (place J3 101600 -78740 front 180 (PN CONN_JUMPER_NO))
+      (place J7 101600 -81280 front 180 (PN CONN_JUMPER_NO))
+      (place J9 101600 -93980 front 180 (PN CONN_JUMPER_NO))
+    )
+    (component CFL_EE_BioSensor_Lib_FP:CONN_PROBE_SPRING_01X01_C150H75
+      (place J5 90424 -72517 front 0 (PN SWDIO))
+      (place J6 90424 -69977 front 0 (PN SWCLK))
+    )
+    (component "CFL_EE_KiCad_Lib:SAMTEC_FTSH-105-01-F-DV-K-TR"
+      (place J4 83820 -45720 front 0 (PN Conn_ARM_JTAG_SWD_10))
+    )
+  )
+  (library
+    (image Connector_PinSocket_2.54mm:PinSocket_1x12_P2.54mm_Vertical
+      (outline (polygon signal 0  1745 -29695  -1795 -29695  -1795 1795  1745 1795))
+      (outline (path signal 120  -1330 -1270  -1330 -29270))
+      (outline (path signal 120  -1330 -1270  1330 -1270))
+      (outline (path signal 120  -1330 -29270  1330 -29270))
+      (outline (path signal 120  0 1330  1330 1330))
+      (outline (path signal 120  1330 1330  1330 0))
+      (outline (path signal 120  1330 -1270  1330 -29270))
+      (outline (path signal 100  -1270 1270  635 1270))
+      (outline (path signal 100  -1270 -29210  -1270 1270))
+      (outline (path signal 100  635 1270  1270 635))
+      (outline (path signal 100  1270 635  1270 -29210))
+      (outline (path signal 100  1270 -29210  -1270 -29210))
+      (pin Rect[A]Pad_1700.000000x1700.000000_um 1 0 0)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 2 0 -2540)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 3 0 -5080)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 4 0 -7620)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 5 0 -10160)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 6 0 -12700)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 7 0 -15240)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 8 0 -17780)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 9 0 -20320)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 10 0 -22860)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 11 0 -25400)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 12 0 -27940)
+    )
+    (image Connector_PinSocket_2.54mm:PinSocket_1x16_P2.54mm_Vertical
+      (outline (polygon signal 0  1745 -39895  -1795 -39895  -1795 1795  1745 1795))
+      (outline (path signal 120  -1330 -1270  -1330 -39430))
+      (outline (path signal 120  -1330 -1270  1330 -1270))
+      (outline (path signal 120  -1330 -39430  1330 -39430))
+      (outline (path signal 120  0 1330  1330 1330))
+      (outline (path signal 120  1330 1330  1330 0))
+      (outline (path signal 120  1330 -1270  1330 -39430))
+      (outline (path signal 100  -1270 1270  635 1270))
+      (outline (path signal 100  -1270 -39370  -1270 1270))
+      (outline (path signal 100  635 1270  1270 635))
+      (outline (path signal 100  1270 635  1270 -39370))
+      (outline (path signal 100  1270 -39370  -1270 -39370))
+      (pin Rect[A]Pad_1700.000000x1700.000000_um 1 0 0)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 2 0 -2540)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 3 0 -5080)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 4 0 -7620)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 5 0 -10160)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 6 0 -12700)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 7 0 -15240)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 8 0 -17780)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 9 0 -20320)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 10 0 -22860)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 11 0 -25400)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 12 0 -27940)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 13 0 -30480)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 14 0 -33020)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 15 0 -35560)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 16 0 -38100)
+    )
+    (image CFL_EE_BioSensor_Lib_FP:CONN_SLDR_BRDG_NO
+      (outline (path signal 50  -635 508  635 508))
+      (outline (path signal 50  -635 -508  635 -508))
+      (outline (polygon signal 0  -1118 0  -1122.78 -14.695  -1135.28 -23.776  -1150.72 -23.776
+            -1163.22 -14.695  -1168 0  -1154.64 118.604  -1115.22 231.26
+            -1051.72 332.32  -967.32 416.716  -866.26 480.216  -753.604 519.636
+            -635 533  -620.305 528.225  -611.224 515.725  -611.224 500.275
+            -620.305 487.775  -635 483  -698.588 483  -821.431 450.084  -931.569 386.496
+            -1021.5 296.569  -1085.08 186.431  -1118 63.588  -1118 0))
+      (outline (polygon signal 0  -635 -483  -620.305 -487.775  -611.224 -500.275  -611.224 -515.725
+            -620.305 -528.225  -635 -533  -753.604 -519.636  -866.26 -480.216
+            -967.32 -416.716  -1051.72 -332.32  -1115.22 -231.26  -1154.64 -118.604
+            -1168 0  -1163.22 14.695  -1150.72 23.776  -1135.28 23.776  -1122.78 14.695
+            -1118 0  -1118 -63.588  -1085.08 -186.431  -1021.5 -296.569
+            -931.569 -386.496  -821.431 -450.084  -698.588 -483  -635 -483))
+      (outline (polygon signal 0  635 483  620.305 487.775  611.224 500.275  611.224 515.725
+            620.305 528.225  635 533  753.604 519.636  866.26 480.216  967.32 416.716
+            1051.72 332.32  1115.22 231.26  1154.64 118.604  1168 0  1163.22 -14.695
+            1150.72 -23.776  1135.28 -23.776  1122.78 -14.695  1118 0  1118 63.588
+            1085.08 186.431  1021.5 296.569  931.569 386.496  821.431 450.084
+            698.588 483  635 483))
+      (outline (polygon signal 0  1118 0  1122.78 14.695  1135.28 23.776  1150.72 23.776
+            1163.22 14.695  1168 0  1154.64 -118.604  1115.22 -231.26  1051.72 -332.32
+            967.32 -416.716  866.26 -480.216  753.604 -519.636  635 -533
+            620.305 -528.225  611.224 -515.725  611.224 -500.275  620.305 -487.775
+            635 -483  698.588 -483  821.431 -450.084  931.569 -386.496  1021.5 -296.569
+            1085.08 -186.431  1118 -63.588  1118 0))
+      (pin Round[T]Pad_1000.000000_um 1 -635 0)
+      (pin Rect[T]Pad_500.000000x1000.000000_um 1@1 -381 0)
+      (pin Rect[T]Pad_500.000000x1000.000000_um 2 381 0)
+      (pin Round[T]Pad_1000.000000_um 2@1 635 0)
+    )
+    (image CFL_EE_BioSensor_Lib_FP:CONN_PROBE_SPRING_01X01_C150H75
+      (outline (polygon signal 0  220.456 1179.33  433.398 1118.74  631.59 1020.05  808.269 886.628
+            957.423 723.014  1073.97 534.775  1153.95 328.331  1194.65 110.644
+            1197.2 0  1194.65 -110.643  1153.95 -328.33  1073.97 -534.774
+            957.423 -723.013  808.269 -886.627  631.59 -1020.05  433.398 -1118.74
+            220.456 -1179.32  0 -1199.75  -220.457 -1179.32  -433.399 -1118.74
+            -631.591 -1020.05  -808.27 -886.627  -957.424 -723.013  -1073.98 -534.774
+            -1153.95 -328.33  -1194.64 -110.698  -1194.64 110.699  -1153.95 328.331
+            -1073.98 534.775  -957.424 723.014  -808.27 886.628  -631.591 1020.05
+            -433.399 1118.74  -220.457 1179.33  0 1199.75))
+      (pin Round[A]Pad_1500.000000_um 1 0 0)
+    )
+    (image "CFL_EE_KiCad_Lib:SAMTEC_FTSH-105-01-F-DV-K-TR"
+      (outline (polygon signal 0  4295 -3695  -4295 -3695  -4295 3695  4295 3695))
+      (outline (path signal 120  -1765 3235  -1765 3170))
+      (outline (path signal 120  -1765 3235  1765 3235))
+      (outline (path signal 120  -1765 -3170  -1765 -3235))
+      (outline (path signal 120  -1765 -3235  1765 -3235))
+      (outline (path signal 120  1765 3235  1765 3170))
+      (outline (path signal 120  1765 -3170  1765 -3235))
+      (outline (path signal 150  -4050 1250  -3550 1250  -3550 -1250  -4050 -1250  -4050 1250))
+      (outline (path signal 100  -2750 2740  -2750 2340))
+      (outline (path signal 100  -2750 2340  -1705 2340))
+      (outline (path signal 100  -2750 1470  -2750 1070))
+      (outline (path signal 100  -2750 1070  -1705 1070))
+      (outline (path signal 100  -2750 200  -2750 -200))
+      (outline (path signal 100  -2750 -200  -1705 -200))
+      (outline (path signal 100  -2750 -1070  -2750 -1470))
+      (outline (path signal 100  -2750 -1470  -1705 -1470))
+      (outline (path signal 100  -2750 -2340  -2750 -2740))
+      (outline (path signal 100  -2750 -2740  -1705 -2740))
+      (outline (path signal 100  -1705 2740  -2750 2740))
+      (outline (path signal 100  -1705 2740  -1270 3175))
+      (outline (path signal 100  -1705 1470  -2750 1470))
+      (outline (path signal 100  -1705 200  -2750 200))
+      (outline (path signal 100  -1705 -1070  -2750 -1070))
+      (outline (path signal 100  -1705 -2340  -2750 -2340))
+      (outline (path signal 100  -1705 -3175  -1705 2740))
+      (outline (path signal 100  -1270 3175  1705 3175))
+      (outline (path signal 100  1705 3175  1705 -3175))
+      (outline (path signal 100  1705 2740  2750 2740))
+      (outline (path signal 100  1705 1470  2750 1470))
+      (outline (path signal 100  1705 200  2750 200))
+      (outline (path signal 100  1705 -1070  2750 -1070))
+      (outline (path signal 100  1705 -2340  2750 -2340))
+      (outline (path signal 100  1705 -3175  -1705 -3175))
+      (outline (path signal 100  2750 2740  2750 2340))
+      (outline (path signal 100  2750 2340  1705 2340))
+      (outline (path signal 100  2750 1470  2750 1070))
+      (outline (path signal 100  2750 1070  1705 1070))
+      (outline (path signal 100  2750 200  2750 -200))
+      (outline (path signal 100  2750 -200  1705 -200))
+      (outline (path signal 100  2750 -1070  2750 -1470))
+      (outline (path signal 100  2750 -1470  1705 -1470))
+      (outline (path signal 100  2750 -2340  2750 -2740))
+      (outline (path signal 100  2750 -2740  1705 -2740))
+      (outline (path signal 100  -1270 1270  -1705 1270  -1705 -1270  -1270 -1270  -1270 1270))
+      (pin Rect[T]Pad_2400.000000x740.000000_um 1 -1950 2540)
+      (pin Rect[T]Pad_2400.000000x740.000000_um 2 1950 2540)
+      (pin Rect[T]Pad_2400.000000x740.000000_um 3 -1950 1270)
+      (pin Rect[T]Pad_2400.000000x740.000000_um 4 1950 1270)
+      (pin Rect[T]Pad_2400.000000x740.000000_um 5 -1950 0)
+      (pin Rect[T]Pad_2400.000000x740.000000_um 6 1950 0)
+      (pin Rect[T]Pad_2400.000000x740.000000_um 7 -1950 -1270)
+      (pin Rect[T]Pad_2400.000000x740.000000_um 8 1950 -1270)
+      (pin Rect[T]Pad_2400.000000x740.000000_um 9 -1950 -2540)
+      (pin Rect[T]Pad_2400.000000x740.000000_um 10 1950 -2540)
+    )
+    (padstack Round[T]Pad_1000.000000_um
+      (shape (circle F.Cu 1000))
+      (attach off)
+    )
+    (padstack Round[A]Pad_1500.000000_um
+      (shape (circle F.Cu 1500))
+      (shape (circle B.Cu 1500))
+      (attach off)
+    )
+    (padstack Oval[A]Pad_1700.000000x1700.000000_um
+      (shape (path F.Cu 1700  0 0  0 0))
+      (shape (path B.Cu 1700  0 0  0 0))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_2400.000000x740.000000_um
+      (shape (rect F.Cu -1200 -370 1200 370))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_500.000000x1000.000000_um
+      (shape (rect F.Cu -250 -500 250 500))
+      (attach off)
+    )
+    (padstack Rect[A]Pad_1700.000000x1700.000000_um
+      (shape (rect F.Cu -850 -850 850 850))
+      (shape (rect B.Cu -850 -850 850 850))
+      (attach off)
+    )
+    (padstack "Via[0-1]_889:381_um"
+      (shape (circle F.Cu 889))
+      (shape (circle B.Cu 889))
+      (attach off)
+    )
+  )
+  (network
+    (net "unconnected-(J1-Pin_1-Pad1)"
+      (pins J1-1)
+    )
+    (net "unconnected-(J1-Pin_3-Pad3)"
+      (pins J1-3)
+    )
+    (net /GPIO13
+      (pins J1-4 J3-1 J3-1@1)
+    )
+    (net /GPIO12
+      (pins J1-5 J7-1 J7-1@1)
+    )
+    (net "unconnected-(J1-Pin_6-Pad6)"
+      (pins J1-6)
+    )
+    (net "unconnected-(J1-Pin_7-Pad7)"
+      (pins J1-7)
+    )
+    (net /GPIO15
+      (pins J1-8 J8-1 J8-1@1)
+    )
+    (net "unconnected-(J1-Pin_9-Pad9)"
+      (pins J1-9)
+    )
+    (net /GPIO14
+      (pins J1-10 J9-1 J9-1@1)
+    )
+    (net "unconnected-(J1-Pin_11-Pad11)"
+      (pins J1-11)
+    )
+    (net "unconnected-(J1-Pin_12-Pad12)"
+      (pins J1-12)
+    )
+    (net "unconnected-(J2-Pin_1-Pad1)"
+      (pins J2-1)
+    )
+    (net VCC
+      (pins J2-2 J4-1)
+    )
+    (net "unconnected-(J2-Pin_3-Pad3)"
+      (pins J2-3)
+    )
+    (net GND
+      (pins J2-4 J4-3 J4-5 J4-9)
+    )
+    (net "unconnected-(J2-Pin_5-Pad5)"
+      (pins J2-5)
+    )
+    (net "unconnected-(J2-Pin_6-Pad6)"
+      (pins J2-6)
+    )
+    (net "unconnected-(J2-Pin_7-Pad7)"
+      (pins J2-7)
+    )
+    (net "unconnected-(J2-Pin_8-Pad8)"
+      (pins J2-8)
+    )
+    (net "unconnected-(J2-Pin_9-Pad9)"
+      (pins J2-9)
+    )
+    (net "unconnected-(J2-Pin_10-Pad10)"
+      (pins J2-10)
+    )
+    (net "unconnected-(J2-Pin_11-Pad11)"
+      (pins J2-11)
+    )
+    (net "unconnected-(J2-Pin_12-Pad12)"
+      (pins J2-12)
+    )
+    (net "unconnected-(J2-Pin_13-Pad13)"
+      (pins J2-13)
+    )
+    (net "unconnected-(J2-Pin_14-Pad14)"
+      (pins J2-14)
+    )
+    (net "unconnected-(J2-Pin_15-Pad15)"
+      (pins J2-15)
+    )
+    (net "unconnected-(J2-Pin_16-Pad16)"
+      (pins J2-16)
+    )
+    (net /SWDIO
+      (pins J5-1 J4-2 J9-2 J9-2@1)
+    )
+    (net /SWCLK
+      (pins J3-2 J3-2@1 J4-4 J6-1)
+    )
+    (net "unconnected-(J1-Pin_2-Pad2)"
+      (pins J1-2)
+    )
+    (net "unconnected-(J4-KEY-Pad7)"
+      (pins J4-7)
+    )
+    (net /TDO
+      (pins J8-2 J8-2@1 J4-6)
+    )
+    (net "unconnected-(J4-~{RESET}-Pad10)"
+      (pins J4-10)
+    )
+    (net /TDI
+      (pins J4-8 J7-2 J7-2@1)
+    )
+    (class kicad_default /GPIO12 /GPIO13 /GPIO14 /GPIO15 /SWCLK /SWDIO /TDI
+      /TDO GND VCC "unconnected-(J1-Pin_1-Pad1)" "unconnected-(J1-Pin_11-Pad11)"
+      "unconnected-(J1-Pin_12-Pad12)" "unconnected-(J1-Pin_2-Pad2)" "unconnected-(J1-Pin_3-Pad3)"
+      "unconnected-(J1-Pin_6-Pad6)" "unconnected-(J1-Pin_7-Pad7)" "unconnected-(J1-Pin_9-Pad9)"
+      "unconnected-(J2-Pin_1-Pad1)" "unconnected-(J2-Pin_10-Pad10)" "unconnected-(J2-Pin_11-Pad11)"
+      "unconnected-(J2-Pin_12-Pad12)" "unconnected-(J2-Pin_13-Pad13)" "unconnected-(J2-Pin_14-Pad14)"
+      "unconnected-(J2-Pin_15-Pad15)" "unconnected-(J2-Pin_16-Pad16)" "unconnected-(J2-Pin_3-Pad3)"
+      "unconnected-(J2-Pin_5-Pad5)" "unconnected-(J2-Pin_6-Pad6)" "unconnected-(J2-Pin_7-Pad7)"
+      "unconnected-(J2-Pin_8-Pad8)" "unconnected-(J2-Pin_9-Pad9)" "unconnected-(J4-KEY-Pad7)"
+      "unconnected-(J4-~{RESET}-Pad10)"
+      (circuit
+        (use_via "Via[0-1]_889:381_um")
+      )
+      (rule
+        (width 254)
+        (clearance 254)
+      )
+    )
+  )
+  (wiring
+  )
+)
