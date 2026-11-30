@@ -1,0 +1,300 @@
+(pcb "f358f92bd34f8cc5.dsn"
+  (parser
+    (string_quote ")
+    (space_in_quoted_tokens on)
+    (host_cad "KiCad's Pcbnew")
+    (host_version "10.0.7+dfsg-1")
+  )
+  (resolution um 10)
+  (unit um)
+  (structure
+    (layer F.Cu
+      (type signal)
+      (property
+        (index 0)
+      )
+    )
+    (layer B.Cu
+      (type signal)
+      (property
+        (index 1)
+      )
+    )
+    (boundary
+      (path pcb 0  100548 -92517.5  101092 -92577.4  101631 -92677  102161 -92815.6
+            102680 -92992.5  103184 -93206.9  103672 -93457.4  104140 -93742.9
+            104585 -94061.8  105007 -94412.3  105401 -94792.7  105767 -95200.9
+            106102 -95634.6  106404 -96091.6  106672 -96569.5  106905 -97065.7
+            107101 -97577.6  107259 -98102.4  107378 -98637.3  107457 -99179.4
+            107497 -99726  107500 -100000  107497 -100274  107457 -100821
+            107378 -101363  107259 -101898  107101 -102422  106905 -102934
+            106672 -103430  106404 -103908  106102 -104365  105767 -104799
+            105401 -105207  105007 -105588  104585 -105938  104140 -106257
+            103672 -106543  103184 -106793  102680 -107007  102161 -107184
+            101631 -107323  101092 -107423  100548 -107482  100000 -107503
+            99452.4 -107482  98907.6 -107423  98368.7 -107323  97838.5 -107184
+            97319.9 -107007  96815.5 -106793  96328.1 -106543  95860.4 -106257
+            95414.7 -105938  94993.4 -105588  94598.9 -105207  94233.2 -104799
+            93898.3 -104365  93595.9 -103908  93327.7 -103430  93095.1 -102934
+            92899.3 -102422  92741.4 -101898  92622.3 -101363  92542.5 -100821
+            92502.5 -100274  92502.5 -99726  92542.5 -99179.4  92622.3 -98637.3
+            92741.4 -98102.4  92899.3 -97577.6  93095.1 -97065.7  93327.7 -96569.5
+            93595.9 -96091.6  93898.3 -95634.6  94233.2 -95200.9  94598.9 -94792.7
+            94993.4 -94412.3  95414.7 -94061.8  95860.4 -93742.9  96328.1 -93457.4
+            96815.5 -93206.9  97319.9 -92992.5  97838.5 -92815.6  98368.7 -92677
+            98907.6 -92577.4  99452.4 -92517.5  100000 -92497.5  100548 -92517.5)
+    )
+    (via "Via[0-1]_800:400_um")
+    (rule
+      (width 150)
+      (clearance 150)
+      (clearance 37.5 (type smd_smd))
+    )
+  )
+  (placement
+    (component Capacitor_SMD:C_0603_1608Metric
+      (place C1 98000 -95000 front 0 (PN 1u))
+    )
+    (component "Package_DFN_QFN:DFN-10-1EP_3x3mm_P0.5mm_EP1.75x2.7mm"
+      (place U1 100000 -105000 front 0 (PN "ATtiny13-20MM"))
+    )
+    (component "Diode_SMD:D_SOD-323"
+      (place D1 102000 -94750 front 0 (PN 1PS76SB10))
+    )
+    (component TestPoint:TestPoint_Pad_D1.0mm
+      (place TDq1 171630 -74820 front 0 (PN TestPoint))
+      (place TGND1 127000 -97000 front 0 (PN TestPoint))
+    )
+    (component Button_Switch_SMD:SW_DIP_SPSTx03_Slide_KingTek_DSHP03TS_W7.62mm_P1.27mm
+      (place SW1 100000 -100000 front 0 (PN SW_DIP_x03))
+    )
+    (component Resistor_SMD:R_0402_1005Metric
+      (place R1 96790 -103700 front 0 (PN 10k))
+    )
+  )
+  (library
+    (image Capacitor_SMD:C_0603_1608Metric
+      (outline (polygon signal 0  1475 -725  -1475 -725  -1475 725  1475 725))
+      (outline (path signal 120  -140.58 510  140.58 510))
+      (outline (path signal 120  -140.58 -510  140.58 -510))
+      (outline (path signal 100  800 400  800 -400))
+      (outline (path signal 100  -800 400  800 400))
+      (outline (path signal 100  800 -400  -800 -400))
+      (outline (path signal 100  -800 -400  -800 400))
+      (pin RoundRect[T]Pad_900.000000x950.000000_225.856000_um_0.000000_0 1 -775 0)
+      (pin RoundRect[T]Pad_900.000000x950.000000_225.856000_um_0.000000_0 2 775 0)
+    )
+    (image "Package_DFN_QFN:DFN-10-1EP_3x3mm_P0.5mm_EP1.75x2.7mm"
+      (outline (polygon signal 0  2125 -1745  -2125 -1745  -2125 1745  2125 1745))
+      (outline (path signal 120  0 1620  1500 1620))
+      (outline (path signal 120  -1500 -1620  1500 -1620))
+      (outline (path signal 100  1500 -1500  -1500 -1500))
+      (outline (path signal 100  -1500 500  -500 1500))
+      (outline (path signal 100  1500 1500  1500 -1500))
+      (outline (path signal 100  -1500 -1500  -1500 500))
+      (outline (path signal 100  -500 1500  1500 1500))
+      (pin Rect[T]Pad_850.000000x300.000000_um 1 -1450 1000)
+      (pin Rect[T]Pad_850.000000x300.000000_um 2 -1450 500)
+      (pin Rect[T]Pad_850.000000x300.000000_um 3 -1450 0)
+      (pin Rect[T]Pad_850.000000x300.000000_um 4 -1450 -500)
+      (pin Rect[T]Pad_850.000000x300.000000_um 5 -1450 -1000)
+      (pin Rect[T]Pad_850.000000x300.000000_um 6 1450 -1000)
+      (pin Rect[T]Pad_850.000000x300.000000_um 7 1450 -500)
+      (pin Rect[T]Pad_850.000000x300.000000_um 8 1450 0)
+      (pin Rect[T]Pad_850.000000x300.000000_um 9 1450 500)
+      (pin Rect[T]Pad_850.000000x300.000000_um 10 1450 1000)
+      (pin Rect[T]Pad_1750.000000x2700.000000_um 11 0 0)
+    )
+    (image "Diode_SMD:D_SOD-323"
+      (outline (polygon signal 0  1595 -945  -1595 -945  -1595 945  1595 945))
+      (outline (path signal 120  -1500 850  1050 850))
+      (outline (path signal 120  -1500 850  -1500 -850))
+      (outline (path signal 120  -1500 -850  1050 -850))
+      (outline (path signal 100  900 -700  -900 -700))
+      (outline (path signal 100  -300 350  -300 -350))
+      (outline (path signal 100  200 -350  -300 0))
+      (outline (path signal 100  -300 0  -500 0))
+      (outline (path signal 100  -900 -700  -900 700))
+      (outline (path signal 100  900 700  900 -700))
+      (outline (path signal 100  200 0  450 0))
+      (outline (path signal 100  -900 700  900 700))
+      (outline (path signal 100  200 350  200 -350))
+      (outline (path signal 100  -300 0  200 350))
+      (pin Rect[T]Pad_600.000000x450.000000_um 1 -1050 0)
+      (pin Rect[T]Pad_600.000000x450.000000_um 2 1050 0)
+    )
+    (image TestPoint:TestPoint_Pad_D1.0mm
+      (outline (polygon signal 0  250.035 965.709  439.318 895.607  610.606 788.842  756.902 649.778
+            872.205 484.116  951.804 298.631  992.448 100.855  994.998 0
+            992.448 -100.854  951.804 -298.63  872.205 -484.115  756.902 -649.777
+            610.606 -788.841  439.318 -895.606  250.035 -965.708  50.529 -996.272
+            -151.062 -986.048  -346.454 -935.458  -527.668 -846.567  -687.281 -723.018
+            -818.755 -569.87  -916.709 -393.39  -977.134 -200.803  -997.553 0
+            -977.134 200.804  -916.709 393.391  -818.755 569.871  -687.281 723.019
+            -527.668 846.568  -346.454 935.459  -151.062 986.049  50.529 996.273))
+      (outline (path signal 120  700 0  681.131 -161.431  625.543 -314.159  536.231 -449.951
+            418.011 -561.486  277.256 -642.751  121.554 -689.365  -40.701 -698.816
+            -200.762 -670.593  -350 -606.218  -480.369 -509.162  -584.841 -384.656
+            -657.785 -239.414  -695.267 -81.265  -695.267 81.265  -657.785 239.414
+            -584.841 384.656  -480.369 509.162  -350 606.218  -200.762 670.593
+            -40.701 698.816  121.554 689.365  277.256 642.751  418.011 561.486
+            536.231 449.951  625.543 314.159  681.131 161.431  700 0))
+      (pin Round[T]Pad_1000.000000_um 1 0 0)
+    )
+    (image Button_Switch_SMD:SW_DIP_SPSTx03_Slide_KingTek_DSHP03TS_W7.62mm_P1.27mm
+      (outline (polygon signal 0  4695 -3045  -4695 -3045  -4695 3045  4695 3045))
+      (outline (path signal 120  -2760 2766  -2760 1950))
+      (outline (path signal 120  -2760 -1330  -2760 -2765))
+      (outline (path signal 120  -2760 2766  2760 2766))
+      (outline (path signal 120  -2760 -2765  2760 -2765))
+      (outline (path signal 120  -4446 1950  -2760 1950))
+      (outline (path signal 120  2760 2766  2760 1331))
+      (outline (path signal 120  2760 -1330  2760 -2765))
+      (outline (path signal 100  -1000 1670  -1000 870))
+      (outline (path signal 100  -1000 -200  -333.333 -200))
+      (outline (path signal 100  1000 -400  1000 400))
+      (outline (path signal 100  -1000 970  -333.333 970))
+      (outline (path signal 100  1000 1670  -1000 1670))
+      (outline (path signal 100  -1000 1170  -333.333 1170))
+      (outline (path signal 100  -1000 400  -1000 -400))
+      (outline (path signal 100  1000 870  1000 1670))
+      (outline (path signal 100  -1000 1370  -333.333 1370))
+      (outline (path signal 100  -1000 1470  -333.333 1470))
+      (outline (path signal 100  -2700 -2705  -2700 1705))
+      (outline (path signal 100  2700 -2705  -2700 -2705))
+      (outline (path signal 100  -1000 1270  -333.333 1270))
+      (outline (path signal 100  -1000 -1370  -333.333 -1370))
+      (outline (path signal 100  -1000 300  -333.333 300))
+      (outline (path signal 100  -333.333 1670  -333.333 870))
+      (outline (path signal 100  -1000 -1270  -333.333 -1270))
+      (outline (path signal 100  1000 -870  -1000 -870))
+      (outline (path signal 100  -1700 2705  2700 2705))
+      (outline (path signal 100  -1000 -1070  -333.333 -1070))
+      (outline (path signal 100  -1000 -1470  -333.333 -1470))
+      (outline (path signal 100  -1000 -100  -333.333 -100))
+      (outline (path signal 100  -1000 0  -333.333 0))
+      (outline (path signal 100  -1000 1570  -333.333 1570))
+      (outline (path signal 100  -1000 -400  1000 -400))
+      (outline (path signal 100  -333.333 400  -333.333 -400))
+      (outline (path signal 100  -1000 -1670  1000 -1670))
+      (outline (path signal 100  2700 2705  2700 -2705))
+      (outline (path signal 100  -1000 -1570  -333.333 -1570))
+      (outline (path signal 100  -1000 100  -333.333 100))
+      (outline (path signal 100  -1000 200  -333.333 200))
+      (outline (path signal 100  1000 -1670  1000 -870))
+      (outline (path signal 100  1000 400  -1000 400))
+      (outline (path signal 100  -1000 -300  -333.333 -300))
+      (outline (path signal 100  -1000 -1170  -333.333 -1170))
+      (outline (path signal 100  -333.333 -870  -333.333 -1670))
+      (outline (path signal 100  -1000 1070  -333.333 1070))
+      (outline (path signal 100  -1000 -970  -333.333 -970))
+      (outline (path signal 100  -2700 1705  -1700 2705))
+      (outline (path signal 100  -1000 -870  -1000 -1670))
+      (outline (path signal 100  -1000 870  1000 870))
+      (pin Rect[T]Pad_1270.000000x760.000000_um 1 -3810 1270)
+      (pin Rect[T]Pad_1270.000000x760.000000_um 2 -3810 0)
+      (pin Rect[T]Pad_1270.000000x760.000000_um 3 -3810 -1270)
+      (pin Rect[T]Pad_1270.000000x760.000000_um 4 3810 -1270)
+      (pin Rect[T]Pad_1270.000000x760.000000_um 5 3810 0)
+      (pin Rect[T]Pad_1270.000000x760.000000_um 6 3810 1270)
+    )
+    (image Resistor_SMD:R_0402_1005Metric
+      (outline (polygon signal 0  925 -465  -925 -465  -925 465  925 465))
+      (outline (path signal 120  -153.641 -380  153.641 -380))
+      (outline (path signal 120  -153.641 380  153.641 380))
+      (outline (path signal 100  -525 270  525 270))
+      (outline (path signal 100  525 -270  -525 -270))
+      (outline (path signal 100  -525 -270  -525 270))
+      (outline (path signal 100  525 270  525 -270))
+      (pin RoundRect[T]Pad_540.000000x640.000000_135.514000_um_0.000000_0 1 -510 0)
+      (pin RoundRect[T]Pad_540.000000x640.000000_135.514000_um_0.000000_0 2 510 0)
+    )
+    (padstack Round[T]Pad_1000.000000_um
+      (shape (circle F.Cu 1000))
+      (attach off)
+    )
+    (padstack RoundRect[T]Pad_540.000000x640.000000_135.514000_um_0.000000_0
+      (shape (polygon F.Cu 0  -270.514 185  -260.199 236.859  -230.823 280.823  -186.859 310.199
+            -135 320.514  135 320.514  186.859 310.199  230.823 280.823
+            260.199 236.859  270.514 185  270.514 -185  260.199 -236.859
+            230.823 -280.823  186.859 -310.199  135 -320.514  -135 -320.514
+            -186.859 -310.199  -230.823 -280.823  -260.199 -236.859  -270.514 -185
+            -270.514 185))
+      (attach off)
+    )
+    (padstack RoundRect[T]Pad_900.000000x950.000000_225.856000_um_0.000000_0
+      (shape (polygon F.Cu 0  -450.856 250  -433.664 336.431  -384.704 409.704  -311.431 458.664
+            -225 475.856  225 475.856  311.431 458.664  384.704 409.704
+            433.664 336.431  450.856 250  450.856 -250  433.664 -336.431
+            384.704 -409.704  311.431 -458.664  225 -475.856  -225 -475.856
+            -311.431 -458.664  -384.704 -409.704  -433.664 -336.431  -450.856 -250
+            -450.856 250))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_600.000000x450.000000_um
+      (shape (rect F.Cu -300 -225 300 225))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_850.000000x300.000000_um
+      (shape (rect F.Cu -425 -150 425 150))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_1270.000000x760.000000_um
+      (shape (rect F.Cu -635 -380 635 380))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_1750.000000x2700.000000_um
+      (shape (rect F.Cu -875 -1350 875 1350))
+      (attach off)
+    )
+    (padstack "Via[0-1]_800:400_um"
+      (shape (circle F.Cu 800))
+      (shape (circle B.Cu 800))
+      (attach off)
+    )
+  )
+  (network
+    (net VCC
+      (pins C1-1 U1-10 D1-1 R1-1)
+    )
+    (net GND
+      (pins C1-2 U1-5 U1-11 SW1-4 SW1-5 SW1-6 TGND1-1)
+    )
+    (net /Dq
+      (pins U1-6 D1-2 TDq1-1)
+    )
+    (net /RST
+      (pins U1-1 R1-2)
+    )
+    (net /PB2
+      (pins U1-9 SW1-1)
+    )
+    (net /PB3
+      (pins U1-2 SW1-2)
+    )
+    (net /PB4
+      (pins U1-4 SW1-3)
+    )
+    (net "unconnected-(U1-Pad3)"
+      (pins U1-3)
+    )
+    (net "unconnected-(U1-Pad7)"
+      (pins U1-7)
+    )
+    (net "unconnected-(U1-Pad8)"
+      (pins U1-8)
+    )
+    (class kicad_default /Dq /PB2 /PB3 /PB4 /RST GND VCC "unconnected-(U1-Pad3)"
+      "unconnected-(U1-Pad7)" "unconnected-(U1-Pad8)"
+      (circuit
+        (use_via "Via[0-1]_800:400_um")
+      )
+      (rule
+        (width 150)
+        (clearance 150)
+      )
+    )
+  )
+  (wiring
+  )
+)
