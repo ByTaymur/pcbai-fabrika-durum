@@ -2,78 +2,102 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>PcbAi veri fabrikası</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PcbAi Fabrika</title>
 <style>
-:root{--bg:#0f1216;--kart:#171b21;--cizgi:#262c35;--yazi:#dfe3e8;--soluk:#7a8290;--yesil:#4cd97b;--sari:#f5c542;--kirmizi:#ff6b6b;--mavi:#5ec8f2}
-@media (prefers-color-scheme: light){:root{--bg:#f5f6f8;--kart:#fff;--cizgi:#e1e4e8;--yazi:#1d2127;--soluk:#68707c;--yesil:#1f9d55;--sari:#b7791f;--kirmizi:#d64545;--mavi:#1f78b4}}
-*{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--yazi);font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
-main{max-width:960px;margin:0 auto;padding:20px 16px 40px}
-h1{font-size:20px;margin:0 0 4px}
-.alt{color:var(--soluk);font-size:12px}
-.izgara{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin:16px 0}
-.kart{background:var(--kart);border:1px solid var(--cizgi);border-radius:10px;padding:12px 14px}
-.kart h2{font-size:12px;font-weight:600;color:var(--soluk);margin:0 0 6px;text-transform:uppercase;letter-spacing:.04em}
-.buyuk{font-size:24px;font-weight:650;font-variant-numeric:tabular-nums}
-table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
-td,th{padding:8px 6px;border-bottom:1px solid var(--cizgi);text-align:left;vertical-align:top}
-th{font-size:12px;color:var(--soluk);font-weight:600}
-.bar{height:6px;background:var(--cizgi);border-radius:3px;overflow:hidden;margin-top:4px;min-width:80px}
-.bar i{display:block;height:100%;background:var(--yesil)}
-.etiket{font-size:12px;padding:1px 7px;border-radius:9px;border:1px solid currentColor;white-space:nowrap}
-.y{color:var(--yesil)}.s{color:var(--sari)}.k{color:var(--kirmizi)}.m{color:var(--mavi)}.so{color:var(--soluk)}
-.neden{color:var(--soluk);font-size:12px}
-.tablo{overflow-x:auto}
+  :root{--bg:#0f1115;--kart:#181b22;--yazi:#e8eaf0;--soluk:#8b91a1;--yesil:#3ecf8e;--sari:#f5b942;--kirmizi:#f0585b;--cizgi:#262a33}
+  @media (prefers-color-scheme: light){:root{--bg:#f4f5f7;--kart:#fff;--yazi:#1a1d24;--soluk:#6b7180;--cizgi:#e3e5ea}}
+  *{box-sizing:border-box} body{margin:0;background:var(--bg);color:var(--yazi);font:16px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif}
+  main{max-width:760px;margin:0 auto;padding:20px 16px 40px}
+  h1{font-size:18px;margin:0 0 4px;color:var(--soluk);font-weight:600}
+  .kart{background:var(--kart);border:1px solid var(--cizgi);border-radius:14px;padding:18px 20px;margin:14px 0}
+  .durum{display:flex;gap:14px;align-items:center;font-size:22px;font-weight:700}
+  .isik{width:18px;height:18px;border-radius:50%;flex:none}
+  .y{color:var(--yesil)} .s{color:var(--sari)} .k{color:var(--kirmizi)}
+  .isik.y{background:var(--yesil)} .isik.s{background:var(--sari)} .isik.k{background:var(--kirmizi)}
+  .alt{color:var(--soluk);font-size:14px}
+  .etiket{color:var(--soluk);font-size:13px;text-transform:uppercase;letter-spacing:.04em;margin-bottom:6px}
+  .dev{font-size:40px;font-weight:800;line-height:1.1}
+  .bar{height:12px;background:var(--cizgi);border-radius:6px;overflow:hidden;margin:12px 0}
+  .bar i{display:block;height:100%;background:var(--yesil)}
+  .izgara{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+  .izgara .kart{margin:0}
+  .orta{font-size:26px;font-weight:700}
+  details summary{cursor:pointer;color:var(--soluk)}
+  table{width:100%;border-collapse:collapse;font-size:14px;margin-top:10px}
+  td{padding:7px 4px;border-top:1px solid var(--cizgi)} td:last-child{text-align:right}
 </style>
 </head>
 <body>
 <main>
 <h1>PcbAi veri fabrikası</h1>
 <div class="alt" id="zaman">yükleniyor…</div>
-<div class="izgara" id="ozet"></div>
-<div class="kart tablo"><h2>Aşamalar</h2><table id="asamalar"></table></div>
+
+<div class="kart"><div class="durum"><span class="isik" id="isik"></span><span id="baslik">…</span></div><div class="alt" id="aciklama" style="margin-top:6px"></div></div>
+
+<div class="kart" id="egitim"></div>
+
 <div class="izgara" id="donanim"></div>
-<p class="alt">Sayfa 60 sn'de bir yenilenir; makine özeti 2 dk'da bir gönderir. Yalnız sayılar ve durum yayınlanır.</p>
+
+<div class="kart"><details><summary>Veri aşamaları (ayrıntı)</summary><table id="asamalar"></table></details></div>
+
+<p class="alt">Sayfa her dakika kendini yeniler. Makine her 2 dakikada bir özet gönderir.</p>
 </main>
 <script>
 const URL_ = "https://raw.githubusercontent.com/ByTaymur/pcbai-fabrika-durum/durum/status.json";
 const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const isi = (t, a, b) => t == null ? "so" : t >= b ? "k" : t >= a ? "s" : "y";
-function durumRenk(d){ if(/HATA/.test(d)) return "k"; if(/bitti|çalışıyor|başlatıldı|güncel/.test(d)) return "y"; return "s"; }
+const $ = id => document.getElementById(id);
+const sureYazi = hms => { const [h,m] = String(hms).split(":").map(Number); return hms && hms.split(":").length===3 ? `${h} sa ${m} dk` : esc(hms); };
+const renk = (t,a,b) => t==null ? "" : t>=b ? "k" : t>=a ? "s" : "y";
+
 async function yukle(){
   try{
     const r = await fetch(URL_ + "?t=" + Date.now(), {cache:"no-store"});
-    if(!r.ok) throw new Error(r.status);
+    if(!r.ok) throw new Error("HTTP " + r.status);
     const d = await r.json();
     const yas = Math.round((Date.now() - new Date(d.zaman)) / 60000);
-    document.getElementById("zaman").innerHTML = `son güncelleme: ${new Date(d.zaman).toLocaleString("tr-TR")} <span class="${yas > 6 ? "k" : "so"}">(${yas} dk önce${yas > 6 ? " — makine özet göndermiyor" : ""})</span>`;
-    const toplam = Object.values(d.hazir || {}).reduce((a, b) => a + b, 0);
-    document.getElementById("ozet").innerHTML =
-      `<div class="kart"><h2>Hazır örnek (toplanan)</h2><div class="buyuk">${toplam.toLocaleString("tr-TR")}</div><div class="neden">${Object.entries(d.hazir||{}).map(([k,v])=>`${esc(k)} ${v}`).join(" · ")}</div></div>` +
-      `<div class="kart"><h2>Üretilen (tüm aşamalar)</h2><div class="buyuk">${d.asamalar.reduce((a,s)=>a+s.ornek,0).toLocaleString("tr-TR")}</div></div>` +
-      `<div class="kart"><h2>Zincir son tur</h2><div class="buyuk" style="font-size:18px">${esc((d.zincir.son_tur||"").slice(11))}</div><div class="neden">10 dk'da bir otomatik</div></div>`;
+    $("zaman").textContent = `son bilgi: ${new Date(d.zaman).toLocaleTimeString("tr-TR",{hour:"2-digit",minute:"2-digit"})} (${yas} dk önce)`;
+
+    const e = d.egitim || {}, g = (d.donanim||{}).gpu || {};
+    // Genel durum: tek cümle
+    let seviye = "y", baslik = "Her şey yolunda", aciklama = "Eğitim çalışıyor, sorun yok.";
+    if(yas > 10){ seviye="k"; baslik="Makineden haber yok"; aciklama=`${yas} dakikadır özet gelmiyor. Bilgisayar kapanmış ya da internet kesilmiş olabilir.`; }
+    else if(e.durum==="hata"){ seviye="k"; baslik="Eğitim hata verdi"; aciklama="Eğitim durdu, bakılması gerekiyor."; }
+    else if(e.durum==="tamam"){ baslik="Eğitim bitti ✓"; aciklama="Model hazır."; }
+    else if(e.guncel_dk > 15){ seviye="k"; baslik="Eğitim takılmış olabilir"; aciklama=`Eğitim ${e.guncel_dk} dakikadır ilerlemiyor.`; }
+    else if(g.junction_c >= 105){ seviye="s"; baslik="Ekran kartı çok sıcak"; aciklama=`Junction ${Math.round(g.junction_c)}°C. Eğitim sürüyor ama izlenmeli.`; }
+    $("isik").className = "isik " + seviye; $("baslik").className = seviye; $("baslik").textContent = baslik; $("aciklama").textContent = aciklama;
+
+    // Eğitim
+    if(e.toplam){
+      const y = (100*e.adim/e.toplam);
+      const [h,m] = String(e.kalan||"0:0").split(":").map(Number);
+      const bitis = new Date(Date.now() + ((h||0)*60 + (m||0))*60000);
+      const gun = bitis.toDateString()===new Date().toDateString() ? "bugün" : "yarın";
+      $("egitim").innerHTML = `<div class="etiket">Model eğitimi</div>
+        <div class="dev">%${y.toFixed(0)}</div>
+        <div class="bar"><i style="width:${y}%"></i></div>
+        <div>Tahmini bitiş: <b>${e.durum==="tamam" ? "bitti" : `${gun} ${bitis.toLocaleTimeString("tr-TR",{hour:"2-digit",minute:"2-digit"})}`}</b> <span class="alt">(kalan ${sureYazi(e.kalan)})</span></div>
+        <div class="alt" style="margin-top:6px">${e.adim} / ${e.toplam} adım · adım başı ${Math.round(e.sn_adim)} sn · hata payı (loss) ${e.loss_ort20} — düşük olması iyi</div>`;
+    } else $("egitim").innerHTML = `<div class="etiket">Model eğitimi</div><div class="alt">Şu an eğitim yok.</div>`;
+
+    // Donanım
+    const c = (d.donanim||{}).cpu || {}, m = (d.donanim||{}).ram || {};
+    $("donanim").innerHTML =
+      `<div class="kart"><div class="etiket">Ekran kartı sıcaklığı</div><div class="orta ${renk(g.junction_c,95,105)}">${Math.round(g.junction_c)}°C</div><div class="alt">%${g.kullanim} çalışıyor · ${g.guc_w} W</div></div>` +
+      `<div class="kart"><div class="etiket">Ekran kartı belleği</div><div class="orta">${g.vram_gb} / ${g.vram_toplam_gb} GB</div><div class="alt">eğitim kullanıyor</div></div>` +
+      `<div class="kart"><div class="etiket">İşlemci</div><div class="orta ${renk(c.sicaklik_c,80,90)}">${Math.round(c.sicaklik_c)}°C</div><div class="alt">%${c.kullanim} kullanımda</div></div>` +
+      `<div class="kart"><div class="etiket">RAM</div><div class="orta">${m.toplam_gb - m.bos_gb} / ${m.toplam_gb} GB</div><div class="alt">${m.bos_gb} GB boş</div></div>`;
+
+    // Aşamalar (sade)
     const z = (d.zincir && d.zincir.asamalar) || {};
-    let rows = `<tr><th>Aşama</th><th>İşçi</th><th>İlerleme</th><th>Örnek</th><th>Zincir</th></tr>`;
-    for(const s of d.asamalar){
-      const yuzde = s.parca ? Math.round(100 * s.bitti / s.parca) : 0;
-      const zd = (z[s.ad] && z[s.ad].durum) || "—";
-      const neden = Object.entries(s.nedenler).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`${esc(k)}=${v}`).join("  ");
-      rows += `<tr><td><b>${esc(s.ad)}</b><div class="neden">${esc(s.aciklama)}</div></td><td>${esc(s.isci)}</td>
-        <td>${s.bitti}/${s.parca} ${s.hata ? `<span class="k">hata ${s.hata}</span>` : ""}<div class="bar"><i style="width:${yuzde}%"></i></div><div class="neden">${neden}</div></td>
-        <td class="m">${s.ornek.toLocaleString("tr-TR")}</td><td><span class="etiket ${durumRenk(zd)}">${esc(zd)}</span></td></tr>`;
-    }
-    if(z["kart-cikarimi"]) rows += `<tr><td><b>kart-cikarimi</b></td><td>yerel</td><td colspan="2"></td><td><span class="etiket ${durumRenk(z["kart-cikarimi"].durum)}">${esc(z["kart-cikarimi"].durum)}</span></td></tr>`;
-    document.getElementById("asamalar").innerHTML = rows;
-    const g = d.donanim.gpu || {}, c = d.donanim.cpu || {}, m = d.donanim.ram || {};
-    document.getElementById("donanim").innerHTML =
-      `<div class="kart"><h2>GPU (RX 7900 XTX)</h2><div class="buyuk">${g.kullanim ?? "–"}%</div>
-        <div>VRAM ${g.vram_gb}/${g.vram_toplam_gb} GB · ${g.guc_w ?? "–"} W</div>
-        <div>kenar <span class="${isi(g.kenar_c,75,90)}">${Math.round(g.kenar_c)}°C</span> · junction <span class="${isi(g.junction_c,90,105)}">${Math.round(g.junction_c)}°C</span> · bellek <span class="${isi(g.bellek_c,90,100)}">${Math.round(g.bellek_c)}°C</span></div></div>` +
-      `<div class="kart"><h2>CPU</h2><div class="buyuk">${c.kullanim ?? "–"}%</div><div>yük ${esc(c.yuk)} · <span class="${isi(c.sicaklik_c,80,90)}">${Math.round(c.sicaklik_c)}°C</span></div></div>` +
-      `<div class="kart"><h2>RAM</h2><div class="buyuk">${m.toplam_gb - m.bos_gb} / ${m.toplam_gb} GB</div><div>boş ${m.bos_gb} GB</div></div>`;
-  }catch(e){
-    document.getElementById("zaman").innerHTML = `<span class="k">durum alınamadı (${esc(e.message)})</span>`;
+    $("asamalar").innerHTML = d.asamalar.map(s => {
+      const zd = (z[s.ad] && z[s.ad].durum) || "";
+      const r = /HATA/.test(zd) ? "k" : /bitti|güncel/.test(zd) ? "y" : "s";
+      return `<tr><td><b>${esc(s.ad)}</b><div class="alt">${esc(s.aciklama)}</div></td><td class="${r}">${esc(zd || `${s.bitti}/${s.parca}`)}</td></tr>`;
+    }).join("");
+  }catch(err){
+    $("isik").className="isik k"; $("baslik").className="k"; $("baslik").textContent="Durum alınamadı"; $("aciklama").textContent=err.message;
   }
 }
 yukle(); setInterval(yukle, 60000);
