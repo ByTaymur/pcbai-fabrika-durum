@@ -37,7 +37,7 @@ jobs:
             if [ $((i % 4)) -eq ${{ matrix.dilim }} ]; then
               id=$(basename "$f" .dsn)
               start=$(date +%s)
-              timeout 300 xvfb-run -a java -Xmx3g -jar fr.jar -de "$f" -do "out/$id.ses" -mp 30 > "out/$id.log" 2>&1 || true
+              timeout 1200 xvfb-run -a java -Xmx3g -jar fr.jar -de "$f" -do "out/$id.ses" -mp 30 > "out/$id.log" 2>&1 || true
               echo "{\"id\":\"$id\",\"sure\":$(( $(date +%s) - start )),\"ses\":$([ -s "out/$id.ses" ] && echo true || echo false)}" >> out/olcum.jsonl
               tail -c 2000 "out/$id.log" > "out/$id.log.tail"; rm -f "out/$id.log"
             fi
