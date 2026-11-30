@@ -1,0 +1,200 @@
+(pcb "4bb9865c4db6b031.dsn"
+  (parser
+    (string_quote ")
+    (space_in_quoted_tokens on)
+    (host_cad "KiCad's Pcbnew")
+    (host_version "10.0.7+dfsg-1")
+  )
+  (resolution um 10)
+  (unit um)
+  (structure
+    (layer F.Cu
+      (type signal)
+      (property
+        (index 0)
+      )
+    )
+    (layer B.Cu
+      (type signal)
+      (property
+        (index 1)
+      )
+    )
+    (boundary
+      (path pcb 0  146685 -92075  147955 -92075  147955 -110490  128905 -110490
+            128905 -92075  130175 -92075  130175 -75565  146685 -75565  146685 -92075)
+    )
+    (plane "Net-(J1-Pad4)" (polygon B.Cu 0  146685 -92075  147955 -92075  147955 -110490  128905 -110490
+            128905 -92075  130175 -92075  130175 -75565  146685 -75565  146685 -92075))
+    (plane GND (polygon F.Cu 0  146685 -92075  147955 -92075  147955 -110490  128905 -110490
+            128905 -92075  130175 -92075  130175 -75565  146685 -75565  146685 -92075))
+    (via "Via[0-1]_600:400_um")
+    (rule
+      (width 250)
+      (clearance 200)
+      (clearance 50 (type smd_smd))
+    )
+  )
+  (placement
+    (component Pin_Headers:Pin_Header_Straight_1x06_Pitch2.54mm
+      (place J1 132080 -77470 front 0 (PN Conn_01x06))
+      (place J3 144780 -77470 front 0 (PN Conn_01x06))
+    )
+    (component myLibrary:RJ45_Amphenol_RJMG1BD3B8K1ANR
+      (place J2 133985 -97155 front 0 (PN RJ45_Amphenol_RJMG1BD3B8K1ANR))
+    )
+  )
+  (library
+    (image Pin_Headers:Pin_Header_Straight_1x06_Pitch2.54mm
+      (outline (polygon signal 0  1795 -14495  -1795 -14495  -1795 1795  1795 1795))
+      (outline (path signal 100  -635 1270  1270 1270))
+      (outline (path signal 100  1270 1270  1270 -13970))
+      (outline (path signal 100  1270 -13970  -1270 -13970))
+      (outline (path signal 100  -1270 -13970  -1270 635))
+      (outline (path signal 100  -1270 635  -635 1270))
+      (outline (path signal 120  -1330 -14030  1330 -14030))
+      (outline (path signal 120  -1330 -1270  -1330 -14030))
+      (outline (path signal 120  1330 -1270  1330 -14030))
+      (outline (path signal 120  -1330 -1270  1330 -1270))
+      (outline (path signal 120  -1330 0  -1330 1330))
+      (outline (path signal 120  -1330 1330  0 1330))
+      (pin Rect[A]Pad_1700.000000x1700.000000_um 1 0 0)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 2 0 -2540)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 3 0 -5080)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 4 0 -7620)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 5 0 -10160)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 6 0 -12700)
+    )
+    (image myLibrary:RJ45_Amphenol_RJMG1BD3B8K1ANR
+      (outline (polygon signal 0  14015 -17725  -5125 -17725  -5125 4985  14015 4985))
+      (outline (path signal 100  -2430 4490  12320 4490))
+      (outline (path signal 100  12320 4490  12320 -17230))
+      (outline (path signal 100  12320 -17230  -3430 -17230))
+      (outline (path signal 100  -3430 -17230  -3430 3490))
+      (outline (path signal 100  -3430 3490  -2430 4490))
+      (outline (path signal 120  -3530 -1690  -3530 4590))
+      (outline (path signal 120  -3530 4590  12420 4590))
+      (outline (path signal 120  12420 4590  12420 -1690))
+      (outline (path signal 120  12420 -4890  12420 -17330))
+      (outline (path signal 120  12420 -17330  -3530 -17330))
+      (outline (path signal 120  -3530 -17330  -3530 -4890))
+      (outline (path signal 120  -3730 1000  -3730 -1000))
+      (pin Rect[A]Pad_1900.000000x1900.000000_um R1 0 0)
+      (pin Round[A]Pad_1900.000000_um R2 1270 2540)
+      (pin Round[A]Pad_1900.000000_um R3 2540 0)
+      (pin Round[A]Pad_1900.000000_um R4 3810 2540)
+      (pin Round[A]Pad_1900.000000_um R5 5080 0)
+      (pin Round[A]Pad_1900.000000_um R6 6350 2540)
+      (pin Round[A]Pad_1900.000000_um R7 7620 0)
+      (pin Round[A]Pad_1900.000000_um R8 8890 2540)
+      (pin Round[A]Pad_1890.000000_um L1 10770 -9720)
+      (pin Round[A]Pad_1890.000000_um L2 8230 -11240)
+      (pin Round[A]Pad_1890.000000_um L3 660 -9720)
+      (pin Round[A]Pad_1890.000000_um L4 -1880 -11240)
+      (pin Round[A]Pad_2600.000000_um 13 -3330 -3290)
+      (pin Round[A]Pad_2600.000000_um 13@1 12220 -3290)
+      (keepout "" (circle F.Cu 3750 -1270 -6340))
+      (keepout "" (circle B.Cu 3750 -1270 -6340))
+      (keepout "" (circle F.Cu 3750 10160 -6340))
+      (keepout "" (circle B.Cu 3750 10160 -6340))
+    )
+    (padstack Round[A]Pad_1890.000000_um
+      (shape (circle F.Cu 1890))
+      (shape (circle B.Cu 1890))
+      (attach off)
+    )
+    (padstack Round[A]Pad_1900.000000_um
+      (shape (circle F.Cu 1900))
+      (shape (circle B.Cu 1900))
+      (attach off)
+    )
+    (padstack Round[A]Pad_2600.000000_um
+      (shape (circle F.Cu 2600))
+      (shape (circle B.Cu 2600))
+      (attach off)
+    )
+    (padstack Oval[A]Pad_1700.000000x1700.000000_um
+      (shape (path F.Cu 1700  0 0  0 0))
+      (shape (path B.Cu 1700  0 0  0 0))
+      (attach off)
+    )
+    (padstack Rect[A]Pad_1700.000000x1700.000000_um
+      (shape (rect F.Cu -850 -850 850 850))
+      (shape (rect B.Cu -850 -850 850 850))
+      (attach off)
+    )
+    (padstack Rect[A]Pad_1900.000000x1900.000000_um
+      (shape (rect F.Cu -950 -950 950 950))
+      (shape (rect B.Cu -950 -950 950 950))
+      (attach off)
+    )
+    (padstack "Via[0-1]_600:400_um"
+      (shape (circle F.Cu 600))
+      (shape (circle B.Cu 600))
+      (attach off)
+    )
+  )
+  (network
+    (net "Net-(J1-Pad1)"
+      (pins J1-1 J2-R1)
+    )
+    (net "Net-(J1-Pad2)"
+      (pins J1-2 J2-R4)
+    )
+    (net "Net-(J1-Pad3)"
+      (pins J1-3 J2-R2)
+    )
+    (net "Net-(J1-Pad4)"
+      (pins J1-4 J2-13 J2-13@1)
+    )
+    (net "Net-(J1-Pad5)"
+      (pins J1-5 J2-L4)
+    )
+    (net "Net-(J1-Pad6)"
+      (pins J1-6 J2-L3)
+    )
+    (net "Net-(J2-PadR3)"
+      (pins J2-R3 J3-1)
+    )
+    (net "Net-(J2-PadR5)"
+      (pins J2-R5 J3-2)
+    )
+    (net "Net-(J2-PadR6)"
+      (pins J2-R6 J3-3)
+    )
+    (net "Net-(J2-PadR7)"
+      (pins J2-R7)
+    )
+    (net GND
+      (pins J2-R8 J3-4)
+    )
+    (net "Net-(J2-PadL1)"
+      (pins J2-L1 J3-5)
+    )
+    (net "Net-(J2-PadL2)"
+      (pins J2-L2 J3-6)
+    )
+    (class kicad_default GND "Net-(J1-Pad1)" "Net-(J1-Pad2)" "Net-(J1-Pad3)"
+      "Net-(J1-Pad4)" "Net-(J1-Pad5)" "Net-(J1-Pad6)" "Net-(J2-PadL1)" "Net-(J2-PadL2)"
+      "Net-(J2-PadR6)" "Net-(J2-PadR7)"
+      (circuit
+        (use_via "Via[0-1]_600:400_um")
+      )
+      (rule
+        (width 250)
+        (clearance 200)
+      )
+    )
+    (class Skinny "Net-(J2-PadR3)" "Net-(J2-PadR5)"
+      (circuit
+        (use_via "Via[0-1]_600:400_um")
+      )
+      (rule
+        (width 152.4)
+        (clearance 152.4)
+      )
+    )
+  )
+  (wiring
+  )
+)
