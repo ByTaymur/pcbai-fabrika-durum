@@ -1,0 +1,748 @@
+(pcb "9153df8b48cd9754.dsn"
+  (parser
+    (string_quote ")
+    (space_in_quoted_tokens on)
+    (host_cad "KiCad's Pcbnew")
+    (host_version "10.0.7+dfsg-1")
+  )
+  (resolution um 10)
+  (unit um)
+  (structure
+    (layer F.Cu
+      (type signal)
+      (property
+        (index 0)
+      )
+    )
+    (layer B.Cu
+      (type signal)
+      (property
+        (index 1)
+      )
+    )
+    (boundary
+      (path pcb 0  142240 -118110  124460 -118110  124460 -82550  142240 -82550
+            142240 -118110)
+    )
+    (plane GND (polygon B.Cu 0  124850 -82844  141850 -82844  141850 -117844  124850 -117844
+            124850 -82844))
+    (plane +3V3 (polygon F.Cu 0  124850 -82844  141850 -82844  141850 -117844  124850 -117844
+            124850 -82844))
+    (keepout "" (polygon F.Cu 0  135666 -98448.2  135666 -102348  131766 -102348  131766 -98448.2
+            135666 -98448.2))
+    (via "Via[0-1]_508:254_um")
+    (rule
+      (width 127)
+      (clearance 127)
+      (clearance 31.75 (type smd_smd))
+    )
+  )
+  (placement
+    (component "smolfpga:CDFN3225-4LD-PL-1"
+      (place U5 136906 -96520 front -90 (PN "DSC6001CI2A-016.0000T"))
+    )
+    (component smolfpga:C_0402
+      (place C21 134874 -96393 front 90 (PN 100nF))
+      (place C15 131699 -102870 front 90 (PN C))
+      (place C6 135890 -101727 front 90 (PN 100nF))
+      (place C1 137414 -89027 front 90 (PN 10uF))
+    )
+    (component smolfpga:C_0402::1
+      (place C19 132080 -96647 front 0 (PN C))
+      (place C2 135636 -90043 front 0 (PN 1uF))
+    )
+    (component smolfpga:C_0402::2
+      (place C18 132080 -97663 front 0 (PN C))
+      (place C9 133858 -104902 front 0 (PN 1uF))
+      (place C20 134112 -109347 front 0 (PN 100nF))
+    )
+    (component smolfpga:C_0402::3
+      (place C17 130556 -98679 front -90 (PN C))
+      (place C12 136652 -99441 front -90 (PN 100nF))
+    )
+    (component smolfpga:C_0402::4
+      (place C16 129413 -98679 front -90 (PN C))
+      (place C11 135509 -99441 front -90 (PN 10nF))
+      (place C3 138049 -93345 front -90 (PN 1uF))
+    )
+    (component smolfpga:C_0402::5
+      (place C14 130556 -102870 front 90 (PN C))
+      (place C7 137033 -101727 front 90 (PN 10nF))
+    )
+    (component smolfpga:C_0402::6
+      (place C13 133477 -103759 front 180 (PN 10nF))
+    )
+    (component smolfpga:C_0402::7
+      (place C10 133477 -102616 front 180 (PN 100nF))
+      (place C8 136144 -108839 front 180 (PN 1uF))
+    )
+    (component smolfpga:L_0603
+      (place L1 135636 -88773 front 180 (PN Ferrite_Bead_Small))
+    )
+    (component smolfpga:PTS_810_SMT_Switch
+      (place SW1 133350 -115744 front 0 (PN SW_Push))
+    )
+    (component smolfpga:Pin_Header_Straight_1x14_Pitch2.54mm
+      (place J2 140970 -83820 front 0 (PN Conn_01x14))
+    )
+    (component smolfpga:Pin_Header_Straight_1x14_Pitch2.54mm::1
+      (place J3 125730 -83820 front 0 (PN Conn_01x14))
+    )
+    (component smolfpga:R_0402
+      (place R1 131445 -88773 front 180 (PN 1K5))
+    )
+    (component smolfpga:R_0402::1
+      (place R2 132850 -88744 front 90 (PN 68))
+    )
+    (component smolfpga:R_0402::2
+      (place R3 133850 -88744 front -90 (PN 68))
+      (place R4 129540 -100584 front -90 (PN R))
+    )
+    (component smolfpga:R_0402::3
+      (place R5 136906 -115697 front -90 (PN R))
+      (place R6 137160 -111506 front -90 (PN 10K))
+    )
+    (component smolfpga:R_0402::4
+      (place R7 129286 -109220 front 0 (PN 10K))
+    )
+    (component smolfpga:R_0402::5
+      (place R8 129725 -113919 front 0 (PN 10K))
+    )
+    (component "smolfpga:SOT-753"
+      (place U3 136779 -105918 front 0 (PN "LP5907MFX-1_2_NOPB"))
+    )
+    (component "smolfpga:SOT-753::1"
+      (place U2 135763 -92583 front 180 (PN "LP5907MFX-3_3_NOPB"))
+    )
+    (component "smolfpga:TSSOP-8_4.4x3mm_Pitch0.65mm"
+      (place U4 132588 -111633 front 0 (PN "AT25SF041-XMHD-T"))
+    )
+    (component "smolfpga:USB_Micro-B"
+      (place J1 133350 -85344 front 180 (PN USB_B_Micro))
+    )
+    (component "smolfpga:VFBGA-49"
+      (place U1 133343.887 -100138.155 front -90 (PN "Lattice_iCE_FPGA_iCE40-LM4K-CM49"))
+    )
+  )
+  (library
+    (image "smolfpga:CDFN3225-4LD-PL-1"
+      (outline (path signal 150  -1761.39 -1041.75  -1761.39 1458.25))
+      (outline (path signal 150  -1761.39 1458.25  1438.61 1458.25))
+      (outline (path signal 150  1438.61 1458.25  1438.61 -1041.75))
+      (outline (path signal 150  1438.61 -1041.75  -1761.39 -1041.75))
+      (outline (path signal 150  -2361.39 -1291.75  -2271.08 -1308.64  -2192.96 -1357  -2137.59 -1430.32
+            -2112.45 -1518.69  -2120.93 -1610.17  -2161.88 -1692.41  -2229.78 -1754.31
+            -2315.45 -1787.5  -2407.32 -1787.5  -2492.99 -1754.31  -2560.89 -1692.41
+            -2601.84 -1610.17  -2610.32 -1518.69  -2585.18 -1430.32  -2529.81 -1357
+            -2451.7 -1308.64  -2361.39 -1291.75))
+      (pin Rect[T]Pad_1000.000000x900.000000_um (rotate 90) 2 888.614 -741.754)
+      (pin Rect[T]Pad_1000.000000x900.000000_um (rotate 90) 3 888.614 1158.25)
+      (pin Rect[T]Pad_1000.000000x900.000000_um (rotate 90) 4 -1211.39 1158.25)
+      (pin Rect[T]Pad_1000.000000x900.000000_um (rotate 90) 1 -1211.39 -741.754)
+    )
+    (image smolfpga:C_0402
+      (outline (polygon signal 0  -995 -395  -995 395  995 395  995 -395))
+      (outline (path signal 120  -250 -470  250 -470))
+      (outline (path signal 120  250 470  -250 470))
+      (outline (path signal 100  -500 250  500 250))
+      (outline (path signal 100  500 250  500 -250))
+      (outline (path signal 100  500 -250  -500 -250))
+      (outline (path signal 100  -500 -250  -500 250))
+      (pin Rect[T]Pad_600.000000x500.000000_um 2 550 0)
+      (pin Rect[T]Pad_600.000000x500.000000_um 1 -550 0)
+    )
+    (image smolfpga:C_0402::1
+      (outline (polygon signal 0  995 -395  -995 -395  -995 395  995 395))
+      (outline (path signal 120  -250 -470  250 -470))
+      (outline (path signal 120  250 470  -250 470))
+      (outline (path signal 100  -500 250  500 250))
+      (outline (path signal 100  500 250  500 -250))
+      (outline (path signal 100  500 -250  -500 -250))
+      (outline (path signal 100  -500 -250  -500 250))
+      (pin Rect[T]Pad_600.000000x500.000000_um 2 550 0)
+      (pin Rect[T]Pad_600.000000x500.000000_um 1 -550 0)
+    )
+    (image smolfpga:C_0402::2
+      (outline (polygon signal 0  995 -395  -995 -395  -995 395  995 395))
+      (outline (path signal 100  -500 -250  -500 250))
+      (outline (path signal 100  500 -250  -500 -250))
+      (outline (path signal 100  500 250  500 -250))
+      (outline (path signal 100  -500 250  500 250))
+      (outline (path signal 120  250 470  -250 470))
+      (outline (path signal 120  -250 -470  250 -470))
+      (pin Rect[T]Pad_600.000000x500.000000_um 1 -550 0)
+      (pin Rect[T]Pad_600.000000x500.000000_um 2 550 0)
+    )
+    (image smolfpga:C_0402::3
+      (outline (polygon signal 0  995 395  995 -395  -995 -395  -995 395))
+      (outline (path signal 120  -250 -470  250 -470))
+      (outline (path signal 120  250 470  -250 470))
+      (outline (path signal 100  -500 250  500 250))
+      (outline (path signal 100  500 250  500 -250))
+      (outline (path signal 100  500 -250  -500 -250))
+      (outline (path signal 100  -500 -250  -500 250))
+      (pin Rect[T]Pad_600.000000x500.000000_um 2 550 0)
+      (pin Rect[T]Pad_600.000000x500.000000_um 1 -550 0)
+    )
+    (image smolfpga:C_0402::4
+      (outline (polygon signal 0  995 395  995 -395  -995 -395  -995 395))
+      (outline (path signal 100  -500 -250  -500 250))
+      (outline (path signal 100  500 -250  -500 -250))
+      (outline (path signal 100  500 250  500 -250))
+      (outline (path signal 100  -500 250  500 250))
+      (outline (path signal 120  250 470  -250 470))
+      (outline (path signal 120  -250 -470  250 -470))
+      (pin Rect[T]Pad_600.000000x500.000000_um 1 -550 0)
+      (pin Rect[T]Pad_600.000000x500.000000_um 2 550 0)
+    )
+    (image smolfpga:C_0402::5
+      (outline (polygon signal 0  -995 -395  -995 395  995 395  995 -395))
+      (outline (path signal 100  -500 -250  -500 250))
+      (outline (path signal 100  500 -250  -500 -250))
+      (outline (path signal 100  500 250  500 -250))
+      (outline (path signal 100  -500 250  500 250))
+      (outline (path signal 120  250 470  -250 470))
+      (outline (path signal 120  -250 -470  250 -470))
+      (pin Rect[T]Pad_600.000000x500.000000_um 1 -550 0)
+      (pin Rect[T]Pad_600.000000x500.000000_um 2 550 0)
+    )
+    (image smolfpga:C_0402::6
+      (outline (polygon signal 0  -995 395  995 395  995 -395  -995 -395))
+      (outline (path signal 100  -500 -250  -500 250))
+      (outline (path signal 100  500 -250  -500 -250))
+      (outline (path signal 100  500 250  500 -250))
+      (outline (path signal 100  -500 250  500 250))
+      (outline (path signal 120  250 470  -250 470))
+      (outline (path signal 120  -250 -470  250 -470))
+      (pin Rect[T]Pad_600.000000x500.000000_um 1 -550 0)
+      (pin Rect[T]Pad_600.000000x500.000000_um 2 550 0)
+    )
+    (image smolfpga:C_0402::7
+      (outline (polygon signal 0  -995 395  995 395  995 -395  -995 -395))
+      (outline (path signal 120  -250 -470  250 -470))
+      (outline (path signal 120  250 470  -250 470))
+      (outline (path signal 100  -500 250  500 250))
+      (outline (path signal 100  500 250  500 -250))
+      (outline (path signal 100  500 -250  -500 -250))
+      (outline (path signal 100  -500 -250  -500 250))
+      (pin Rect[T]Pad_600.000000x500.000000_um 2 550 0)
+      (pin Rect[T]Pad_600.000000x500.000000_um 1 -550 0)
+    )
+    (image smolfpga:L_0603
+      (outline (polygon signal 0  -1295 795  1295 795  1295 -795  -1295 -795))
+      (outline (path signal 120  -500 680  500 680))
+      (outline (path signal 120  500 -680  -500 -680))
+      (outline (path signal 100  -800 400  800 400))
+      (outline (path signal 100  800 400  800 -400))
+      (outline (path signal 100  800 -400  -800 -400))
+      (outline (path signal 100  -800 -400  -800 400))
+      (pin Rect[T]Pad_500.000000x900.000000_um 2 750 0)
+      (pin Rect[T]Pad_500.000000x900.000000_um 1 -750 0)
+    )
+    (image smolfpga:PTS_810_SMT_Switch
+      (outline (path signal 150  2100 1600  -2100 1600))
+      (outline (path signal 150  2100 -1600  2100 1600))
+      (outline (path signal 150  -2100 -1600  2100 -1600))
+      (outline (path signal 150  -2100 -1200  -2100 -1600))
+      (outline (path signal 150  -2100 1600  -2100 -1200))
+      (pin Rect[T]Pad_1050.000000x650.000000_um 1 -2075 1075)
+      (pin Rect[T]Pad_1050.000000x650.000000_um 1@1 2075 1075)
+      (pin Rect[T]Pad_1050.000000x650.000000_um 2 2075 -1075)
+      (pin Rect[T]Pad_1050.000000x650.000000_um 2@1 -2075 -1075)
+    )
+    (image smolfpga:Pin_Header_Straight_1x14_Pitch2.54mm
+      (outline (polygon signal 0  1795 -34795  -1795 -34795  -1795 1795  1795 1795))
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 14 0 -33020)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 13 0 -30480)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 12 0 -27940)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 11 0 -25400)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 10 0 -22860)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 9 0 -20320)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 8 0 -17780)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 7 0 -15240)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 6 0 -12700)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 5 0 -10160)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 4 0 -7620)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 3 0 -5080)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 2 0 -2540)
+      (pin Round[A]Pad_1700.000000_um 1 0 0)
+    )
+    (image smolfpga:Pin_Header_Straight_1x14_Pitch2.54mm::1
+      (outline (polygon signal 0  1795 -34795  -1795 -34795  -1795 1795  1795 1795))
+      (pin Round[A]Pad_1700.000000_um 1 0 0)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 2 0 -2540)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 3 0 -5080)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 4 0 -7620)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 5 0 -10160)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 6 0 -12700)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 7 0 -15240)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 8 0 -17780)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 9 0 -20320)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 10 0 -22860)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 11 0 -25400)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 12 0 -27940)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 13 0 -30480)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 14 0 -33020)
+    )
+    (image smolfpga:R_0402
+      (outline (polygon signal 0  -795 445  795 445  795 -445  -795 -445))
+      (outline (path signal 100  -500 -250  -500 250))
+      (outline (path signal 100  500 -250  -500 -250))
+      (outline (path signal 100  500 250  500 -250))
+      (outline (path signal 100  -500 250  500 250))
+      (outline (path signal 120  250 530  -250 530))
+      (outline (path signal 120  -250 -530  250 -530))
+      (pin Rect[T]Pad_400.000000x600.000000_um 1 -450 0)
+      (pin Rect[T]Pad_400.000000x600.000000_um 2 450 0)
+    )
+    (image smolfpga:R_0402::1
+      (outline (polygon signal 0  -795 -445  -795 445  795 445  795 -445))
+      (outline (path signal 120  -250 -530  250 -530))
+      (outline (path signal 120  250 530  -250 530))
+      (outline (path signal 100  -500 250  500 250))
+      (outline (path signal 100  500 250  500 -250))
+      (outline (path signal 100  500 -250  -500 -250))
+      (outline (path signal 100  -500 -250  -500 250))
+      (pin Rect[T]Pad_400.000000x600.000000_um 2 450 0)
+      (pin Rect[T]Pad_400.000000x600.000000_um 1 -450 0)
+    )
+    (image smolfpga:R_0402::2
+      (outline (polygon signal 0  795 445  795 -445  -795 -445  -795 445))
+      (outline (path signal 100  -500 -250  -500 250))
+      (outline (path signal 100  500 -250  -500 -250))
+      (outline (path signal 100  500 250  500 -250))
+      (outline (path signal 100  -500 250  500 250))
+      (outline (path signal 120  250 530  -250 530))
+      (outline (path signal 120  -250 -530  250 -530))
+      (pin Rect[T]Pad_400.000000x600.000000_um 1 -450 0)
+      (pin Rect[T]Pad_400.000000x600.000000_um 2 450 0)
+    )
+    (image smolfpga:R_0402::3
+      (outline (polygon signal 0  795 445  795 -445  -795 -445  -795 445))
+      (outline (path signal 120  -250 -530  250 -530))
+      (outline (path signal 120  250 530  -250 530))
+      (outline (path signal 100  -500 250  500 250))
+      (outline (path signal 100  500 250  500 -250))
+      (outline (path signal 100  500 -250  -500 -250))
+      (outline (path signal 100  -500 -250  -500 250))
+      (pin Rect[T]Pad_400.000000x600.000000_um 2 450 0)
+      (pin Rect[T]Pad_400.000000x600.000000_um 1 -450 0)
+    )
+    (image smolfpga:R_0402::4
+      (outline (polygon signal 0  795 -445  -795 -445  -795 445  795 445))
+      (outline (path signal 100  -500 -250  -500 250))
+      (outline (path signal 100  500 -250  -500 -250))
+      (outline (path signal 100  500 250  500 -250))
+      (outline (path signal 100  -500 250  500 250))
+      (outline (path signal 120  250 530  -250 530))
+      (outline (path signal 120  -250 -530  250 -530))
+      (pin Rect[T]Pad_400.000000x600.000000_um 1 -450 0)
+      (pin Rect[T]Pad_400.000000x600.000000_um 2 450 0)
+    )
+    (image smolfpga:R_0402::5
+      (outline (polygon signal 0  795 -445  -795 -445  -795 445  795 445))
+      (outline (path signal 120  -250 -530  250 -530))
+      (outline (path signal 120  250 530  -250 530))
+      (outline (path signal 100  -500 250  500 250))
+      (outline (path signal 100  500 250  500 -250))
+      (outline (path signal 100  500 -250  -500 -250))
+      (outline (path signal 100  -500 -250  -500 250))
+      (pin Rect[T]Pad_400.000000x600.000000_um 2 450 0)
+      (pin Rect[T]Pad_400.000000x600.000000_um 1 -450 0)
+    )
+    (image "smolfpga:SOT-753"
+      (outline (polygon signal 0  1820 -2120  -1820 -2120  -1820 2120  1820 2120))
+      (outline (path signal 100  -1325 1000  -1650 1000))
+      (outline (path signal 100  -1650 1000  -1650 700))
+      (outline (path signal 100  1325 -1000  1650 -1000))
+      (outline (path signal 100  1650 -1000  1650 -700))
+      (outline (path signal 100  1350 1000  1650 1000))
+      (outline (path signal 100  1650 1000  1650 675))
+      (outline (path signal 100  -1650 -675  -1425 -1000))
+      (outline (path signal 100  -1425 -1000  -1325 -1000))
+      (outline (path signal 100  -1325 -1000  -1325 -1525))
+      (outline (path signal 100  -1650 -675  -1650 -300))
+      (outline (path signal 100  -1525 -625  -1525 875))
+      (outline (path signal 100  -1350 -875  1525 -875))
+      (outline (path signal 100  -1525 -625  -1350 -875))
+      (outline (path signal 100  1525 875  1525 -875))
+      (outline (path signal 100  -1525 875  1525 875))
+      (pin Rect[T]Pad_600.000000x1050.000000_um 5 -950 1350)
+      (pin Rect[T]Pad_600.000000x1050.000000_um 4 950 1350)
+      (pin Rect[T]Pad_600.000000x1050.000000_um 3 950 -1350)
+      (pin Rect[T]Pad_600.000000x1050.000000_um 2 0 -1350)
+      (pin Rect[T]Pad_600.000000x1050.000000_um 1 -950 -1350)
+    )
+    (image "smolfpga:SOT-753::1"
+      (outline (polygon signal 0  -1820 2120  1820 2120  1820 -2120  -1820 -2120))
+      (outline (path signal 100  -1525 875  1525 875))
+      (outline (path signal 100  1525 875  1525 -875))
+      (outline (path signal 100  -1525 -625  -1350 -875))
+      (outline (path signal 100  -1350 -875  1525 -875))
+      (outline (path signal 100  -1525 -625  -1525 875))
+      (outline (path signal 100  -1650 -675  -1650 -300))
+      (outline (path signal 100  -1325 -1000  -1325 -1525))
+      (outline (path signal 100  -1425 -1000  -1325 -1000))
+      (outline (path signal 100  -1650 -675  -1425 -1000))
+      (outline (path signal 100  1650 1000  1650 675))
+      (outline (path signal 100  1350 1000  1650 1000))
+      (outline (path signal 100  1650 -1000  1650 -700))
+      (outline (path signal 100  1325 -1000  1650 -1000))
+      (outline (path signal 100  -1650 1000  -1650 700))
+      (outline (path signal 100  -1325 1000  -1650 1000))
+      (pin Rect[T]Pad_600.000000x1050.000000_um 1 -950 -1350)
+      (pin Rect[T]Pad_600.000000x1050.000000_um 2 0 -1350)
+      (pin Rect[T]Pad_600.000000x1050.000000_um 3 950 -1350)
+      (pin Rect[T]Pad_600.000000x1050.000000_um 4 950 1350)
+      (pin Rect[T]Pad_600.000000x1050.000000_um 5 -950 1350)
+    )
+    (image "smolfpga:TSSOP-8_4.4x3mm_Pitch0.65mm"
+      (outline (polygon signal 0  3945 -1795  -3945 -1795  -3945 1795  3945 1795))
+      (outline (path signal 150  -1200 1500  2200 1500))
+      (outline (path signal 150  2200 1500  2200 -1500))
+      (outline (path signal 150  2200 -1500  -2200 -1500))
+      (outline (path signal 150  -2200 -1500  -2200 500))
+      (outline (path signal 150  -2200 500  -1200 1500))
+      (outline (path signal 150  -2325 1625  -2325 1525))
+      (outline (path signal 150  2325 1625  2325 1425))
+      (outline (path signal 150  2325 -1625  2325 -1425))
+      (outline (path signal 150  -2325 -1625  -2325 -1425))
+      (outline (path signal 150  -2325 1625  2325 1625))
+      (outline (path signal 150  -2325 -1625  2325 -1625))
+      (outline (path signal 150  -2325 1525  -3675 1525))
+      (pin Rect[T]Pad_1450.000000x450.000000_um 1 -2950 975)
+      (pin Rect[T]Pad_1450.000000x450.000000_um 2 -2950 325)
+      (pin Rect[T]Pad_1450.000000x450.000000_um 3 -2950 -325)
+      (pin Rect[T]Pad_1450.000000x450.000000_um 4 -2950 -975)
+      (pin Rect[T]Pad_1450.000000x450.000000_um 5 2950 -975)
+      (pin Rect[T]Pad_1450.000000x450.000000_um 6 2950 -325)
+      (pin Rect[T]Pad_1450.000000x450.000000_um 7 2950 325)
+      (pin Rect[T]Pad_1450.000000x450.000000_um 8 2950 975)
+    )
+    (image "smolfpga:USB_Micro-B"
+      (outline (polygon signal 0  -4595 2585  4595 2585  4595 -4255  -4595 -4255))
+      (outline (path signal 120  -4350 -4030  4350 -4030))
+      (outline (path signal 120  -4350 2380  4350 2380))
+      (outline (path signal 120  4350 2380  4350 -4030))
+      (outline (path signal 120  4350 -2800  -4350 -2800))
+      (outline (path signal 120  -4350 -4030  -4350 2380))
+      (pin Rect[T]Pad_1350.000000x400.000000_um (rotate 90) 1 -1300 1350)
+      (pin Rect[T]Pad_1350.000000x400.000000_um (rotate 90) 2 -650 1350)
+      (pin Rect[T]Pad_1350.000000x400.000000_um (rotate 90) 3 0 1350)
+      (pin Rect[T]Pad_1350.000000x400.000000_um (rotate 90) 4 650 1350)
+      (pin Rect[T]Pad_1350.000000x400.000000_um (rotate 90) 5 1300 1350)
+      (pin Round[A]Pad_950.000000_um (rotate 90) 6 -2500 1350)
+      (pin Round[A]Pad_950.000000_um (rotate 90) 6@1 2500 1350)
+      (pin Round[A]Pad_1550.000000_um (rotate 90) 6@2 -3500 -1350)
+      (pin Round[A]Pad_1550.000000_um (rotate 90) 6@3 3500 -1350)
+    )
+    (image "smolfpga:VFBGA-49"
+      (outline (path signal 127  -1500 1500  1500 1500))
+      (outline (path signal 127  1500 1500  1500 -1500))
+      (outline (path signal 127  1500 -1500  -1500 -1500))
+      (outline (path signal 127  -1500 -1500  -1500 1500))
+      (pin Round[T]Pad_170.000000_um G7 1200 -1200)
+      (pin Round[T]Pad_170.000000_um F7 1200 -800)
+      (pin Round[T]Pad_170.000000_um E7 1200 -400)
+      (pin Round[T]Pad_170.000000_um D7 1200 0)
+      (pin Round[T]Pad_170.000000_um C7 1200 400)
+      (pin Round[T]Pad_170.000000_um B7 1200 800)
+      (pin Round[T]Pad_170.000000_um A7 1200 1200)
+      (pin Round[T]Pad_170.000000_um G6 800 -1200)
+      (pin Round[T]Pad_170.000000_um F6 800 -800)
+      (pin Round[T]Pad_170.000000_um E6 800 -400)
+      (pin Round[T]Pad_170.000000_um D6 800 0)
+      (pin Round[T]Pad_170.000000_um C6 800 400)
+      (pin Round[T]Pad_170.000000_um B6 800 800)
+      (pin Round[T]Pad_170.000000_um A6 800 1200)
+      (pin Round[T]Pad_170.000000_um G5 400 -1200)
+      (pin Round[T]Pad_170.000000_um F5 400 -800)
+      (pin Round[T]Pad_170.000000_um E5 400 -400)
+      (pin Round[T]Pad_170.000000_um D5 400 0)
+      (pin Round[T]Pad_170.000000_um C5 400 400)
+      (pin Round[T]Pad_170.000000_um B5 400 800)
+      (pin Round[T]Pad_170.000000_um A5 400 1200)
+      (pin Round[T]Pad_170.000000_um G4 0 -1200)
+      (pin Round[T]Pad_170.000000_um F4 0 -800)
+      (pin Round[T]Pad_170.000000_um E4 0 -400)
+      (pin Round[T]Pad_170.000000_um D4 0 0)
+      (pin Round[T]Pad_170.000000_um C4 0 400)
+      (pin Round[T]Pad_170.000000_um B4 0 800)
+      (pin Round[T]Pad_170.000000_um A4 0 1200)
+      (pin Round[T]Pad_170.000000_um G3 -400 -1200)
+      (pin Round[T]Pad_170.000000_um F3 -400 -800)
+      (pin Round[T]Pad_170.000000_um E3 -400 -400)
+      (pin Round[T]Pad_170.000000_um D3 -400 0)
+      (pin Round[T]Pad_170.000000_um C3 -400 400)
+      (pin Round[T]Pad_170.000000_um B3 -400 800)
+      (pin Round[T]Pad_170.000000_um A3 -400 1200)
+      (pin Round[T]Pad_170.000000_um G2 -800 -1200)
+      (pin Round[T]Pad_170.000000_um F2 -800 -800)
+      (pin Round[T]Pad_170.000000_um E2 -800 -400)
+      (pin Round[T]Pad_170.000000_um D2 -800 0)
+      (pin Round[T]Pad_170.000000_um C2 -800 400)
+      (pin Round[T]Pad_170.000000_um B2 -800 800)
+      (pin Round[T]Pad_170.000000_um A2 -800 1200)
+      (pin Round[T]Pad_170.000000_um G1 -1200 -1200)
+      (pin Round[T]Pad_170.000000_um F1 -1200 -800)
+      (pin Round[T]Pad_170.000000_um E1 -1200 -400)
+      (pin Round[T]Pad_170.000000_um D1 -1200 0)
+      (pin Round[T]Pad_170.000000_um C1 -1200 400)
+      (pin Round[T]Pad_170.000000_um B1 -1200 800)
+      (pin Round[T]Pad_170.000000_um A1 -1200 1200)
+    )
+    (padstack Round[A]Pad_1550.000000_um
+      (shape (circle F.Cu 1550))
+      (shape (circle B.Cu 1550))
+      (attach off)
+    )
+    (padstack Round[A]Pad_1700.000000_um
+      (shape (circle F.Cu 1700))
+      (shape (circle B.Cu 1700))
+      (attach off)
+    )
+    (padstack Round[T]Pad_170.000000_um
+      (shape (circle F.Cu 170))
+      (attach off)
+    )
+    (padstack Round[A]Pad_950.000000_um
+      (shape (circle F.Cu 950))
+      (shape (circle B.Cu 950))
+      (attach off)
+    )
+    (padstack Oval[A]Pad_1700.000000x1700.000000_um
+      (shape (path F.Cu 1700  0 0  0 0))
+      (shape (path B.Cu 1700  0 0  0 0))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_400.000000x600.000000_um
+      (shape (rect F.Cu -200 -300 200 300))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_500.000000x900.000000_um
+      (shape (rect F.Cu -250 -450 250 450))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_600.000000x500.000000_um
+      (shape (rect F.Cu -300 -250 300 250))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_600.000000x1050.000000_um
+      (shape (rect F.Cu -300 -525 300 525))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_1000.000000x900.000000_um
+      (shape (rect F.Cu -500 -450 500 450))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_1050.000000x650.000000_um
+      (shape (rect F.Cu -525 -325 525 325))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_1350.000000x400.000000_um
+      (shape (rect F.Cu -675 -200 675 200))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_1450.000000x450.000000_um
+      (shape (rect F.Cu -725 -225 725 225))
+      (attach off)
+    )
+    (padstack "Via[0-1]_508:254_um"
+      (shape (circle F.Cu 508))
+      (shape (circle B.Cu 508))
+      (attach off)
+    )
+  )
+  (network
+    (net RESET_B
+      (pins SW1-2 SW1-2@1 R5-2 U1-G5)
+    )
+    (net GND
+      (pins U5-2 C21-1 C17-1 C16-1 C15-1 C14-1 C13-1 C12-1 C11-1 C10-1 C9-1 C8-1 C7-1
+        C6-1 C3-1 C1-2 C20-1 C2-1 SW1-1 SW1-1@1 J3-1 R8-1 U3-2 U2-2 U4-4 J1-5 J1-6
+        J1-6@1 J1-6@2 J1-6@3 U1-C5 U1-D4 U1-D3 U1-D2 U1-C2 U1-D1)
+    )
+    (net +3V3
+      (pins U5-4 U5-1 C21-2 C17-2 C16-2 C15-2 C14-2 C8-2 C7-2 C6-2 C3-2 C20-2 J2-2
+        R1-2 R4-1 R5-1 R6-1 R7-1 U3-3 U3-1 U2-5 U4-8 U1-G7 U1-B5 U1-A5 U1-G2)
+    )
+    (net +1V2
+      (pins C13-2 C12-2 C11-2 C10-2 C9-2 J2-3 U3-5 U1-D7 U1-D6 U1-D5 U1-B3 U1-A3)
+    )
+    (net "Net-(U3-Pad4)"
+      (pins U3-4)
+    )
+    (net +5V
+      (pins C1-1 C2-2 L1-1 J2-1 U2-1 U2-3)
+    )
+    (net "Net-(U2-Pad4)"
+      (pins U2-4)
+    )
+    (net GNDPLL
+      (pins C19-1 C18-1 U1-G1)
+    )
+    (net "Net-(R4-Pad2)"
+      (pins R4-2 U1-G4)
+    )
+    (net SI
+      (pins J2-13 U4-5 U1-G6)
+    )
+    (net "Net-(C18-Pad2)"
+      (pins C19-2 C18-2 U1-F1)
+    )
+    (net F2
+      (pins U1-F2)
+    )
+    (net SO
+      (pins J2-14 U4-2 U1-F5 U1-F4 U1-G3)
+    )
+    (net SCK
+      (pins J2-12 R6-2 U4-6 U1-F7 U1-F6)
+    )
+    (net E1
+      (pins J3-5 U1-E1)
+    )
+    (net E2
+      (pins U1-E2)
+    )
+    (net E3
+      (pins U1-E3)
+    )
+    (net E4
+      (pins U1-E4)
+    )
+    (net E5
+      (pins U1-E5)
+    )
+    (net CS_B
+      (pins J2-11 R7-2 U4-1 U1-E7 U1-E6)
+    )
+    (net C3
+      (pins U1-C3)
+    )
+    (net C4
+      (pins U1-C4)
+    )
+    (net C6
+      (pins J2-9 U1-C7 U1-C6)
+    )
+    (net B1
+      (pins J3-3 R3-2 U1-B1)
+    )
+    (net B2
+      (pins U1-B2)
+    )
+    (net B4
+      (pins U1-B4)
+    )
+    (net B6
+      (pins U1-B6)
+    )
+    (net B7
+      (pins J2-10 U1-B7)
+    )
+    (net A1
+      (pins J2-4 U1-A1)
+    )
+    (net A2
+      (pins J2-5 U1-A2)
+    )
+    (net A4
+      (pins U5-3 J2-6 U1-A4)
+    )
+    (net A6
+      (pins J2-7 U1-A6)
+    )
+    (net A7
+      (pins J2-8 U1-A7)
+    )
+    (net "Net-(J1-Pad3)"
+      (pins R1-1 R2-2 J1-3)
+    )
+    (net "Net-(J1-Pad2)"
+      (pins R3-1 J1-2)
+    )
+    (net "Net-(R8-Pad2)"
+      (pins R8-2 U4-3)
+    )
+    (net "Net-(J1-Pad1)"
+      (pins L1-2 J1-1)
+    )
+    (net "Net-(U4-Pad7)"
+      (pins U4-7)
+    )
+    (net "Net-(J1-Pad4)"
+      (pins J1-4)
+    )
+    (net "Net-(J3-Pad9)"
+      (pins J3-9)
+    )
+    (net "Net-(J3-Pad14)"
+      (pins J3-14)
+    )
+    (net "Net-(J3-Pad13)"
+      (pins J3-13)
+    )
+    (net "Net-(J3-Pad12)"
+      (pins J3-12)
+    )
+    (net "Net-(J3-Pad11)"
+      (pins J3-11)
+    )
+    (net "Net-(J3-Pad10)"
+      (pins J3-10)
+    )
+    (net "Net-(J3-Pad8)"
+      (pins J3-8)
+    )
+    (net "Net-(J3-Pad7)"
+      (pins J3-7)
+    )
+    (net "Net-(J3-Pad6)"
+      (pins J3-6)
+    )
+    (net "Net-(J3-Pad4)"
+      (pins J3-4)
+    )
+    (net C1
+      (pins J3-2 R2-1 U1-C1)
+    )
+    (net F3
+      (pins U1-F3)
+    )
+    (class kicad_default +1V2 +3V3 A1 A2 A4 A6 A7 B2 B4 B6 B7 C3 C4 C6 CS_B
+      E1 E2 E3 E4 E5 F2 F3 GND GNDPLL "Net-(C18-Pad2)" "Net-(J1-Pad4)" "Net-(J3-Pad10)"
+      "Net-(J3-Pad11)" "Net-(J3-Pad12)" "Net-(J3-Pad13)" "Net-(J3-Pad14)"
+      "Net-(J3-Pad4)" "Net-(J3-Pad6)" "Net-(J3-Pad7)" "Net-(J3-Pad8)" "Net-(J3-Pad9)"
+      "Net-(R4-Pad2)" "Net-(R8-Pad2)" "Net-(U2-Pad4)" "Net-(U3-Pad4)" "Net-(U4-Pad7)"
+      RESET_B SCK SI SO
+      (circuit
+        (use_via "Via[0-1]_508:254_um")
+      )
+      (rule
+        (width 127)
+        (clearance 127)
+      )
+    )
+    (class USB B1 C1 "Net-(J1-Pad2)" "Net-(J1-Pad3)"
+      (circuit
+        (use_via "Via[0-1]_508:254_um")
+      )
+      (rule
+        (width 203.2)
+        (clearance 127)
+      )
+    )
+    (class 5V +5V "Net-(J1-Pad1)"
+      (circuit
+        (use_via "Via[0-1]_508:254_um")
+      )
+      (rule
+        (width 254)
+        (clearance 127)
+      )
+    )
+  )
+  (wiring
+  )
+)
