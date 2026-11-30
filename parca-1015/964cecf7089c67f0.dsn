@@ -1,0 +1,386 @@
+(pcb "964cecf7089c67f0.dsn"
+  (parser
+    (string_quote ")
+    (space_in_quoted_tokens on)
+    (host_cad "KiCad's Pcbnew")
+    (host_version "10.0.7+dfsg-1")
+  )
+  (resolution um 10)
+  (unit um)
+  (structure
+    (layer F.Cu
+      (type signal)
+      (property
+        (index 0)
+      )
+    )
+    (layer B.Cu
+      (type signal)
+      (property
+        (index 1)
+      )
+    )
+    (boundary
+      (path pcb 0  190958 -127232  165558 -127232  165558 -89131.9  190958 -89131.9
+            190958 -127232)
+    )
+    (via "Via[0-1]_800:400_um")
+    (rule
+      (width 250)
+      (clearance 200)
+      (clearance 50 (type smd_smd))
+    )
+  )
+  (placement
+    (component Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+      (place R3 177800 -110540.8 front -90 (PN 1k))
+    )
+    (component MountingHole:MountingHole_2.2mm_M2
+      (place REF** 187528.881 -123929.946 front 0 (PN MountingHole_2.2mm_M2))
+      (place REF**_1 169113.881 -92433.946 front 0 (PN MountingHole_2.2mm_M2))
+      (place REF**_2 169113.881 -123929.946 front 0 (PN MountingHole_2.2mm_M2))
+      (place REF**_3 187528.881 -92433.946 front 0 (PN MountingHole_2.2mm_M2))
+    )
+    (component "gtsr-connector:gtsr-connector-KEYSTONE_5001_0"
+      (place TP3 185572.4 -96824.8 front 0 (PN TestPoint))
+      (place TP1 183692.8 -121005.6 front 0 (PN TestPoint))
+      (place TP2 178562 -99263.2 front 0 (PN TestPoint))
+    )
+    (component Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal::1
+      (place Rf1 174294.8 -110490 front -90 (PN 800))
+    )
+    (component "Package_DIP:DIP-8_W7.62mm"
+      (place U2 188813.6 -110449.2 front -90 (PN LM741))
+    )
+    (component "Connector_Molex:Molex_Micro-Fit_3.0_43650-0415_1x04_P3.00mm_Vertical"
+      (place Je1 168757.6 -112420.4 front 90 (PN Conn_01x04_Female))
+    )
+    (component Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal::2
+      (place R2 182372 -99263.2 front -90 (PN 1k))
+    )
+    (component "Connector_Molex:Molex_Micro-Fit_3.0_43650-0215_1x02_P3.00mm_Vertical"
+      (place J1 176733.2 -93980 front 0 (PN Conn_01x02_Female))
+    )
+    (component Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal::3
+      (place R1 186029.6 -99314 front -90 (PN 1k))
+    )
+  )
+  (library
+    (image Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal
+      (outline (polygon signal 0  8665 1495  8665 -1495  -1045 -1495  -1045 1495))
+      (outline (path signal 120  540 -1040  540 -1370))
+      (outline (path signal 120  540 -1370  7080 -1370))
+      (outline (path signal 120  7080 -1370  7080 -1040))
+      (outline (path signal 120  540 1040  540 1370))
+      (outline (path signal 120  7080 1370  7080 1040))
+      (outline (path signal 120  540 1370  7080 1370))
+      (outline (path signal 100  0 0  660 0))
+      (outline (path signal 100  6960 -1250  6960 1250))
+      (outline (path signal 100  7620 0  6960 0))
+      (outline (path signal 100  6960 1250  660 1250))
+      (outline (path signal 100  660 -1250  6960 -1250))
+      (outline (path signal 100  660 1250  660 -1250))
+      (pin Round[A]Pad_1600.000000_um 1 0 0)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 2 7620 0)
+    )
+    (image MountingHole:MountingHole_2.2mm_M2
+      (outline (polygon signal 0  235.013 2436.2  544.624 2386.15  845.283 2296.91  1132.07 2169.96
+            1400.27 2007.38  1645.46 1811.84  1863.65 1586.55  2051.23 1335.2
+            2205.13 1061.93  2322.83 771.226  2402.38 467.868  2442.49 156.77
+            2445 0  2442.49 -156.769  2402.38 -467.867  2322.83 -771.225
+            2205.13 -1061.93  2051.23 -1335.2  1863.65 -1586.55  1645.46 -1811.84
+            1400.27 -2007.38  1132.07 -2169.96  845.283 -2296.91  544.624 -2386.15
+            235.013 -2436.2  -78.443 -2446.25  -390.62 -2416.14  -696.39 -2346.35
+            -990.71 -2238.04  -1268.77 -2092.97  -1526.01 -1913.54  -1758.17 -1702.69
+            -1961.47 -1463.88  -2132.56 -1201.04  -2268.64 -918.47  -2367.47 -620.824
+            -2427.42 -312.981  -2447.51 0  -2427.42 312.982  -2367.47 620.825
+            -2268.64 918.471  -2132.56 1201.04  -1961.47 1463.88  -1758.17 1702.69
+            -1526.01 1913.54  -1268.77 2092.97  -990.71 2238.04  -696.39 2346.35
+            -390.62 2416.14  -78.443 2446.26))
+      (outline (path signal 150  2200 0  2181.18 -287.158  2125.04 -569.402  2032.54 -841.904
+            1905.26 -1100  1745.38 -1339.28  1555.63 -1555.63  1339.28 -1745.38
+            1100 -1905.26  841.904 -2032.54  569.402 -2125.04  287.158 -2181.18
+            0 -2200  -287.158 -2181.18  -569.402 -2125.04  -841.904 -2032.54
+            -1100 -1905.26  -1339.28 -1745.38  -1555.63 -1555.63  -1745.38 -1339.28
+            -1905.26 -1100  -2032.54 -841.904  -2125.04 -569.402  -2181.18 -287.158
+            -2200 0  -2181.18 287.158  -2125.04 569.402  -2032.54 841.904
+            -1905.26 1100  -1745.38 1339.28  -1555.63 1555.63  -1339.28 1745.38
+            -1100 1905.26  -841.904 2032.54  -569.402 2125.04  -287.158 2181.18
+            0 2200  287.158 2181.18  569.402 2125.04  841.904 2032.54  1100 1905.26
+            1339.28 1745.38  1555.63 1555.63  1745.38 1339.28  1905.26 1100
+            2032.54 841.904  2125.04 569.402  2181.18 287.158  2200 0))
+      (keepout "" (circle F.Cu 2700))
+      (keepout "" (circle B.Cu 2700))
+    )
+    (image "gtsr-connector:gtsr-connector-KEYSTONE_5001_0"
+      (outline (path signal 149.86  1270 0  1250.71 -220.533  1193.41 -434.366  1099.85 -635
+            972.876 -816.34  816.34 -972.876  635 -1099.85  434.366 -1193.41
+            220.533 -1250.71  0 -1270  -220.533 -1250.71  -434.366 -1193.41
+            -635 -1099.85  -816.34 -972.876  -972.876 -816.34  -1099.85 -635
+            -1193.41 -434.366  -1250.71 -220.533  -1270 0  -1250.71 220.533
+            -1193.41 434.366  -1099.85 635  -972.876 816.34  -816.34 972.876
+            -635 1099.85  -434.366 1193.41  -220.533 1250.71  0 1270  220.533 1250.71
+            434.366 1193.41  635 1099.85  816.34 972.876  972.876 816.34
+            1099.85 635  1193.41 434.366  1250.71 220.533  1270 0))
+      (outline (path signal 149.86  1270 0  1250.71 -220.533  1193.41 -434.366  1099.85 -635
+            972.876 -816.34  816.34 -972.876  635 -1099.85  434.366 -1193.41
+            220.533 -1250.71  0 -1270  -220.533 -1250.71  -434.366 -1193.41
+            -635 -1099.85  -816.34 -972.876  -972.876 -816.34  -1099.85 -635
+            -1193.41 -434.366  -1250.71 -220.533  -1270 0  -1250.71 220.533
+            -1193.41 434.366  -1099.85 635  -972.876 816.34  -816.34 972.876
+            -635 1099.85  -434.366 1193.41  -220.533 1250.71  0 1270  220.533 1250.71
+            434.366 1193.41  635 1099.85  816.34 972.876  972.876 816.34
+            1099.85 635  1193.41 434.366  1250.71 220.533  1270 0))
+      (outline (path signal 100  1369.06 0  1350.39 -225.34  1294.88 -444.533  1204.05 -651.601
+            1080.38 -840.894  927.239 -1007.25  748.805 -1146.13  549.945 -1253.75
+            336.084 -1327.17  113.056 -1364.38  -113.056 -1364.38  -336.084 -1327.17
+            -549.945 -1253.75  -748.805 -1146.13  -927.239 -1007.25  -1080.38 -840.894
+            -1204.05 -651.601  -1294.88 -444.533  -1350.39 -225.34  -1369.06 0
+            -1350.39 225.34  -1294.88 444.533  -1204.05 651.601  -1080.38 840.894
+            -927.239 1007.25  -748.805 1146.13  -549.945 1253.75  -336.084 1327.17
+            -113.056 1364.38  113.056 1364.38  336.084 1327.17  549.945 1253.75
+            748.805 1146.13  927.239 1007.25  1080.38 840.894  1204.05 651.601
+            1294.88 444.533  1350.39 225.34  1369.06 0))
+      (pin Round[A]Pad_1569.720000_um 1 0 0)
+    )
+    (image Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal::1
+      (outline (polygon signal 0  8665 1495  8665 -1495  -1045 -1495  -1045 1495))
+      (outline (path signal 120  540 1370  7080 1370))
+      (outline (path signal 120  7080 1370  7080 1040))
+      (outline (path signal 120  540 -1040  540 -1370))
+      (outline (path signal 120  7080 -1370  7080 -1040))
+      (outline (path signal 120  540 1040  540 1370))
+      (outline (path signal 120  540 -1370  7080 -1370))
+      (outline (path signal 100  7620 0  6960 0))
+      (outline (path signal 100  0 0  660 0))
+      (outline (path signal 100  6960 1250  660 1250))
+      (outline (path signal 100  6960 -1250  6960 1250))
+      (outline (path signal 100  660 -1250  6960 -1250))
+      (outline (path signal 100  660 1250  660 -1250))
+      (pin Round[A]Pad_1600.000000_um 1 0 0)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 2 7620 0)
+    )
+    (image "Package_DIP:DIP-8_W7.62mm"
+      (outline (polygon signal 0  8695 1545  8695 -9145  -1095 -9145  -1095 1545))
+      (outline (path signal 120  1160 1330  1160 -8950))
+      (outline (path signal 120  2810 1330  1160 1330))
+      (outline (path signal 120  6460 -8950  6460 1330))
+      (outline (path signal 120  1160 -8950  6460 -8950))
+      (outline (path signal 120  6460 1330  4810 1330))
+      (outline (polygon signal 0  4750 1330  4761.46 1365.27  4791.46 1387.06  4828.54 1387.06
+            4858.54 1365.27  4870 1330  4851.95 1135.23  4798.42 947.084
+            4711.23 771.982  4593.35 615.883  4448.79 484.102  4282.48 381.127
+            4100.08 310.465  3907.8 274.522  3712.2 274.522  3519.92 310.465
+            3337.52 381.127  3171.21 484.102  3026.65 615.883  2908.77 771.982
+            2821.58 947.084  2768.05 1135.23  2750 1330  2761.46 1365.27
+            2791.46 1387.06  2828.54 1387.06  2858.54 1365.27  2870 1330
+            2870 1237.42  2906.12 1055.81  2976.98 884.743  3079.86 730.785
+            3210.78 599.855  3364.74 496.983  3535.81 426.124  3717.42 390
+            3902.58 390  4084.19 426.124  4255.26 496.983  4409.22 599.855
+            4540.15 730.785  4643.02 884.743  4713.88 1055.81  4750 1237.42
+            4750 1330))
+      (outline (path signal 100  6985 -8890  635 -8890))
+      (outline (path signal 100  635 270  1635 1270))
+      (outline (path signal 100  635 -8890  635 270))
+      (outline (path signal 100  6985 1270  6985 -8890))
+      (outline (path signal 100  1635 1270  6985 1270))
+      (pin Rect[A]Pad_1600.000000x1600.000000_um 1 0 0)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 2 0 -2540)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 3 0 -5080)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 4 0 -7620)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 5 7620 -7620)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 6 7620 -5080)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 7 7620 -2540)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 8 7620 0)
+    )
+    (image "Connector_Molex:Molex_Micro-Fit_3.0_43650-0415_1x04_P3.00mm_Vertical"
+      (outline (polygon signal 0  -3815 -3795  -3815 2965  12815 2965  12815 -3795))
+      (outline (path signal 120  -2015 2080  11015 2080))
+      (outline (path signal 120  -2015 2580  -2015 2080))
+      (outline (path signal 120  -3435 1065  -3435 -2010))
+      (outline (path signal 120  -3435 -2010  12435 -2010))
+      (outline (path signal 120  12435 -2010  12435 1065))
+      (outline (path signal 120  11015 2080  11015 2580))
+      (outline (path signal 120  11015 2580  10995 2580))
+      (outline (path signal 120  -1995 2580  -2015 2580))
+      (outline (path signal 100  3800 -3300  5200 -3300))
+      (outline (path signal 100  -3325 2470  -3325 -1900))
+      (outline (path signal 100  -3325 1340  -2125 1970))
+      (outline (path signal 100  3800 -1900  3800 -3300))
+      (outline (path signal 100  -2125 2470  -3325 2470))
+      (outline (path signal 100  -3325 -1900  12325 -1900))
+      (outline (path signal 100  -500 1970  0 1262.89))
+      (outline (path signal 100  12325 -1900  12325 2470))
+      (outline (path signal 100  12325 1340  11125 1970))
+      (outline (path signal 100  12325 2470  11125 2470))
+      (outline (path signal 100  -2125 1970  -2125 2470))
+      (outline (path signal 100  11125 2470  11125 1970))
+      (outline (path signal 100  11125 1970  -2125 1970))
+      (outline (path signal 100  0 1262.89  500 1970))
+      (outline (path signal 100  5200 -3300  5200 -1900))
+      (pin RoundRect[A]Pad_1500.000000x2020.000000_250.952000_um_0.000000_0 1 0 0)
+      (pin Oval[A]Pad_1500.000000x2020.000000_um 2 3000 0)
+      (pin Oval[A]Pad_1500.000000x2020.000000_um 3 6000 0)
+      (pin Oval[A]Pad_1500.000000x2020.000000_um 4 9000 0)
+      (keepout "" (circle F.Cu 1770 -3000 1960))
+      (keepout "" (circle B.Cu 1770 -3000 1960))
+      (keepout "" (circle F.Cu 1770 12000 1960))
+      (keepout "" (circle B.Cu 1770 12000 1960))
+    )
+    (image Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal::2
+      (outline (polygon signal 0  8665 1495  8665 -1495  -1045 -1495  -1045 1495))
+      (outline (path signal 120  7080 -1370  7080 -1040))
+      (outline (path signal 120  540 -1370  7080 -1370))
+      (outline (path signal 120  540 -1040  540 -1370))
+      (outline (path signal 120  7080 1370  7080 1040))
+      (outline (path signal 120  540 1040  540 1370))
+      (outline (path signal 120  540 1370  7080 1370))
+      (outline (path signal 100  6960 1250  660 1250))
+      (outline (path signal 100  0 0  660 0))
+      (outline (path signal 100  660 -1250  6960 -1250))
+      (outline (path signal 100  6960 -1250  6960 1250))
+      (outline (path signal 100  660 1250  660 -1250))
+      (outline (path signal 100  7620 0  6960 0))
+      (pin Round[A]Pad_1600.000000_um 1 0 0)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 2 7620 0)
+    )
+    (image "Connector_Molex:Molex_Micro-Fit_3.0_43650-0215_1x02_P3.00mm_Vertical"
+      (outline (polygon signal 0  6815 -3795  -3815 -3795  -3815 2965  6815 2965))
+      (outline (path signal 120  -1995 2580  -2015 2580))
+      (outline (path signal 120  -2015 2580  -2015 2080))
+      (outline (path signal 120  -2015 2080  5015 2080))
+      (outline (path signal 120  5015 2080  5015 2580))
+      (outline (path signal 120  -3435 1065  -3435 -2010))
+      (outline (path signal 120  6435 -2010  6435 1065))
+      (outline (path signal 120  5015 2580  4995 2580))
+      (outline (path signal 120  -3435 -2010  6435 -2010))
+      (outline (path signal 100  2200 -3300  2200 -1900))
+      (outline (path signal 100  -2125 2470  -3325 2470))
+      (outline (path signal 100  800 -1900  800 -3300))
+      (outline (path signal 100  5125 2470  5125 1970))
+      (outline (path signal 100  -3325 2470  -3325 -1900))
+      (outline (path signal 100  0 1262.89  500 1970))
+      (outline (path signal 100  -2125 1970  -2125 2470))
+      (outline (path signal 100  6325 -1900  6325 2470))
+      (outline (path signal 100  800 -3300  2200 -3300))
+      (outline (path signal 100  -3325 -1900  6325 -1900))
+      (outline (path signal 100  5125 1970  -2125 1970))
+      (outline (path signal 100  -500 1970  0 1262.89))
+      (outline (path signal 100  -3325 1340  -2125 1970))
+      (outline (path signal 100  6325 1340  5125 1970))
+      (outline (path signal 100  6325 2470  5125 2470))
+      (pin RoundRect[A]Pad_1500.000000x2020.000000_250.952000_um_0.000000_0 1 0 0)
+      (pin Oval[A]Pad_1500.000000x2020.000000_um 2 3000 0)
+      (keepout "" (circle F.Cu 1770 6000 1960))
+      (keepout "" (circle B.Cu 1770 6000 1960))
+      (keepout "" (circle F.Cu 1770 -3000 1960))
+      (keepout "" (circle B.Cu 1770 -3000 1960))
+    )
+    (image Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal::3
+      (outline (polygon signal 0  8665 1495  8665 -1495  -1045 -1495  -1045 1495))
+      (outline (path signal 120  7080 1370  7080 1040))
+      (outline (path signal 120  7080 -1370  7080 -1040))
+      (outline (path signal 120  540 1370  7080 1370))
+      (outline (path signal 120  540 -1040  540 -1370))
+      (outline (path signal 120  540 1040  540 1370))
+      (outline (path signal 120  540 -1370  7080 -1370))
+      (outline (path signal 100  660 -1250  6960 -1250))
+      (outline (path signal 100  7620 0  6960 0))
+      (outline (path signal 100  0 0  660 0))
+      (outline (path signal 100  6960 1250  660 1250))
+      (outline (path signal 100  660 1250  660 -1250))
+      (outline (path signal 100  6960 -1250  6960 1250))
+      (pin Round[A]Pad_1600.000000_um 1 0 0)
+      (pin Oval[A]Pad_1600.000000x1600.000000_um 2 7620 0)
+    )
+    (padstack Round[A]Pad_1569.720000_um
+      (shape (circle F.Cu 1569.72))
+      (shape (circle B.Cu 1569.72))
+      (attach off)
+    )
+    (padstack Round[A]Pad_1600.000000_um
+      (shape (circle F.Cu 1600))
+      (shape (circle B.Cu 1600))
+      (attach off)
+    )
+    (padstack Oval[A]Pad_1500.000000x2020.000000_um
+      (shape (path F.Cu 1500  0 -260  0 260))
+      (shape (path B.Cu 1500  0 -260  0 260))
+      (attach off)
+    )
+    (padstack Oval[A]Pad_1600.000000x1600.000000_um
+      (shape (path F.Cu 1600  0 0  0 0))
+      (shape (path B.Cu 1600  0 0  0 0))
+      (attach off)
+    )
+    (padstack RoundRect[A]Pad_1500.000000x2020.000000_250.952000_um_0.000000_0
+      (shape (polygon F.Cu 0  -750.951 759.999  -731.848 856.034  -677.449 937.449  -596.034 991.848
+            -499.999 1010.95  499.999 1010.95  596.034 991.848  677.449 937.449
+            731.848 856.034  750.951 759.999  750.951 -759.999  731.848 -856.034
+            677.449 -937.449  596.034 -991.848  499.999 -1010.95  -499.999 -1010.95
+            -596.034 -991.848  -677.449 -937.449  -731.848 -856.034  -750.951 -759.999
+            -750.951 759.999))
+      (shape (polygon B.Cu 0  -750.951 759.999  -731.848 856.034  -677.449 937.449  -596.034 991.848
+            -499.999 1010.95  499.999 1010.95  596.034 991.848  677.449 937.449
+            731.848 856.034  750.951 759.999  750.951 -759.999  731.848 -856.034
+            677.449 -937.449  596.034 -991.848  499.999 -1010.95  -499.999 -1010.95
+            -596.034 -991.848  -677.449 -937.449  -731.848 -856.034  -750.951 -759.999
+            -750.951 759.999))
+      (attach off)
+    )
+    (padstack Rect[A]Pad_1600.000000x1600.000000_um
+      (shape (rect F.Cu -800 -800 800 800))
+      (shape (rect B.Cu -800 -800 800 800))
+      (attach off)
+    )
+    (padstack "Via[0-1]_800:400_um"
+      (shape (circle F.Cu 800))
+      (shape (circle B.Cu 800))
+      (attach off)
+    )
+  )
+  (network
+    (net /Low
+      (pins TP3-1 Je1-1 R1-1)
+    )
+    (net "Net-(R1-Pad2)"
+      (pins Rf1-1 U2-2 R1-2)
+    )
+    (net /Hi
+      (pins Je1-2 R2-1 TP2-1)
+    )
+    (net "Net-(R2-Pad2)"
+      (pins R3-1 U2-3 R2-2)
+    )
+    (net GND
+      (pins R3-2 U2-7 Je1-3 J1-2)
+    )
+    (net "Net-(Rf1-Pad2)"
+      (pins TP1-1 Rf1-2 U2-6)
+    )
+    (net "unconnected-(U2-Pad1)"
+      (pins U2-1)
+    )
+    (net "unconnected-(U2-Pad5)"
+      (pins U2-5)
+    )
+    (net "unconnected-(U2-Pad8)"
+      (pins U2-8)
+    )
+    (net /5V
+      (pins U2-4 Je1-4 J1-1)
+    )
+    (class kicad_default /5V /Hi /Low GND "Net-(R1-Pad2)" "Net-(R2-Pad2)"
+      "Net-(Rf1-Pad2)" "unconnected-(U2-Pad1)" "unconnected-(U2-Pad5)" "unconnected-(U2-Pad8)"
+      (circuit
+        (use_via "Via[0-1]_800:400_um")
+      )
+      (rule
+        (width 250)
+        (clearance 200)
+      )
+    )
+  )
+  (wiring
+  )
+)
