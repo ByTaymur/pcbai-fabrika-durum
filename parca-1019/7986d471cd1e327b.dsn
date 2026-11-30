@@ -1,0 +1,148 @@
+(pcb "7986d471cd1e327b.dsn"
+  (parser
+    (string_quote ")
+    (space_in_quoted_tokens on)
+    (host_cad "KiCad's Pcbnew")
+    (host_version "10.0.7+dfsg-1")
+  )
+  (resolution um 10)
+  (unit um)
+  (structure
+    (layer F.Cu
+      (type signal)
+      (property
+        (index 0)
+      )
+    )
+    (layer B.Cu
+      (type signal)
+      (property
+        (index 1)
+      )
+    )
+    (boundary
+      (path pcb 0  26897.4 -20003.3  27053.6 -20056.8  27184.2 -20157.9
+            27232.4 -20225  27280.6 -20292.1  27411.2 -20393.2  27567.4 -20446.6
+            27650 -20450  35250 -20450  35332.6 -20446.6  35488.8 -20393.2
+            35619.4 -20292.1  35667.6 -20225  35715.8 -20157.9  35846.4 -20056.8
+            36002.6 -20003.4  36085.2 -20000  47000 -20000  47065.5 -20002.1
+            47192.2 -20036.1  47305.7 -20101.6  47398.4 -20194.3  47463.9 -20307.8
+            47497.9 -20434.5  47500 -20500  47500 -28200  47497.9 -28265.5
+            47463.9 -28392.2  47398.4 -28505.7  47305.7 -28598.4  47192.2 -28663.9
+            47065.5 -28697.9  47000 -28700  36600 -28700  36417.6 -28697.4
+            36055.2 -28656.6  35699.6 -28575.4  35355.3 -28455  35026.7 -28296.7
+            34717.8 -28102.7  34432.7 -27875.2  34301.9 -27748.1  32889.6 -26335.8
+            32795.6 -26244.6  32587.8 -26085.2  32361 -25954.2  32119 -25854
+            31866 -25786.2  31606.3 -25752  31475.4 -25750  20500 -25750
+            20434.5 -25747.9  20307.8 -25713.9  20194.3 -25648.4  20101.6 -25555.7
+            20036.1 -25442.2  20002.1 -25315.5  20000 -25250  20000 -20500
+            20002.1 -20434.5  20036.1 -20307.8  20101.6 -20194.3  20194.3 -20101.6
+            20307.8 -20036.1  20434.5 -20002.1  20500 -20000  26814.8 -20000
+            26897.4 -20003.3)
+    )
+    (plane "NET-A" (polygon F.Cu 0  17000 -17000  51000 -17000  51000 -32000  17000 -32000
+            17000 -17000))
+    (plane "NET-A" (polygon B.Cu 0  17000 -17000  51000 -17000  51000 -32000  17000 -32000
+            17000 -17000))
+    (keepout "" (polygon F.Cu 0  38600 -26500  38600 -26200  38900 -26200  38900 -26500
+            38600 -26500))
+    (keepout "" (polygon F.Cu 0  38900 -27100  38900 -26800  39200 -26800  39200 -27100
+            38900 -27100))
+    (keepout "" (polygon F.Cu 0  38000 -26500  38000 -26200  38300 -26200  38300 -26500
+            38000 -26500))
+    (keepout "" (polygon F.Cu 0  38300 -25900  38300 -25600  38600 -25600  38600 -25900
+            38300 -25900))
+    (keepout "" (polygon F.Cu 0  37700 -27100  37700 -26800  38000 -26800  38000 -27100
+            37700 -27100))
+    (keepout "" (polygon F.Cu 0  39200 -27700  39200 -27400  39500 -27400  39500 -27700
+            39200 -27700))
+    (keepout "" (polygon F.Cu 0  38300 -27100  38300 -26800  38600 -26800  38600 -27100
+            38300 -27100))
+    (keepout "" (polygon F.Cu 0  37400 -27700  37400 -27400  37700 -27400  37700 -27700
+            37400 -27700))
+    (via "Via[0-1]_600:300_um")
+    (rule
+      (width 200)
+      (clearance 200)
+      (clearance 50 (type smd_smd))
+    )
+  )
+  (placement
+    (component locallib:PinHeader_1x03_P2.00mm_Vertical_Customized
+      (place J1 45450 -26800 front 180 (PN Conn_01x03))
+    )
+    (component locallib:MountingHole_2.85mm
+      (place REF** 22150 -22500 front 0 (PN MountingHole_2.85mm))
+      (place REF**_1 41200 -23900 front 0 (PN MountingHole_2.85mm))
+    )
+    (component "locallib:Encoder-EC10E-RevEngr"
+      (place J2 31450 -22250 front 0 (PN Conn_01x04))
+    )
+  )
+  (library
+    (image locallib:PinHeader_1x03_P2.00mm_Vertical_Customized
+      (outline (polygon signal 0  -1495 1495  1495 1495  1495 -5495  -1495 -5495))
+      (outline (path signal 100  1000 -5000  -1000 -5000))
+      (outline (path signal 100  1000 1000  1000 -5000))
+      (outline (path signal 100  -500 1000  1000 1000))
+      (outline (path signal 100  -1000 -5000  -1000 500))
+      (outline (path signal 100  -1000 500  -500 1000))
+      (pin Oval[A]Pad_1750.000000x1350.000000_um 1 0 0)
+      (pin Oval[A]Pad_1750.000000x1350.000000_um 2 0 -2000)
+      (pin Oval[A]Pad_1750.000000x1350.000000_um 3 0 -4000)
+    )
+    (image locallib:MountingHole_2.85mm
+      (keepout "" (circle F.Cu 3350))
+      (keepout "" (circle B.Cu 3350))
+    )
+    (image "locallib:Encoder-EC10E-RevEngr"
+      (pin Round[A]Pad_2000.000000_um 1 -2500 0)
+      (pin Round[A]Pad_2000.000000_um 2 0 0)
+      (pin Round[A]Pad_2000.000000_um 3 2500 0)
+      (pin Oval[A]Pad_2300.000000x2800.000000_um 4 -4850 -1800)
+      (pin Oval[A]Pad_2300.000000x2800.000000_um 4@1 4850 -1800)
+    )
+    (padstack Round[A]Pad_2000.000000_um
+      (shape (circle F.Cu 2000))
+      (shape (circle B.Cu 2000))
+      (attach off)
+    )
+    (padstack Oval[A]Pad_1750.000000x1350.000000_um
+      (shape (path F.Cu 1350  -200 0  200 0))
+      (shape (path B.Cu 1350  -200 0  200 0))
+      (attach off)
+    )
+    (padstack Oval[A]Pad_2300.000000x2800.000000_um
+      (shape (path F.Cu 2300  0 -250  0 250))
+      (shape (path B.Cu 2300  0 -250  0 250))
+      (attach off)
+    )
+    (padstack "Via[0-1]_600:300_um"
+      (shape (circle F.Cu 600))
+      (shape (circle B.Cu 600))
+      (attach off)
+    )
+  )
+  (network
+    (net "NET-C"
+      (pins J1-3 J2-3)
+    )
+    (net "NET-A"
+      (pins J1-1 J2-1 J2-4 J2-4@1)
+    )
+    (net "NET-B"
+      (pins J1-2 J2-2)
+    )
+    (class kicad_default "NET-A" "NET-B" "NET-C"
+      (circuit
+        (use_via "Via[0-1]_600:300_um")
+      )
+      (rule
+        (width 200)
+        (clearance 200)
+      )
+    )
+  )
+  (wiring
+  )
+)
