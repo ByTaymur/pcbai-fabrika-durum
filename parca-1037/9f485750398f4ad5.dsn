@@ -1,0 +1,242 @@
+(pcb "9f485750398f4ad5.dsn"
+  (parser
+    (string_quote ")
+    (space_in_quoted_tokens on)
+    (host_cad "KiCad's Pcbnew")
+    (host_version "10.0.7+dfsg-1")
+  )
+  (resolution um 10)
+  (unit um)
+  (structure
+    (layer F.Cu
+      (type signal)
+      (property
+        (index 0)
+      )
+    )
+    (layer B.Cu
+      (type signal)
+      (property
+        (index 1)
+      )
+    )
+    (boundary
+      (path pcb 0  141000 -108700  125800 -108700  125800 -105900  125500 -105900
+            122900 -105900  122900 -97700  129000 -97700  129000 -94500
+            133000 -90500  141000 -90500  141000 -108700)
+    )
+    (plane GND (polygon F.Cu 0  142500 -110500  118500 -110500  118500 -86500  142500 -86500
+            142500 -110500))
+    (plane GND (polygon B.Cu 0  142500 -110500  118500 -110500  118500 -86500  142500 -86500
+            142500 -110500))
+    (via "Via[0-1]_600:400_um")
+    (rule
+      (width 250)
+      (clearance 200)
+      (clearance 50 (type smd_smd))
+    )
+  )
+  (placement
+    (component Capacitors_SMD:C_0603
+      (place C1 127700 -107800 front 180 (PN 100nF))
+    )
+    (component Diodes_SMD:D_SMA
+      (place D1 131200 -105000 front 90 (PN S1M))
+    )
+    (component Fuse_Holders_and_Fuses:Fuse_CB61F
+      (place F1 127800 -102500 front -90 (PN 250mA))
+    )
+    (component "Connectors_Terminal_Blocks:TerminalBlock_Pheonix_PT-3.5mm_2pol"
+      (place J2 136300 -106800 front 90 (PN FAN2))
+    )
+    (component Pin_Headers:Pin_Header_Angled_1x01_Pitch2.54mm
+      (place P1 131200 -99500 front 90 (PN POWER_IN))
+    )
+    (component Pin_Headers:Pin_Header_Straight_1x03_Pitch2.54mm
+      (place P2 124500 -99250 back 0 (PN FAN_IN))
+    )
+    (component "Connectors_Terminal_Blocks:TerminalBlock_Pheonix_PT-3.5mm_3pol"
+      (place J1 136300 -99500 front 90 (PN FAN1))
+    )
+  )
+  (library
+    (image Capacitors_SMD:C_0603
+      (outline (polygon signal 0  -1395 645  1395 645  1395 -645  -1395 -645))
+      (outline (path signal 120  350 -600  -350 -600))
+      (outline (path signal 120  -350 600  350 600))
+      (outline (path signal 100  -800 400  800 400))
+      (outline (path signal 100  800 400  800 -400))
+      (outline (path signal 100  800 -400  -800 -400))
+      (outline (path signal 100  -800 -400  -800 400))
+      (pin Rect[T]Pad_800.000000x750.000000_um 2 750 0)
+      (pin Rect[T]Pad_800.000000x750.000000_um 1 -750 0)
+    )
+    (image Diodes_SMD:D_SMA
+      (outline (polygon signal 0  -3495 -1745  -3495 1745  3495 1745  3495 -1745))
+      (outline (path signal 120  -3400 1650  -3400 -1650))
+      (outline (path signal 100  2300 -1500  -2300 -1500))
+      (outline (path signal 100  -2300 -1500  -2300 1500))
+      (outline (path signal 100  2300 1500  2300 -1500))
+      (outline (path signal 100  2300 1500  -2300 1500))
+      (outline (path signal 100  -649.44 -1.02  -1551.14 -1.02))
+      (outline (path signal 100  501.18 -1.02  1499.4 -1.02))
+      (outline (path signal 100  -649.44 799.08  -649.44 -801.12))
+      (outline (path signal 100  501.18 -750.32  501.18 799.08))
+      (outline (path signal 100  -649.44 -1.02  501.18 -750.32))
+      (outline (path signal 100  -649.44 -1.02  501.18 799.08))
+      (outline (path signal 120  -3400 -1650  2000 -1650))
+      (outline (path signal 120  -3400 1650  2000 1650))
+      (pin Rect[T]Pad_2500.000000x1800.000000_um 1 -2000 0)
+      (pin Rect[T]Pad_2500.000000x1800.000000_um 2 2000 0)
+    )
+    (image Fuse_Holders_and_Fuses:Fuse_CB61F
+      (outline (polygon signal 0  3745 1845  3745 -1845  -3745 -1845  -3745 1845))
+      (outline (path signal 120  -1200 -1400  1200 -1400))
+      (outline (path signal 120  -1200 1400  1200 1400))
+      (outline (path signal 100  -3050 -1280  -3050 1280))
+      (outline (path signal 100  3050 -1280  -3050 -1280))
+      (outline (path signal 100  3050 1280  3050 -1280))
+      (outline (path signal 100  -3050 1280  3050 1280))
+      (pin Rect[T]Pad_2000.000000x3150.000000_um 1 -2500 0)
+      (pin Rect[T]Pad_2000.000000x3150.000000_um 2 2500 0)
+    )
+    (image "Connectors_Terminal_Blocks:TerminalBlock_Pheonix_PT-3.5mm_2pol"
+      (outline (polygon signal 0  -1895 -4695  -1895 3295  5395 3295  5395 -4695))
+      (outline (path signal 150  1750 -4100  1750 -4500))
+      (outline (path signal 150  -1750 -3000  5250 -3000))
+      (outline (path signal 150  -1750 -4100  5250 -4100))
+      (outline (path signal 150  -1750 3100  -1750 -4500))
+      (outline (path signal 150  5250 -4500  5250 3100))
+      (outline (path signal 150  5250 3100  -1750 3100))
+      (pin Round[A]Pad_2400.000000_um 2 3500 0)
+      (pin Rect[A]Pad_2400.000000x2400.000000_um 1 0 0)
+    )
+    (image Pin_Headers:Pin_Header_Angled_1x01_Pitch2.54mm
+      (outline (polygon signal 0  -1795 -1795  -1795 1795  10545 1795  10545 -1795))
+      (outline (path signal 100  2135 1270  4040 1270))
+      (outline (path signal 100  4040 1270  4040 -1270))
+      (outline (path signal 100  4040 -1270  1500 -1270))
+      (outline (path signal 100  1500 -1270  1500 635))
+      (outline (path signal 100  1500 635  2135 1270))
+      (outline (path signal 100  -320 320  1500 320))
+      (outline (path signal 100  -320 320  -320 -320))
+      (outline (path signal 100  -320 -320  1500 -320))
+      (outline (path signal 100  4040 320  10040 320))
+      (outline (path signal 100  10040 320  10040 -320))
+      (outline (path signal 100  4040 -320  10040 -320))
+      (outline (path signal 120  1440 1330  1440 -1330))
+      (outline (path signal 120  1440 -1330  4100 -1330))
+      (outline (path signal 120  4100 -1330  4100 1330))
+      (outline (path signal 120  4100 1330  1440 1330))
+      (outline (path signal 120  4100 380  10100 380))
+      (outline (path signal 120  10100 380  10100 -380))
+      (outline (path signal 120  10100 -380  4100 -380))
+      (outline (path signal 120  4100 320  10100 320))
+      (outline (path signal 120  4100 200  10100 200))
+      (outline (path signal 120  4100 80  10100 80))
+      (outline (path signal 120  4100 -40  10100 -40))
+      (outline (path signal 120  4100 -160  10100 -160))
+      (outline (path signal 120  4100 -280  10100 -280))
+      (outline (path signal 120  1110 380  1440 380))
+      (outline (path signal 120  1110 -380  1440 -380))
+      (outline (path signal 120  -1270 0  -1270 1270))
+      (outline (path signal 120  -1270 1270  0 1270))
+      (pin Rect[A]Pad_1700.000000x1700.000000_um 1 0 0)
+    )
+    (image Pin_Headers:Pin_Header_Straight_1x03_Pitch2.54mm
+      (outline (polygon signal 0  -1795 1795  1795 1795  1795 -6845  -1795 -6845))
+      (outline (path signal 100  -635 1270  1270 1270))
+      (outline (path signal 100  1270 1270  1270 -6350))
+      (outline (path signal 100  1270 -6350  -1270 -6350))
+      (outline (path signal 100  -1270 -6350  -1270 635))
+      (outline (path signal 100  -1270 635  -635 1270))
+      (outline (path signal 120  -1330 -6410  1330 -6410))
+      (outline (path signal 120  -1330 -1270  -1330 -6410))
+      (outline (path signal 120  1330 -1270  1330 -6410))
+      (outline (path signal 120  -1330 -1270  1330 -1270))
+      (outline (path signal 120  -1330 0  -1330 1330))
+      (outline (path signal 120  -1330 1330  0 1330))
+      (pin Rect[A]Pad_1700.000000x1700.000000_um 1 0 0)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 2 0 -2540)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 3 0 -5080)
+    )
+    (image "Connectors_Terminal_Blocks:TerminalBlock_Pheonix_PT-3.5mm_3pol"
+      (outline (polygon signal 0  -1995 -4695  -1995 3295  8995 3295  8995 -4695))
+      (outline (path signal 150  1700 -4100  1700 -4500))
+      (outline (path signal 150  5300 -4100  5300 -4500))
+      (outline (path signal 150  -1800 -3000  8800 -3000))
+      (outline (path signal 150  -1800 -4100  8800 -4100))
+      (outline (path signal 150  -1800 3100  -1800 -4500))
+      (outline (path signal 150  8800 -4500  8800 3100))
+      (outline (path signal 150  8800 3100  -1800 3100))
+      (pin Round[A]Pad_2400.000000_um 2 3500 0)
+      (pin Round[A]Pad_2400.000000_um 3 7000 0)
+      (pin Rect[A]Pad_2400.000000x2400.000000_um 1 0 0)
+    )
+    (padstack Round[A]Pad_2400.000000_um
+      (shape (circle F.Cu 2400))
+      (shape (circle B.Cu 2400))
+      (attach off)
+    )
+    (padstack Oval[A]Pad_1700.000000x1700.000000_um
+      (shape (path F.Cu 1700  0 0  0 0))
+      (shape (path B.Cu 1700  0 0  0 0))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_2000.000000x3150.000000_um
+      (shape (rect F.Cu -1000 -1575 1000 1575))
+      (attach off)
+    )
+    (padstack Rect[A]Pad_2400.000000x2400.000000_um
+      (shape (rect F.Cu -1200 -1200 1200 1200))
+      (shape (rect B.Cu -1200 -1200 1200 1200))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_2500.000000x1800.000000_um
+      (shape (rect F.Cu -1250 -900 1250 900))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_800.000000x750.000000_um
+      (shape (rect F.Cu -400 -375 400 375))
+      (attach off)
+    )
+    (padstack Rect[A]Pad_1700.000000x1700.000000_um
+      (shape (rect F.Cu -850 -850 850 850))
+      (shape (rect B.Cu -850 -850 850 850))
+      (attach off)
+    )
+    (padstack "Via[0-1]_600:400_um"
+      (shape (circle F.Cu 600))
+      (shape (circle B.Cu 600))
+      (attach off)
+    )
+  )
+  (network
+    (net GND
+      (pins C1-2 D1-2 J2-1 P2-3 J1-1)
+    )
+    (net +24V
+      (pins C1-1 D1-1 F1-2 J2-2 J1-2)
+    )
+    (net "Net-(F1-Pad1)"
+      (pins F1-1 P1-1)
+    )
+    (net "Net-(P2-Pad2)"
+      (pins P2-2)
+    )
+    (net "Net-(J1-Pad3)"
+      (pins P2-1 J1-3)
+    )
+    (class kicad_default +24V GND "Net-(F1-Pad1)" "Net-(J1-Pad3)" "Net-(P2-Pad2)"
+      (circuit
+        (use_via "Via[0-1]_600:400_um")
+      )
+      (rule
+        (width 250)
+        (clearance 200)
+      )
+    )
+  )
+  (wiring
+  )
+)
