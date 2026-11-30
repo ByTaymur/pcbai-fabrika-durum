@@ -1,0 +1,283 @@
+(pcb "084fb63bb6fb8712.dsn"
+  (parser
+    (string_quote ")
+    (space_in_quoted_tokens on)
+    (host_cad "KiCad's Pcbnew")
+    (host_version "10.0.7+dfsg-1")
+  )
+  (resolution um 10)
+  (unit um)
+  (structure
+    (layer F.Cu
+      (type signal)
+      (property
+        (index 0)
+      )
+    )
+    (layer B.Cu
+      (type signal)
+      (property
+        (index 1)
+      )
+    )
+    (boundary
+      (path pcb 0  127000 -140000  122000 -140000  122000 -137270  121998 -137159
+            121959 -136941  121883 -136732  121772 -136540  121630 -136370
+            121460 -136228  121268 -136117  121059 -136041  120841 -136002
+            120730 -136000  116270 -136000  116159 -136002  115941 -136041
+            115732 -136117  115540 -136228  115370 -136370  115228 -136540
+            115117 -136732  115041 -136941  115002 -137159  115000 -137270
+            115000 -140000  110000 -140000  110000 -43800  127000 -43800
+            127000 -140000)
+    )
+    (plane GND2 (polygon B.Cu 0  127300 -140300  109700 -140300  109700 -43400  127300 -43400
+            127300 -140300))
+    (plane @:no_net_0 (polygon F.Cu 0  127300 -140300  109700 -140300  109700 -43400  127300 -43400
+            127300 -140300))
+    (keepout "" (polygon F.Cu 0  121900 -108000  121900 -110600  119900 -112600  117100 -112600
+            115100 -110600  115100 -108200  117400 -105900  119800 -105900
+            121900 -108000))
+    (keepout "" (polygon B.Cu 0  121900 -108000  121900 -110600  119900 -112600  117100 -112600
+            115100 -110600  115100 -108200  117400 -105900  119800 -105900
+            121900 -108000))
+    (via "Via[0-1]_1600:800_um")
+    (rule
+      (width 250)
+      (clearance 200)
+      (clearance 50 (type smd_smd))
+    )
+  )
+  (placement
+    (component minisynth32:PinHeader_1x04_P2.54mm_Vertical
+      (place J9 118500 -114800 back 0 (PN UNUSED_1))
+      (place J8 123600 -114800 back 0 (PN UNUSED_2))
+    )
+    (component minisynth32:TL59N
+      (place SW10 122000 -79800 front 90 (PN SW_Push))
+      (place SW8 122000 -95800 front 90 (PN SW_Push))
+    )
+    (component minisynth32:TL59N::1
+      (place SW9 122000 -87800 front 0 (PN SW_Push))
+      (place SW7 115000 -79800 front 0 (PN SW_Push))
+      (place SW5 115000 -95800 front 0 (PN SW_Push))
+      (place SW4 122000 -53800 front 0 (PN SW_Push))
+      (place SW3 115000 -53800 front 0 (PN SW_Push))
+      (place SW2 122000 -67800 front 0 (PN B2))
+      (place SW1 115000 -67800 front 0 (PN B1))
+    )
+    (component minisynth32:TL59N::2
+      (place SW6 115000 -87800 front -90 (PN SW_Push))
+    )
+    (component minisynth32:SSD1306_128_32
+      (place J7 119800 -143100 front 90 (PN "SSD1306 OLED"))
+    )
+    (component minisynth32:PinHeader_1x06_P2.54mm_Vertical
+      (place J6 111584 -121476 back 0 (PN R_BREAKOUT))
+    )
+    (component MountingHole:MountingHole_3.2mm_M3
+      (place REF** 118500 -109300 front 0 (PN MountingHole_3.2mm_M3))
+    )
+  )
+  (library
+    (image minisynth32:PinHeader_1x04_P2.54mm_Vertical
+      (outline (polygon signal 0  -1795 1795  1795 1795  1795 -9395  -1795 -9395))
+      (outline (path signal 120  -1330 1330  0 1330))
+      (outline (path signal 120  -1330 0  -1330 1330))
+      (outline (path signal 120  -1330 -1270  1330 -1270))
+      (outline (path signal 120  1330 -1270  1330 -8950))
+      (outline (path signal 120  -1330 -1270  -1330 -8950))
+      (outline (path signal 120  -1330 -8950  1330 -8950))
+      (outline (path signal 100  -1270 635  -635 1270))
+      (outline (path signal 100  -1270 -8890  -1270 635))
+      (outline (path signal 100  1270 -8890  -1270 -8890))
+      (outline (path signal 100  1270 1270  1270 -8890))
+      (outline (path signal 100  -635 1270  1270 1270))
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 4 0 -7620)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 3 0 -5080)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 2 0 -2540)
+      (pin Rect[A]Pad_1700.000000x1700.000000_um 1 0 0)
+    )
+    (image minisynth32:TL59N
+      (outline (polygon signal 0  -3095 -3595  -3095 3595  3095 3595  3095 -3595))
+      (outline (path signal 120  -3100 3100  -1100 3100))
+      (outline (path signal 120  3100 3100  3100 -3100))
+      (outline (path signal 120  -3100 -3100  -3100 3100))
+      (outline (path signal 120  1100 3100  3110 3100))
+      (outline (path signal 120  1100 -3100  3100 -3100))
+      (outline (path signal 120  -3100 -3100  -1100 -3100))
+      (pin Round[A]Pad_1700.000000_um 1 0 -2500)
+      (pin Round[A]Pad_1700.000000_um 2 0 2500)
+    )
+    (image minisynth32:TL59N::1
+      (outline (polygon signal 0  3095 -3595  -3095 -3595  -3095 3595  3095 3595))
+      (outline (path signal 120  -3100 3100  -1100 3100))
+      (outline (path signal 120  3100 3100  3100 -3100))
+      (outline (path signal 120  -3100 -3100  -3100 3100))
+      (outline (path signal 120  1100 3100  3110 3100))
+      (outline (path signal 120  1100 -3100  3100 -3100))
+      (outline (path signal 120  -3100 -3100  -1100 -3100))
+      (pin Round[A]Pad_1700.000000_um 1 0 -2500)
+      (pin Round[A]Pad_1700.000000_um 2 0 2500)
+    )
+    (image minisynth32:TL59N::2
+      (outline (polygon signal 0  3095 3595  3095 -3595  -3095 -3595  -3095 3595))
+      (outline (path signal 120  -3100 3100  -1100 3100))
+      (outline (path signal 120  3100 3100  3100 -3100))
+      (outline (path signal 120  -3100 -3100  -3100 3100))
+      (outline (path signal 120  1100 3100  3110 3100))
+      (outline (path signal 120  1100 -3100  3100 -3100))
+      (outline (path signal 120  -3100 -3100  -1100 -3100))
+      (pin Round[A]Pad_1700.000000_um 1 0 -2500)
+      (pin Round[A]Pad_1700.000000_um 2 0 2500)
+    )
+    (image minisynth32:SSD1306_128_32
+      (outline (polygon signal 0  -18029 -6345  -18029 6345  18537 6345  18537 -6345))
+      (outline (path signal 120  18034 -6350  -18034 -6350))
+      (outline (path signal 120  18034 6350  18034 -6350))
+      (outline (path signal 120  -18034 6350  18034 6350))
+      (outline (path signal 100  15494 4445  16129 5080))
+      (outline (path signal 100  15494 -5080  15494 4445))
+      (outline (path signal 100  18034 -5080  15494 -5080))
+      (outline (path signal 100  18034 5080  18034 -5080))
+      (outline (path signal 100  16129 5080  18034 5080))
+      (outline (path signal 120  -18034 6350  -18034 -6350))
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 4 16764 -3810)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 3 16764 -1270)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 2 16764 1270)
+      (pin Rect[A]Pad_1700.000000x1700.000000_um 1 16764 3810)
+    )
+    (image minisynth32:PinHeader_1x06_P2.54mm_Vertical
+      (outline (polygon signal 0  -1795 1795  1795 1795  1795 -14495  -1795 -14495))
+      (outline (path signal 120  -1330 1330  0 1330))
+      (outline (path signal 120  -1330 0  -1330 1330))
+      (outline (path signal 120  -1330 -1270  1330 -1270))
+      (outline (path signal 120  1330 -1270  1330 -14030))
+      (outline (path signal 120  -1330 -1270  -1330 -14030))
+      (outline (path signal 120  -1330 -14030  1330 -14030))
+      (outline (path signal 100  -1270 635  -635 1270))
+      (outline (path signal 100  -1270 -13970  -1270 635))
+      (outline (path signal 100  1270 -13970  -1270 -13970))
+      (outline (path signal 100  1270 1270  1270 -13970))
+      (outline (path signal 100  -635 1270  1270 1270))
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 6 0 -12700)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 5 0 -10160)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 4 0 -7620)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 3 0 -5080)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 2 0 -2540)
+      (pin Rect[A]Pad_1700.000000x1700.000000_um 1 0 0)
+    )
+    (image MountingHole:MountingHole_3.2mm_M3
+      (outline (polygon signal 0  372.747 3427.32  741.112 3366.93  1100.8 3267.06  1447.58 3128.89
+            1777.39 2954.03  2086.35 2744.55  2370.86 2502.89  2627.57 2231.88
+            2853.48 1934.71  3045.93 1614.85  3202.67 1276.06  3321.86 922.312
+            3402.11 557.752  3442.47 186.613  3445 0  3442.47 -186.612  3402.11 -557.751
+            3321.86 -922.311  3202.67 -1276.06  3045.93 -1614.85  2853.48 -1934.71
+            2627.57 -2231.88  2370.86 -2502.89  2086.35 -2744.55  1777.39 -2954.03
+            1447.58 -3128.89  1100.8 -3267.06  741.112 -3366.93  372.747 -3427.32
+            0 -3447.53  -372.748 -3427.32  -741.113 -3366.93  -1100.8 -3267.06
+            -1447.58 -3128.89  -1777.39 -2954.03  -2086.35 -2744.55  -2370.86 -2502.89
+            -2627.57 -2231.88  -2853.48 -1934.71  -3045.93 -1614.85  -3202.67 -1276.06
+            -3321.86 -922.311  -3402.11 -557.751  -3442.47 -186.641  -3442.47 186.642
+            -3402.11 557.752  -3321.86 922.312  -3202.67 1276.06  -3045.93 1614.85
+            -2853.48 1934.71  -2627.57 2231.88  -2370.86 2502.89  -2086.35 2744.55
+            -1777.39 2954.03  -1447.58 3128.89  -1100.8 3267.06  -741.113 3366.93
+            -372.748 3427.32  0 3447.53))
+      (outline (path signal 150  3200 0  3180.58 -352.026  3122.55 -699.779  3026.61 -1039.04
+            2893.94 -1365.68  2726.14 -1675.75  2525.25 -1965.48  2293.7 -2231.35
+            2034.32 -2470.13  1750.23 -2678.93  1444.91 -2855.21  1122.04 -2996.84
+            785.554 -3102.08  439.531 -3169.67  88.174 -3198.78  -264.254 -3189.07
+            -613.474 -3140.64  -955.247 -3054.1  -1285.42 -2930.47  -1600 -2771.28
+            -1895.15 -2578.45  -2167.3 -2354.32  -2413.14 -2101.61  -2629.69 -1823.39
+            -2814.32 -1523.03  -2964.78 -1204.19  -3079.26 -870.731  -3156.36 -526.703
+            -3195.14 -176.281  -3195.14 176.281  -3156.36 526.703  -3079.26 870.731
+            -2964.78 1204.19  -2814.32 1523.03  -2629.69 1823.39  -2413.14 2101.61
+            -2167.3 2354.32  -1895.15 2578.45  -1600 2771.28  -1285.42 2930.47
+            -955.247 3054.1  -613.474 3140.64  -264.254 3189.07  88.174 3198.78
+            439.531 3169.67  785.554 3102.08  1122.04 2996.84  1444.91 2855.21
+            1750.23 2678.93  2034.32 2470.13  2293.7 2231.35  2525.25 1965.48
+            2726.14 1675.75  2893.94 1365.68  3026.61 1039.04  3122.55 699.779
+            3180.58 352.026  3200 0))
+      (keepout "" (circle F.Cu 3700))
+      (keepout "" (circle B.Cu 3700))
+    )
+    (padstack Round[A]Pad_1700.000000_um
+      (shape (circle F.Cu 1700))
+      (shape (circle B.Cu 1700))
+      (attach off)
+    )
+    (padstack Oval[A]Pad_1700.000000x1700.000000_um
+      (shape (path F.Cu 1700  0 0  0 0))
+      (shape (path B.Cu 1700  0 0  0 0))
+      (attach off)
+    )
+    (padstack Rect[A]Pad_1700.000000x1700.000000_um
+      (shape (rect F.Cu -850 -850 850 850))
+      (shape (rect B.Cu -850 -850 850 850))
+      (attach off)
+    )
+    (padstack "Via[0-1]_1600:800_um"
+      (shape (circle F.Cu 1600))
+      (shape (circle B.Cu 1600))
+      (attach off)
+    )
+  )
+  (network
+    (net @:no_net_0
+    )
+    (net "Net-(J6-Pad6)"
+      (pins J7-4 J6-6)
+    )
+    (net "Net-(J6-Pad5)"
+      (pins J7-3 J6-5)
+    )
+    (net "Net-(J6-Pad4)"
+      (pins J7-2 J6-4)
+    )
+    (net "Net-(J6-Pad2)"
+      (pins SW2-1 J6-2)
+    )
+    (net "Net-(J6-Pad1)"
+      (pins SW1-1 J6-1)
+    )
+    (net GND2
+      (pins SW10-2 SW9-2 SW8-2 SW7-2 SW6-2 SW5-2 SW4-2 SW3-2 SW2-2 SW1-2 J7-1 J6-3)
+    )
+    (net "Net-(J8-Pad4)"
+      (pins J8-4 SW4-1)
+    )
+    (net "Net-(J8-Pad3)"
+      (pins J8-3 SW10-1)
+    )
+    (net "Net-(J8-Pad2)"
+      (pins J8-2 SW9-1)
+    )
+    (net "Net-(J8-Pad1)"
+      (pins J8-1 SW8-1)
+    )
+    (net "Net-(J9-Pad4)"
+      (pins J9-4 SW3-1)
+    )
+    (net "Net-(J9-Pad3)"
+      (pins J9-3 SW7-1)
+    )
+    (net "Net-(J9-Pad2)"
+      (pins J9-2 SW6-1)
+    )
+    (net "Net-(J9-Pad1)"
+      (pins J9-1 SW5-1)
+    )
+    (class kicad_default GND2 "Net-(J6-Pad1)" "Net-(J6-Pad2)" "Net-(J6-Pad4)"
+      "Net-(J6-Pad5)" "Net-(J6-Pad6)" "Net-(J8-Pad1)" "Net-(J8-Pad2)" "Net-(J8-Pad3)"
+      "Net-(J8-Pad4)" "Net-(J9-Pad1)" "Net-(J9-Pad2)" "Net-(J9-Pad3)" "Net-(J9-Pad4)"
+      (circuit
+        (use_via "Via[0-1]_1600:800_um")
+      )
+      (rule
+        (width 250)
+        (clearance 200)
+      )
+    )
+  )
+  (wiring
+  )
+)
