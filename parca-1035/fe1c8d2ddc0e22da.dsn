@@ -1,0 +1,432 @@
+(pcb "fe1c8d2ddc0e22da.dsn"
+  (parser
+    (string_quote ")
+    (space_in_quoted_tokens on)
+    (host_cad "KiCad's Pcbnew")
+    (host_version "10.0.7+dfsg-1")
+  )
+  (resolution um 10)
+  (unit um)
+  (structure
+    (layer F.Cu
+      (type signal)
+      (property
+        (index 0)
+      )
+    )
+    (layer In1.Cu
+      (type signal)
+      (property
+        (index 1)
+      )
+    )
+    (layer In2.Cu
+      (type signal)
+      (property
+        (index 2)
+      )
+    )
+    (layer B.Cu
+      (type signal)
+      (property
+        (index 3)
+      )
+    )
+    (boundary
+      (path pcb 0  218000 -113800  200000 -113800  200000 -100800  218000 -100800
+            218000 -113800)
+    )
+    (plane GND (polygon F.Cu 0  199000 -100000  219000 -100000  219000 -115000  199000 -115000
+            199000 -100000))
+    (plane GND (polygon B.Cu 0  199000 -100000  219000 -100000  219000 -115000  199000 -115000
+            199000 -100000))
+    (plane GND (polygon In1.Cu 0  199000 -100000  219000 -100000  219000 -115000  199000 -115000
+            199000 -100000))
+    (plane GND (polygon In2.Cu 0  199000 -100000  219000 -100000  219000 -115000  199000 -115000
+            199000 -100000))
+    (via "Via[0-3]_500:300_um")
+    (rule
+      (width 127)
+      (clearance 127)
+      (clearance 31.75 (type smd_smd))
+    )
+  )
+  (placement
+    (component "Mumo Footprints:C_0402"
+      (place C1 209550 -109850 front 0 (PN 100nF))
+      (place R2 202380 -107850 front 0 (PN 10k))
+      (place R1 202380 -106900 front 0 (PN 10k))
+    )
+    (component "Mumo Footprints:IMU"
+      (place U2 209550 -107980 front 0 (PN ICM45686))
+    )
+    (component "Mumo Footprints:R_0402"
+      (place R6 200670 -104540 front 90 (PN 4k7))
+      (place R3 208295 -104540 front 90 (PN 4k7))
+      (place R5 203210 -104540 front 90 (PN 4k7))
+      (place C2 211670 -109230 front 90 (PN 100nF))
+      (place R4 205755 -104540 front 90 (PN 4k7))
+    )
+    (component "Mumo Footprints:JMP_CLSD"
+      (place JP1 209395 -104345 front -90 (PN SCL_PU_JMP))
+      (place JP2 206855 -104345 front -90 (PN SDA_PU_JMP))
+      (place JP4 201780 -104345 front -90 (PN SD0_PU_JMP))
+      (place JP3 204320 -104345 front -90 (PN CS_PU_JMP))
+    )
+    (component "Mumo Footprints:JMP"
+      (place JP9 201375 -110685 front 90 (PN SD0_GND_JMP))
+    )
+    (component "Mumo Footprints:JMP_CLSD::1"
+      (place JP6 205825 -110260 front 90 (PN SCX_PU_JMP))
+    )
+    (component "Mumo Footprints:JMP_CLSD::2"
+      (place JP7 204545 -110255 front -90 (PN SDX_AUX_JMP))
+    )
+    (component "Mumo Footprints:JMP_CLSD::3"
+      (place JP5 207085 -110255 front -90 (PN SCX_AUX_JMP))
+    )
+    (component "Mumo Footprints:C_0603"
+      (place C3 206480 -107230 front 0 (PN 2.2uF))
+    )
+    (component "Mumo Footprints:TopPins"
+      (place J1 216625 -102220 front -90 (PN TOP_PINS))
+    )
+    (component LOGO
+      (place G*** 214820 -104290 front 0 (PN LOGO))
+      (place G***_1 208982.882 -107303.603 back 0 (PN LOGO))
+    )
+    (component "Mumo Footprints:QMC6309"
+      (place U1 204540 -107290 front 0 (PN QMC6309H))
+    )
+    (component "Mumo Footprints:BottomPins"
+      (place J2 214075 -112380 front -90 (PN BOTTOM_PINS))
+    )
+    (component "Mumo Footprints:CLK"
+      (place U3 213910 -108880 front 90 (PN 1532H))
+    )
+    (component "Mumo Footprints:JMP_CLSD::4"
+      (place JP8 203285 -110260 front 90 (PN SDX_PU_JMP))
+    )
+  )
+  (library
+    (image "Mumo Footprints:C_0402"
+      (outline (polygon signal 0  925 -475  -925 -475  -925 475  925 475))
+      (pin Rect[T]Pad_600.000000x700.000000_um 1 -500 0)
+      (pin Rect[T]Pad_600.000000x700.000000_um 2 500 0)
+    )
+    (image "Mumo Footprints:IMU"
+      (outline (polygon signal 0  1845 -1595  -1845 -1595  -1845 1595  1845 1595))
+      (outline (path signal 100  -1600 -1350  -1600 -1130))
+      (outline (path signal 100  -1600 -1350  -880 -1350))
+      (outline (path signal 100  -1400 1350  -880 1350))
+      (outline (path signal 100  880 1350  1600 1350))
+      (outline (path signal 100  1600 1350  1600 1130))
+      (outline (path signal 100  1600 -1130  1600 -1350))
+      (outline (path signal 100  1600 -1350  880 -1350))
+      (outline (path signal 100  -1300 1350  -1315.88 1295.94  -1358.46 1259.04  -1414.23 1251.02
+            -1465.49 1274.42  -1495.95 1321.83  -1495.95 1378.17  -1465.49 1425.58
+            -1414.23 1448.98  -1358.46 1440.96  -1315.88 1404.06  -1300 1350))
+      (outline (path signal 100  -1500 -1250  -1500 500))
+      (outline (path signal 100  -750 1250  -1500 500))
+      (outline (path signal 100  -750 1250  1500 1250))
+      (outline (path signal 100  1500 1250  1500 -1250))
+      (outline (path signal 100  1500 -1250  -1500 -1250))
+      (pin Rect[T]Pad_475.000000x250.000000_um 1 -1162.5 750)
+      (pin Rect[T]Pad_475.000000x250.000000_um 2 -1162.5 250)
+      (pin Rect[T]Pad_475.000000x250.000000_um 3 -1162.5 -250)
+      (pin Rect[T]Pad_475.000000x250.000000_um 4 -1162.5 -750)
+      (pin Rect[T]Pad_250.000000x475.000000_um 5 -500 -912.5)
+      (pin Rect[T]Pad_250.000000x475.000000_um 6 0 -912.5)
+      (pin Rect[T]Pad_250.000000x475.000000_um 7 500 -912.5)
+      (pin Rect[T]Pad_475.000000x250.000000_um 8 1162.5 -750)
+      (pin Rect[T]Pad_475.000000x250.000000_um 9 1162.5 -250)
+      (pin Rect[T]Pad_475.000000x250.000000_um 10 1162.5 250)
+      (pin Rect[T]Pad_475.000000x250.000000_um 11 1162.5 750)
+      (pin Rect[T]Pad_250.000000x475.000000_um 12 500 912.5)
+      (pin Rect[T]Pad_250.000000x475.000000_um 13 0 912.5)
+      (pin Rect[T]Pad_250.000000x475.000000_um 14 -500 912.5)
+      (keepout "" (polygon F.Cu 0  1550 1300  1550 -1300  -1550 -1300  -1550 1300  1550 1300))
+    )
+    (image "Mumo Footprints:R_0402"
+      (outline (polygon signal 0  -925 -475  -925 475  925 475  925 -475))
+      (pin Rect[T]Pad_600.000000x700.000000_um 1 -500 0)
+      (pin Rect[T]Pad_600.000000x700.000000_um 2 500 0)
+    )
+    (image "Mumo Footprints:JMP_CLSD"
+      (outline (polygon signal 0  1495 795  1495 -795  -1495 -795  -1495 795))
+      (pin Oval[T]Pad_1000.000000x1000.000000_um 1 -575 0)
+      (pin Rect[T]Pad_500.000000x1000.000000_um 1@1 -325 0)
+      (pin Rect[T]Pad_500.000000x1000.000000_um 2 325 0)
+      (pin Oval[T]Pad_1000.000000x1000.000000_um 2@1 575 0)
+    )
+    (image "Mumo Footprints:JMP"
+      (outline (polygon signal 0  -1645 -1245  -1645 1245  1645 1245  1645 -1245))
+      (outline (path signal 120  1400 1000  1400 -1000))
+      (outline (path signal 120  -1400 1000  1400 1000))
+      (outline (path signal 120  1400 -1000  -1400 -1000))
+      (outline (path signal 120  -1400 -1000  -1400 1000))
+      (pin Cust[T]Pad_300.000000x300.000000_1500.000000x1500.000000_6_um_4F9F87CB620F18FA2F4FD38FD52DC8B8 1 -725 0)
+      (pin Cust[T]Pad_300.000000x300.000000_1500.000000x1150.000000_5_um_4994A2648203C86F3D6EDA91726DD99D 2 725 0)
+    )
+    (image "Mumo Footprints:JMP_CLSD::1"
+      (outline (polygon signal 0  -1495 -795  -1495 795  1495 795  1495 -795))
+      (outline (path signal 200  -75 0  75 0))
+      (pin Oval[T]Pad_1000.000000x1000.000000_um 1 -575 0)
+      (pin Rect[T]Pad_500.000000x1000.000000_um 1@1 -325 0)
+      (pin Rect[T]Pad_500.000000x1000.000000_um 2 325 0)
+      (pin Oval[T]Pad_1000.000000x1000.000000_um 2@1 575 0)
+    )
+    (image "Mumo Footprints:JMP_CLSD::2"
+      (outline (polygon signal 0  1495 795  1495 -795  -1495 -795  -1495 795))
+      (outline (path signal 200  -200 0  75 0))
+      (pin Oval[T]Pad_1000.000000x1000.000000_um 1 -575 0)
+      (pin Rect[T]Pad_500.000000x1000.000000_um 1@1 -325 0)
+      (pin Rect[T]Pad_500.000000x1000.000000_um 2 325 0)
+      (pin Oval[T]Pad_1000.000000x1000.000000_um 2@1 575 0)
+    )
+    (image "Mumo Footprints:JMP_CLSD::3"
+      (outline (polygon signal 0  1495 795  1495 -795  -1495 -795  -1495 795))
+      (outline (path signal 200  -75 0  75 0))
+      (pin Oval[T]Pad_1000.000000x1000.000000_um 1 -575 0)
+      (pin Rect[T]Pad_500.000000x1000.000000_um 1@1 -325 0)
+      (pin Rect[T]Pad_500.000000x1000.000000_um 2 325 0)
+      (pin Oval[T]Pad_1000.000000x1000.000000_um 2@1 575 0)
+    )
+    (image "Mumo Footprints:C_0603"
+      (outline (polygon signal 0  1195 -695  -1195 -695  -1195 695  1195 695))
+      (pin Rect[T]Pad_700.000000x1000.000000_um 1 -700 0)
+      (pin Rect[T]Pad_700.000000x1000.000000_um 2 700 0)
+    )
+    (image "Mumo Footprints:TopPins"
+      (pin Rect[A][447.300000,0.000000]Pad_1945.400000x1700.000000_um 1 -1420 0)
+      (pin Round[A]Pad_1700.000000_um 1@1 0 0)
+      (pin Rect[A][447.300000,0.000000]Pad_1945.400000x1700.000000_um 2 -1420 -2540)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 2@1 0 -2540)
+      (pin Rect[A][447.300000,0.000000]Pad_1945.400000x1700.000000_um 3 -1420 -5080)
+      (pin Rect[A]Pad_1700.000000x1700.000000_um 3@1 0 -5080)
+      (pin Rect[A][447.300000,0.000000]Pad_1945.400000x1700.000000_um 4 -1420 -7620)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 4@1 0 -7620)
+      (pin Rect[A][447.300000,0.000000]Pad_1945.400000x1700.000000_um 5 -1420 -10160)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 5@1 0 -10160)
+      (pin Rect[A][447.300000,0.000000]Pad_1945.400000x1700.000000_um 6 -1420 -12700)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 6@1 0 -12700)
+      (pin Rect[A][447.300000,0.000000]Pad_1945.400000x1700.000000_um 7 -1420 -15240)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 7@1 0 -15240)
+    )
+    (image LOGO
+    )
+    (image "Mumo Footprints:QMC6309"
+      (outline (polygon signal 0  595 -595  -595 -595  -595 595  595 595))
+      (outline (path signal 100  -500 500  500 500))
+      (outline (path signal 100  -500 -500  -500 500))
+      (outline (path signal 100  250 -500  -500 -500))
+      (outline (path signal 100  500 500  500 -250))
+      (outline (path signal 100  500 -250  250 -500))
+      (outline (path signal 100  -390 390  390 390  390 -390  -390 -390  -390 390))
+      (pin Round[T]Pad_200.000000_um A1 200 -200)
+      (pin Round[T]Pad_200.000000_um A2 -200 -200)
+      (pin Round[T]Pad_200.000000_um B1 200 200)
+      (pin Round[T]Pad_200.000000_um B2 -200 200)
+      (keepout "" (polygon F.Cu 0  -550 550  550 550  550 -550  -550 -550  -550 550))
+    )
+    (image "Mumo Footprints:BottomPins"
+      (pin Round[A]Pad_1700.000000_um 1 0 0)
+      (pin "Rect[A][-447.300000,0.000000]Pad_1945.400000x1700.000000_um" 1@1 1420 0)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 2 0 -2540)
+      (pin "Rect[A][-447.300000,0.000000]Pad_1945.400000x1700.000000_um" 2@1 1420 -2540)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 3 0 -5080)
+      (pin "Rect[A][-447.300000,0.000000]Pad_1945.400000x1700.000000_um" 3@1 1420 -5080)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 4 0 -7620)
+      (pin "Rect[A][-447.300000,0.000000]Pad_1945.400000x1700.000000_um" 4@1 1420 -7620)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 5 0 -10160)
+      (pin "Rect[A][-447.300000,0.000000]Pad_1945.400000x1700.000000_um" 5@1 1420 -10160)
+      (pin Oval[A]Pad_1700.000000x1700.000000_um 6 1420 -12700)
+    )
+    (image "Mumo Footprints:CLK"
+      (outline (polygon signal 0  -2095 -1695  -2095 1695  2095 1695  2095 -1695))
+      (outline (path signal 120  -2000 -850  -2000 -1650))
+      (outline (path signal 120  -2000 -1650  -1100 -1650))
+      (outline (path signal 100  1600 1250  -1600 1250))
+      (outline (path signal 100  -1600 1250  -1600 -1250))
+      (outline (path signal 100  -1600 -250  -600 -1250))
+      (outline (path signal 100  1600 -1250  1600 1250))
+      (outline (path signal 100  -1600 -1250  1600 -1250))
+      (pin Rect[T]Pad_1400.000000x1200.000000_um 1 -1100 -850)
+      (pin Rect[T]Pad_1400.000000x1200.000000_um 2 1100 -850)
+      (pin Rect[T]Pad_1400.000000x1200.000000_um 3 1100 850)
+      (pin Rect[T]Pad_1400.000000x1200.000000_um 4 -1100 850)
+    )
+    (image "Mumo Footprints:JMP_CLSD::4"
+      (outline (polygon signal 0  -1495 -795  -1495 795  1495 795  1495 -795))
+      (outline (path signal 200  75 0  -75 0))
+      (pin Oval[T]Pad_1000.000000x1000.000000_um 1 -575 0)
+      (pin Rect[T]Pad_500.000000x1000.000000_um 1@1 -325 0)
+      (pin Rect[T]Pad_500.000000x1000.000000_um 2 325 0)
+      (pin Oval[T]Pad_1000.000000x1000.000000_um 2@1 575 0)
+    )
+    (padstack Round[A]Pad_1700.000000_um
+      (shape (circle F.Cu 1700))
+      (shape (circle In1.Cu 1700))
+      (shape (circle In2.Cu 1700))
+      (shape (circle B.Cu 1700))
+      (attach off)
+    )
+    (padstack Round[T]Pad_200.000000_um
+      (shape (circle F.Cu 200))
+      (attach off)
+    )
+    (padstack Oval[T]Pad_1000.000000x1000.000000_um
+      (shape (path F.Cu 1000  0 0  0 0))
+      (attach off)
+    )
+    (padstack Oval[A]Pad_1700.000000x1700.000000_um
+      (shape (path F.Cu 1700  0 0  0 0))
+      (shape (path In1.Cu 1700  0 0  0 0))
+      (shape (path In2.Cu 1700  0 0  0 0))
+      (shape (path B.Cu 1700  0 0  0 0))
+      (attach off)
+    )
+    (padstack Cust[T]Pad_300.000000x300.000000_1500.000000x1500.000000_6_um_4F9F87CB620F18FA2F4FD38FD52DC8B8
+      (shape (polygon F.Cu 0  -500 750  500 750  1000 0  500 -750  -500 -750  -500 750))
+      (attach off)
+    )
+    (padstack Cust[T]Pad_300.000000x300.000000_1500.000000x1150.000000_5_um_4994A2648203C86F3D6EDA91726DD99D
+      (shape (polygon F.Cu 0  -650 750  500 750  500 -750  -650 -750  -650 750))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_250.000000x475.000000_um
+      (shape (rect F.Cu -125 -237.5 125 237.5))
+      (attach off)
+    )
+    (padstack "Rect[A][-447.300000,0.000000]Pad_1945.400000x1700.000000_um"
+      (shape (rect F.Cu -1420 -850 525.4 850))
+      (shape (rect In1.Cu -1420 -850 525.4 850))
+      (shape (rect In2.Cu -1420 -850 525.4 850))
+      (shape (rect B.Cu -1420 -850 525.4 850))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_475.000000x250.000000_um
+      (shape (rect F.Cu -237.5 -125 237.5 125))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_500.000000x1000.000000_um
+      (shape (rect F.Cu -250 -500 250 500))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_600.000000x700.000000_um
+      (shape (rect F.Cu -300 -350 300 350))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_700.000000x1000.000000_um
+      (shape (rect F.Cu -350 -500 350 500))
+      (attach off)
+    )
+    (padstack Rect[A][447.300000,0.000000]Pad_1945.400000x1700.000000_um
+      (shape (rect F.Cu -525.4 -850 1420 850))
+      (shape (rect In1.Cu -525.4 -850 1420 850))
+      (shape (rect In2.Cu -525.4 -850 1420 850))
+      (shape (rect B.Cu -525.4 -850 1420 850))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_1400.000000x1200.000000_um
+      (shape (rect F.Cu -700 -600 700 600))
+      (attach off)
+    )
+    (padstack Rect[A]Pad_1700.000000x1700.000000_um
+      (shape (rect F.Cu -850 -850 850 850))
+      (shape (rect In1.Cu -850 -850 850 850))
+      (shape (rect In2.Cu -850 -850 850 850))
+      (shape (rect B.Cu -850 -850 850 850))
+      (attach off)
+    )
+    (padstack "Via[0-3]_500:300_um"
+      (shape (circle F.Cu 500))
+      (shape (circle In1.Cu 500))
+      (shape (circle In2.Cu 500))
+      (shape (circle B.Cu 500))
+      (attach off)
+    )
+  )
+  (network
+    (net +3V3
+      (pins C1-1 U2-5 U2-8 R6-1 R2-1 R1-1 R3-1 C3-1 J1-2 J1-2@1 R5-1 C2-2 U1-B1 U3-4
+        R4-1)
+    )
+    (net GND
+      (pins C1-2 U2-6 JP9-1 C3-2 J1-3 J1-3@1 C2-1 U1-A1 U3-2)
+    )
+    (net /SD0
+      (pins U2-1 JP9-2 JP4-1 JP4-1@1 J1-7 J1-7@1)
+    )
+    (net "Net-(JP7-A)"
+      (pins U2-2 JP7-1 JP7-1@1)
+    )
+    (net "Net-(JP5-A)"
+      (pins U2-3 JP5-1 JP5-1@1)
+    )
+    (net /INT1
+      (pins U2-4 J2-3 J2-3@1)
+    )
+    (net "unconnected-(U2-GND-Pad7)"
+      (pins U2-7)
+    )
+    (net /CLK
+      (pins U2-9 J2-2 J2-2@1 U3-3)
+    )
+    (net /OCS
+      (pins U2-10 J2-1 J2-1@1)
+    )
+    (net /OSDO
+      (pins U2-11 J1-1 J1-1@1)
+    )
+    (net /CS
+      (pins U2-12 J1-6 J1-6@1 JP3-1 JP3-1@1)
+    )
+    (net /SCL
+      (pins U2-13 JP1-1 JP1-1@1 J1-4 J1-4@1)
+    )
+    (net /SDA
+      (pins U2-14 JP2-1 JP2-1@1 J1-5 J1-5@1)
+    )
+    (net "Net-(JP4-B)"
+      (pins R6-2 JP4-2 JP4-2@1)
+    )
+    (net "Net-(JP8-B)"
+      (pins R2-2 JP8-2 JP8-2@1)
+    )
+    (net "Net-(JP1-B)"
+      (pins JP1-2 JP1-2@1 R3-2)
+    )
+    (net "Net-(JP6-B)"
+      (pins R1-2 JP6-2 JP6-2@1)
+    )
+    (net /SCX
+      (pins JP6-1 JP6-1@1 JP5-2 JP5-2@1 U1-A2 J2-4 J2-4@1)
+    )
+    (net /SDX
+      (pins JP7-2 JP7-2@1 U1-B2 J2-5 J2-5@1 JP8-1 JP8-1@1)
+    )
+    (net "Net-(JP2-B)"
+      (pins JP2-2 JP2-2@1 R4-2)
+    )
+    (net "Net-(JP3-B)"
+      (pins R5-2 JP3-2 JP3-2@1)
+    )
+    (net /CLK_CTL
+      (pins J2-6 U3-1)
+    )
+    (class kicad_default +3V3 /CLK /CLK_CTL /CS /INT1 /OCS /OSDO /SCL /SCX
+      /SD0 /SDA /SDX GND "Net-(JP1-B)" "Net-(JP2-B)" "Net-(JP3-B)" "Net-(JP4-B)"
+      "Net-(JP5-A)" "Net-(JP6-B)" "Net-(JP7-A)" "Net-(JP8-B)" "unconnected-(U2-GND-Pad7)"
+      (circuit
+        (use_via "Via[0-3]_500:300_um")
+      )
+      (rule
+        (width 127)
+        (clearance 127)
+      )
+    )
+  )
+  (wiring
+  )
+)
