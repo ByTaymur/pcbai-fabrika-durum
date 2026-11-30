@@ -1,0 +1,235 @@
+(pcb "b0be33b148d51d56.dsn"
+  (parser
+    (string_quote ")
+    (space_in_quoted_tokens on)
+    (host_cad "KiCad's Pcbnew")
+    (host_version "10.0.7+dfsg-1")
+  )
+  (resolution um 10)
+  (unit um)
+  (structure
+    (layer F.Cu
+      (type signal)
+      (property
+        (index 0)
+      )
+    )
+    (layer B.Cu
+      (type signal)
+      (property
+        (index 1)
+      )
+    )
+    (boundary
+      (path pcb 0  202159 -94996  147295 -94996  147295 -64312.8  202159 -64312.8
+            202159 -94996)
+    )
+    (plane GND (polygon B.Cu 0  202159 -94996  147295 -94996  147295 -64312.8  202159 -64312.8
+            202159 -94996))
+    (plane GND (polygon F.Cu 0  202135 -94970.6  147271 -94970.6  147271 -64287.4  202135 -64287.4
+            202135 -94970.6))
+    (via "Via[0-1]_600:400_um")
+    (rule
+      (width 250)
+      (clearance 200)
+      (clearance 50 (type smd_smd))
+    )
+  )
+  (placement
+    (component my:ATX_24_pin
+      (place U2 198094.6 -91160.6 front 180 (PN atx_24pin))
+    )
+    (component "my:AMP-1-1123724-2"
+      (place J1 186817 -75895.2 front 0 (PN Conn_01x02))
+    )
+    (component my:DreamcastPower
+      (place U1 165582.6 -67183 front 180 (PN DreamcastPower))
+    )
+    (component Resistors_SMD:R_0805_HandSoldering
+      (place 10k 149453.6 -67970.4 front 90 (PN R))
+    )
+  )
+  (library
+    (image my:ATX_24_pin
+      (outline (path signal 150  -3000 3000  50000 3000))
+      (outline (path signal 150  50000 3000  50000 -8000))
+      (outline (path signal 150  50000 -8000  50000 -9000))
+      (outline (path signal 150  50000 -9000  -3000 -9000))
+      (outline (path signal 150  -3000 -9000  -3000 3000))
+      (outline (path signal 150  21000 -9000  21000 -11000))
+      (outline (path signal 150  21000 -11000  25000 -11000))
+      (outline (path signal 150  25000 -11000  25000 -9000))
+      (pin Round[A]Pad_3000.000000_um 24 46200 -5500)
+      (pin Round[A]Pad_3000.000000_um 23 42000 -5500)
+      (pin Round[A]Pad_3000.000000_um 22 37800 -5500)
+      (pin Round[A]Pad_3000.000000_um 21 33600 -5500)
+      (pin Round[A]Pad_3000.000000_um 20 29400 -5500)
+      (pin Round[A]Pad_3000.000000_um 19 25200 -5500)
+      (pin Round[A]Pad_3000.000000_um 18 21000 -5500)
+      (pin Round[A]Pad_3000.000000_um 17 16800 -5500)
+      (pin Round[A]Pad_3000.000000_um 16 12600 -5500)
+      (pin Round[A]Pad_3000.000000_um 15 8400 -5500)
+      (pin Round[A]Pad_3000.000000_um (rotate 90) 14 4200 -5500)
+      (pin Round[A]Pad_3000.000000_um 13 0 -5500)
+      (pin Round[A]Pad_3000.000000_um 12 46200 0)
+      (pin Round[A]Pad_3000.000000_um 11 42000 0)
+      (pin Round[A]Pad_3000.000000_um 10 37800 0)
+      (pin Round[A]Pad_3000.000000_um 9 33600 0)
+      (pin Round[A]Pad_3000.000000_um 8 29400 0)
+      (pin Round[A]Pad_3000.000000_um 7 25200 0)
+      (pin Round[A]Pad_3000.000000_um 6 21000 0)
+      (pin Round[A]Pad_3000.000000_um 5 16800 0)
+      (pin Round[A]Pad_3000.000000_um 4 12600 0)
+      (pin Round[A]Pad_3000.000000_um 3 8400 0)
+      (pin Round[A]Pad_3000.000000_um 2 4200 0)
+      (pin Round[A]Pad_3000.000000_um 1 0 0)
+    )
+    (image "my:AMP-1-1123724-2"
+      (pin Round[A]Pad_2400.000000_um 1 -3960 3960)
+      (pin Round[A]Pad_2400.000000_um 2 3960 3960)
+    )
+    (image my:DreamcastPower
+      (outline (path signal 150  -10000 1000  -10000 10000))
+      (outline (path signal 150  14000 1000  -10000 1000))
+      (outline (path signal 150  14000 10000  14000 1000))
+      (outline (path signal 150  -10000 10000  14000 10000))
+      (pin Round[A]Pad_1824.000000_um 1 -7924.8 3352.8)
+      (pin Round[A]Pad_1824.000000_um 2 -3962.4 3352.8)
+      (pin Round[A]Pad_1824.000000_um 3 0 3352.8)
+      (pin Round[A]Pad_1824.000000_um 4 3962.4 3352.8)
+      (pin Round[A]Pad_1824.000000_um 5 7923.2 3352.8)
+      (pin Round[A]Pad_1824.000000_um 6 11887.2 3352.8)
+      (keepout "" (circle F.Cu 3040 -7924.8 6705.6))
+      (keepout "" (circle B.Cu 3040 -7924.8 6705.6))
+      (keepout "" (circle F.Cu 3040 -3962.4 6705.6))
+      (keepout "" (circle B.Cu 3040 -3962.4 6705.6))
+      (keepout "" (circle F.Cu 3040 0 6705.6))
+      (keepout "" (circle B.Cu 3040 0 6705.6))
+      (keepout "" (circle F.Cu 3040 3962.4 6705.6))
+      (keepout "" (circle B.Cu 3040 3962.4 6705.6))
+      (keepout "" (circle F.Cu 3040 7924.8 6705.6))
+      (keepout "" (circle B.Cu 3040 7924.8 6705.6))
+      (keepout "" (circle F.Cu 3040 11887.2 6705.6))
+      (keepout "" (circle B.Cu 3040 11887.2 6705.6))
+    )
+    (image Resistors_SMD:R_0805_HandSoldering
+      (outline (polygon signal 0  -2345 -895  -2345 895  2345 895  2345 -895))
+      (outline (path signal 120  -600 880  600 880))
+      (outline (path signal 120  600 -880  -600 -880))
+      (outline (path signal 100  -1000 620  1000 620))
+      (outline (path signal 100  1000 620  1000 -620))
+      (outline (path signal 100  1000 -620  -1000 -620))
+      (outline (path signal 100  -1000 -620  -1000 620))
+      (pin Rect[T]Pad_1500.000000x1300.000000_um 2 1350 0)
+      (pin Rect[T]Pad_1500.000000x1300.000000_um 1 -1350 0)
+    )
+    (padstack Round[A]Pad_1824.000000_um
+      (shape (circle F.Cu 1824))
+      (shape (circle B.Cu 1824))
+      (attach off)
+    )
+    (padstack Round[A]Pad_2400.000000_um
+      (shape (circle F.Cu 2400))
+      (shape (circle B.Cu 2400))
+      (attach off)
+    )
+    (padstack Round[A]Pad_3000.000000_um
+      (shape (circle F.Cu 3000))
+      (shape (circle B.Cu 3000))
+      (attach off)
+    )
+    (padstack Rect[T]Pad_1500.000000x1300.000000_um
+      (shape (rect F.Cu -750 -650 750 650))
+      (attach off)
+    )
+    (padstack "Via[0-1]_600:400_um"
+      (shape (circle F.Cu 600))
+      (shape (circle B.Cu 600))
+      (attach off)
+    )
+  )
+  (network
+    (net GND
+      (pins U2-24 U2-19 U2-18 U2-17 U2-15 U2-7 U2-5 U2-3 J1-2 U1-3 U1-4 U1-5 10k-2)
+    )
+    (net "Net-(U2-Pad1)"
+      (pins U2-1)
+    )
+    (net "Net-(U2-Pad6)"
+      (pins U2-6)
+    )
+    (net "Net-(U2-Pad8)"
+      (pins U2-8)
+    )
+    (net "Net-(U2-Pad9)"
+      (pins U2-9)
+    )
+    (net "Net-(U2-Pad12)"
+      (pins U2-12)
+    )
+    (net "Net-(U2-Pad14)"
+      (pins U2-14)
+    )
+    (net "Net-(U2-Pad20)"
+      (pins U2-20)
+    )
+    (net "Net-(U2-Pad22)"
+      (pins U2-22)
+    )
+    (net "Net-(U2-Pad23)"
+      (pins U2-23)
+    )
+    (net "Net-(U2-Pad11)"
+      (pins U2-11)
+    )
+    (net /nPSon
+      (pins U2-16 J1-1)
+    )
+    (net /3.3V
+      (pins U2-13 U1-1)
+    )
+    (net /5V
+      (pins U2-21 U1-2)
+    )
+    (net /12V
+      (pins U2-10 U1-6 10k-1)
+    )
+    (net "Net-(U2-Pad2)"
+      (pins U2-2)
+    )
+    (net "Net-(U2-Pad4)"
+      (pins U2-4)
+    )
+    (class kicad_default /nPSon "Net-(U2-Pad1)" "Net-(U2-Pad11)" "Net-(U2-Pad12)"
+      "Net-(U2-Pad14)" "Net-(U2-Pad2)" "Net-(U2-Pad20)" "Net-(U2-Pad22)" "Net-(U2-Pad23)"
+      "Net-(U2-Pad4)" "Net-(U2-Pad6)" "Net-(U2-Pad8)" "Net-(U2-Pad9)"
+      (circuit
+        (use_via "Via[0-1]_600:400_um")
+      )
+      (rule
+        (width 250)
+        (clearance 200)
+      )
+    )
+    (class pwr /3.3V /5V GND
+      (circuit
+        (use_via "Via[0-1]_600:400_um")
+      )
+      (rule
+        (width 3000)
+        (clearance 200)
+      )
+    )
+    (class pwr12 /12V
+      (circuit
+        (use_via "Via[0-1]_600:400_um")
+      )
+      (rule
+        (width 500)
+        (clearance 200)
+      )
+    )
+  )
+  (wiring
+  )
+)
